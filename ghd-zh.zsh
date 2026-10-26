@@ -96,7 +96,11 @@ case "$ACTION" in
     v=$(defaults read "$APP/Contents/Info.plist" CFBundleShortVersionString)
     say "版本: $v"
     [[ -d "$BACKUP/$v" ]] && say "备份: 有 ($BACKUP/$v)" || say "备份: 无"
-    [[ -f "$DICT" ]] && /usr/bin/python3 -c "import json;d=json.load(open('$DICT'));print('词典:', sum(len(x) for x in d.values()), '条')" || say "词典: 未安装"
+    if [[ -f "$DICT" ]]; then
+      /usr/bin/python3 -c "import json;d=json.load(open('$DICT'));m=d.get('_meta',{});print('词典:', sum(len(v) for k,v in d.items() if k!='_meta'), '条 | 基线版本:', m.get('baseline','?'))"
+    else
+      say "词典: 未安装"
+    fi
     ;;
   setapp) setup_app ;;
   waitapp) die "--app 需要跟路径参数" ;;
