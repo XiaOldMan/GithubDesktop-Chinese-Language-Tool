@@ -18,6 +18,7 @@ zsh /Volumes/XYH/.openclaw/workspace/tools/ghd-zh/ghd-zh.zsh
 | `ghd-zh.zsh --app "/路径/GitHub Desktop.app"` | 指定自定义安装路径 |
 | `ghd-zh.zsh --restore` | 还原英文原版 |
 | `ghd-zh.zsh --status` | 查看版本/备份/词典状态 |
+| `ghd-zh.zsh --rebase` | 官方升级后重整词典（滚动基线+归档死条目+出待翻清单） |
 
 ## 路径探测顺序
 
@@ -43,13 +44,21 @@ GitHub Desktop 的 UI 文案全部内联在编译产物 `Contents/Resources/app/
 - 本工具按**字面量+上下文指纹**定位，版本重排不影响；实测 3.6.6 提取的映射在 3.6.9 上 98% 命中
 - 幂等设计：每次从备份的原版重新汉化，重复执行结果一致
 
-## 官方更新后的流程
+## 官方更新后的流程（版本感知滚动维护）
 
 ```
-GitHub Desktop 更新 → 跑一键命令 → (可选) 把新版未覆盖的英文文案丢给 AI 翻译入库 → 再跑一次
+GitHub Desktop 升级到新版本
+→ ghd-zh.zsh --rebase     # 以新版原版为基线重整词典:
+                          #   存活条目刷新指纹 / 失踪条目标记 /
+                          #   连续2版未命中自动归档 dict-archive.json /
+                          #   输出待翻清单 ~/.ghd-zh/pending-<版本>.txt
+→ 翻译待翻清单入词典      # 清单是候选(含库断言噪声), 人工/AI 甄别后入 dict.json
+→ ghd-zh.zsh              # 一键汉化
 ```
 
-新版本可能有少量新增文案词典还没覆盖（显示英文，不影响使用），提取器可列出待翻译清单，翻译后合并进 dict.json 即可。
+**词典永不膨胀**：基线随本机版本滚动（`_meta.baseline`），死条目两版未命中即归档，主词典始终精简。同版本重复 rebase 需 `--force`（幂等保护）。
+
+新版本未翻译的文案显示英文（指纹不命中安全跳过），不影响使用。
 
 ## 支持版本
 

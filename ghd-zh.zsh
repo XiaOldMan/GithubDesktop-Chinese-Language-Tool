@@ -44,6 +44,7 @@ for arg in "$@"; do
   case "$arg" in
     --restore) ACTION="restore" ;;
     --status) ACTION="status" ;;
+    --rebase) ACTION="rebase" ;;
     --app) ACTION="waitapp" ;;
     *) [[ "$ACTION" == "waitapp" ]] && { CUSTOM_APP="$arg"; ACTION="setapp"; } ;;
   esac
@@ -90,6 +91,21 @@ case "$ACTION" in
     [[ -d "$BACKUP/$v" ]] || die "无 $v 备份, 无法还原"
     cp "$BACKUP/$v/main.js" "$BACKUP/$v/renderer.js" "$RES/"
     say "✅ 已还原英文原版 $v"
+    ;;
+  rebase)
+    setup_app
+    v=$(defaults read "$APP/Contents/Info.plist" CFBundleShortVersionString)
+    [[ -f "$DICT" ]] || cp "$TOOL_DIR/dict.json" "$DICT"
+    if [[ ! -d "$BACKUP/$v" ]]; then
+      mkdir -p "$BACKUP/$v"
+      cp "$RES/main.js" "$RES/renderer.js" "$BACKUP/$v/"
+      say "已备份原版 → $BACKUP/$v"
+    fi
+    say "以 $v 原版为基线重整词典…"
+    /usr/bin/python3 "$TOOL_DIR/rebase.py" "$BACKUP/$v" "$DICT" "$v" || die "rebase 失败"
+    cp "$DICT" "$TOOL_DIR/dict.json"
+    say "词典已同步到工具目录(git 可提交版本化)"
+    say "待翻清单在 ~/.ghd-zh/pending-$v.txt, 翻译入库后再跑一次汉化"
     ;;
   status)
     setup_app
