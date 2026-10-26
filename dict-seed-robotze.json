@@ -1,0 +1,6814 @@
+{
+ "main.js": {
+  "\"Default Branch\"": {
+   "zh": "\"默认分支\"",
+   "occ": [
+    {
+     "pos": 210299,
+     "l": "rrentPullRequest:s=!1,contributionTargetDefaultBranch:a=",
+     "r": ",isForcePushForCurrentRepository:l=!1,isStashedChangesVi"
+    }
+   ],
+   "total": 1
+  },
+  "\"Remove…\"": {
+   "zh": "\"移除\"",
+   "occ": [
+    {
+     "pos": 210694,
+     "l": "length<=25?e:`${n.slice(0,25).join(\"\")}…`}(a);const d=o?",
+     "r": ":\"Remove\",f=s?\"View Pull Request on GitHub\":\"Create Pull"
+    }
+   ],
+   "total": 1
+  },
+  "\"Remove\"": {
+   "zh": "\"移除\"",
+   "occ": [
+    {
+     "pos": 210704,
+     "l": "?e:`${n.slice(0,25).join(\"\")}…`}(a);const d=o?\"Remove…\":",
+     "r": ",f=s?\"View Pull Request on GitHub\":\"Create Pull Request\""
+    }
+   ],
+   "total": 1
+  },
+  "\"View Pull Request on GitHub\"": {
+   "zh": "\"在 GitHub 上查看Pull(拉取)请求\"",
+   "occ": [
+    {
+     "pos": 210717,
+     "l": "(0,25).join(\"\")}…`}(a);const d=o?\"Remove…\":\"Remove\",f=s?",
+     "r": ":\"Create Pull Request\",p=new Array;p.push({label:\"GitHub"
+    }
+   ],
+   "total": 1
+  },
+  "\"Create Pull Request\"": {
+   "zh": "\"创建拉取(Pull)请求\"",
+   "occ": [
+    {
+     "pos": 210747,
+     "l": "=o?\"Remove…\":\"Remove\",f=s?\"View Pull Request on GitHub\":",
+     "r": ",p=new Array;p.push({label:\"GitHub Desktop\",submenu:[{la"
+    }
+   ],
+   "total": 1
+  },
+  "\"About GitHub Desktop\"": {
+   "zh": "\"关于\"",
+   "occ": [
+    {
+     "pos": 210828,
+     "l": "ew Array;p.push({label:\"GitHub Desktop\",submenu:[{label:",
+     "r": ",click:Te(\"show-about\"),id:\"about\"},ke,{label:\"Settings…"
+    }
+   ],
+   "total": 1
+  },
+  "\"Install Command Line Tool…\"": {
+   "zh": "\"安装命令行工具…\"",
+   "occ": [
+    {
+     "pos": 210991,
+     "l": "r:\"CmdOrCtrl+,\",click:Te(\"show-preferences\")},ke,{label:",
+     "r": ",id:\"install-cli\",click:Te(\"install-darwin-cli\")},ke,{ro"
+    }
+   ],
+   "total": 1
+  },
+  "\"File\"": {
+   "zh": "\"文件\"",
+   "occ": [
+    {
+     "pos": 211189,
+     "l": "rs\"},{role:\"unhide\"},ke,{role:\"quit\"}]});const m={label:",
+     "r": ",submenu:[{label:\"New Repository…\",id:\"new-repository\",c"
+    }
+   ],
+   "total": 2
+  },
+  "\"New Repository…\"": {
+   "zh": "\"新建存储库\"",
+   "occ": [
+    {
+     "pos": 211212,
+     "l": ",{role:\"quit\"}]});const m={label:\"File\",submenu:[{label:",
+     "r": ",id:\"new-repository\",click:Te(\"create-repository\"),accel"
+    }
+   ],
+   "total": 1
+  },
+  "\"Add Local Repository…\"": {
+   "zh": "\"添加存储库\"",
+   "occ": [
+    {
+     "pos": 211317,
+     "l": "reate-repository\"),accelerator:\"CmdOrCtrl+N\"},ke,{label:",
+     "r": ",id:\"add-local-repository\",accelerator:\"CmdOrCtrl+O\",cli"
+    }
+   ],
+   "total": 1
+  },
+  "\"Clone Repository…\"": {
+   "zh": "\"克隆存储库\"",
+   "occ": [
+    {
+     "pos": 211434,
+     "l": ":\"CmdOrCtrl+O\",click:Te(\"add-local-repository\")},{label:",
+     "r": ",id:\"clone-repository\",accelerator:\"CmdOrCtrl+Shift+O\",c"
+    }
+   ],
+   "total": 1
+  },
+  "\"Edit\"": {
+   "zh": "\"编辑\"",
+   "occ": [
+    {
+     "pos": 211564,
+     "l": "click:Te(\"clone-repository\")}]};p.push(m),p.push({label:",
+     "r": ",submenu:[{role:\"undo\",label:\"Undo\"},{role:\"redo\",label:"
+    }
+   ],
+   "total": 1
+  },
+  "\"Undo\"": {
+   "zh": "\"撤消\"",
+   "occ": [
+    {
+     "pos": 211599,
+     "l": "ush(m),p.push({label:\"Edit\",submenu:[{role:\"undo\",label:",
+     "r": "},{role:\"redo\",label:\"Redo\"},ke,{role:\"cut\",label:\"Cut\"}"
+    }
+   ],
+   "total": 1
+  },
+  "\"Redo\"": {
+   "zh": "\"恢复\"",
+   "occ": [
+    {
+     "pos": 211626,
+     "l": ",submenu:[{role:\"undo\",label:\"Undo\"},{role:\"redo\",label:",
+     "r": "},ke,{role:\"cut\",label:\"Cut\"},{role:\"copy\",label:\"Copy\"}"
+    }
+   ],
+   "total": 1
+  },
+  "\"Cut\"": {
+   "zh": "\"剪切\"",
+   "occ": [
+    {
+     "pos": 211655,
+     "l": "\"Undo\"},{role:\"redo\",label:\"Redo\"},ke,{role:\"cut\",label:",
+     "r": "},{role:\"copy\",label:\"Copy\"},{role:\"paste\",label:\"Paste\""
+    }
+   ],
+   "total": 1
+  },
+  "\"Copy\"": {
+   "zh": "\"复制\"",
+   "occ": [
+    {
+     "pos": 211681,
+     "l": ":\"Redo\"},ke,{role:\"cut\",label:\"Cut\"},{role:\"copy\",label:",
+     "r": "},{role:\"paste\",label:\"Paste\"},{label:\"Select All\",accel"
+    }
+   ],
+   "total": 1
+  },
+  "\"Paste\"": {
+   "zh": "\"粘贴\"",
+   "occ": [
+    {
+     "pos": 211709,
+     "l": "l:\"Cut\"},{role:\"copy\",label:\"Copy\"},{role:\"paste\",label:",
+     "r": "},{label:\"Select All\",accelerator:\"CmdOrCtrl+A\",click:Te"
+    }
+   ],
+   "total": 1
+  },
+  "\"Select All\"": {
+   "zh": "\"全选\"",
+   "occ": [
+    {
+     "pos": 211725,
+     "l": "copy\",label:\"Copy\"},{role:\"paste\",label:\"Paste\"},{label:",
+     "r": ",accelerator:\"CmdOrCtrl+A\",click:Te(\"select-all\")},ke,{i"
+    }
+   ],
+   "total": 1
+  },
+  "\"Find\"": {
+   "zh": "\"查找\"",
+   "occ": [
+    {
+     "pos": 211808,
+     "l": "mdOrCtrl+A\",click:Te(\"select-all\")},ke,{id:\"find\",label:",
+     "r": ",accelerator:\"CmdOrCtrl+F\",click:Te(\"find-text\")}]}),p.p"
+    }
+   ],
+   "total": 1
+  },
+  "\"View\"": {
+   "zh": "\"视图\"",
+   "occ": [
+    {
+     "pos": 211881,
+     "l": "r:\"CmdOrCtrl+F\",click:Te(\"find-text\")}]}),p.push({label:",
+     "r": ",submenu:[{label:\"Show Changes\",id:\"show-changes\",accele"
+    }
+   ],
+   "total": 1
+  },
+  "\"Show Changes\"": {
+   "zh": "\"更改\"",
+   "occ": [
+    {
+     "pos": 211904,
+     "l": "e(\"find-text\")}]}),p.push({label:\"View\",submenu:[{label:",
+     "r": ",id:\"show-changes\",accelerator:\"CmdOrCtrl+1\",click:Te(\"s"
+    }
+   ],
+   "total": 1
+  },
+  "\"Show History\"": {
+   "zh": "\"历史\"",
+   "occ": [
+    {
+     "pos": 211996,
+     "l": "elerator:\"CmdOrCtrl+1\",click:Te(\"show-changes\")},{label:",
+     "r": ",id:\"show-history\",accelerator:\"CmdOrCtrl+2\",click:Te(\"s"
+    }
+   ],
+   "total": 1
+  },
+  "\"Show Repository List\"": {
+   "zh": "\"存储库列表\"",
+   "occ": [
+    {
+     "pos": 212088,
+     "l": "elerator:\"CmdOrCtrl+2\",click:Te(\"show-history\")},{label:",
+     "r": ",id:\"show-repository-list\",accelerator:\"CmdOrCtrl+T\",cli"
+    }
+   ],
+   "total": 1
+  },
+  "\"Show Branches List\"": {
+   "zh": "\"分支列表\"",
+   "occ": [
+    {
+     "pos": 212201,
+     "l": "tor:\"CmdOrCtrl+T\",click:Te(\"choose-repository\")},{label:",
+     "r": ",id:\"show-branches-list\",accelerator:\"CmdOrCtrl+B\",click"
+    }
+   ],
+   "total": 1
+  },
+  "\"Go to Summary\"": {
+   "zh": "\"填写摘要\"",
+   "occ": [
+    {
+     "pos": 212432,
+     "l": "Alt+W\",click:Te(\"show-worktrees\"),visible:!0},ke,{label:",
+     "r": ",id:\"go-to-commit-message\",accelerator:\"CmdOrCtrl+G\",cli"
+    }
+   ],
+   "total": 1
+  },
+  "\"Toggle Full Screen\"": {
+   "zh": "\"全屏\"",
+   "occ": [
+    {
+     "pos": 212793,
+     "l": "\"CmdOrCtrl+L\",click:Te(\"toggle-changes-filter\")},{label:",
+     "r": ",role:\"togglefullscreen\"},ke,{label:\"Reset Zoom\",acceler"
+    }
+   ],
+   "total": 1
+  },
+  "\"Reset Zoom\"": {
+   "zh": "\"重置缩放\"",
+   "occ": [
+    {
+     "pos": 212849,
+     "l": "\"Toggle Full Screen\",role:\"togglefullscreen\"},ke,{label:",
+     "r": ",accelerator:\"CmdOrCtrl+0\",click:Ne(Me.Reset)},{label:\"Z"
+    }
+   ],
+   "total": 1
+  },
+  "\"Zoom In\"": {
+   "zh": "\"放大\"",
+   "occ": [
+    {
+     "pos": 212915,
+     "l": "m\",accelerator:\"CmdOrCtrl+0\",click:Ne(Me.Reset)},{label:",
+     "r": ",accelerator:\"CmdOrCtrl+=\",click:Ne(Me.In)},{label:\"Zoom"
+    }
+   ],
+   "total": 1
+  },
+  "\"Zoom Out\"": {
+   "zh": "\"缩小\"",
+   "occ": [
+    {
+     "pos": 212975,
+     "l": "m In\",accelerator:\"CmdOrCtrl+=\",click:Ne(Me.In)},{label:",
+     "r": ",accelerator:\"CmdOrCtrl+-\",click:Ne(Me.Out)},{label:\"Exp"
+    }
+   ],
+   "total": 1
+  },
+  "\"&Reload\"": {
+   "zh": "\"重新加载\"",
+   "occ": [
+    {
+     "pos": 213324,
+     "l": ",click:Te(\"decrease-active-resizable-width\")},ke,{label:",
+     "r": ",id:\"reload-window\",accelerator:\"CmdOrCtrl+Alt+R\",click("
+    }
+   ],
+   "total": 1
+  },
+  "\"Toggle Developer Tools\"": {
+   "zh": "\"开发者工具\"",
+   "occ": [
+    {
+     "pos": 213474,
+     "l": "ndow&&t.reload()},visible:!1},{id:\"show-devtools\",label:",
+     "r": ",accelerator:\"Alt+Command+I\",click(e,t){t instanceof r.B"
+    }
+   ],
+   "total": 1
+  },
+  "\"Force Push…\"": {
+   "zh": "\"强制推送\"",
+   "occ": [
+    {
+     "pos": 213637,
+     "l": ".toggleDevTools()}}]});const g=function(e,t){return e?t?",
+     "r": ":\"Force Push\":\"Push\"}(l,n),b=l?\"force-push\":\"push\";p.pus"
+    }
+   ],
+   "total": 1
+  },
+  "\"Force Push\"": {
+   "zh": "\"强制推送\"",
+   "occ": [
+    {
+     "pos": 213651,
+     "l": "s()}}]});const g=function(e,t){return e?t?\"Force Push…\":",
+     "r": ":\"Push\"}(l,n),b=l?\"force-push\":\"push\";p.push({label:\"Rep"
+    }
+   ],
+   "total": 1
+  },
+  "\"Push\"": {
+   "zh": "\"推送\"",
+   "occ": [
+    {
+     "pos": 213664,
+     "l": "t g=function(e,t){return e?t?\"Force Push…\":\"Force Push\":",
+     "r": "}(l,n),b=l?\"force-push\":\"push\";p.push({label:\"Repository"
+    }
+   ],
+   "total": 1
+  },
+  "\"Repository\"": {
+   "zh": "\"存储库\"",
+   "occ": [
+    {
+     "pos": 213715,
+     "l": "ush\":\"Push\"}(l,n),b=l?\"force-push\":\"push\";p.push({label:",
+     "r": ",id:\"repository\",submenu:[{id:\"push\",label:g,accelerator"
+    }
+   ],
+   "total": 1
+  },
+  "\"Pull\"": {
+   "zh": "\"拉取\"",
+   "occ": [
+    {
+     "pos": 213828,
+     "l": "accelerator:\"CmdOrCtrl+P\",click:Te(b)},{id:\"pull\",label:",
+     "r": ",accelerator:\"CmdOrCtrl+Shift+P\",click:Te(\"pull\")},{id:\""
+    }
+   ],
+   "total": 1
+  },
+  "\"Fetch\"": {
+   "zh": "\"同步\"",
+   "occ": [
+    {
+     "pos": 213903,
+     "l": "\"CmdOrCtrl+Shift+P\",click:Te(\"pull\")},{id:\"fetch\",label:",
+     "r": ",accelerator:\"CmdOrCtrl+Shift+T\",click:Te(\"fetch\")},{lab"
+    }
+   ],
+   "total": 1
+  },
+  "\"View on GitHub\"": {
+   "zh": "\"在GitHub上查看\"",
+   "occ": [
+    {
+     "pos": 214100,
+     "l": "-repository\")},ke,{id:\"view-repository-on-github\",label:",
+     "r": ",accelerator:\"CmdOrCtrl+Shift+G\",click:Te(\"view-reposito"
+    }
+   ],
+   "total": 1
+  },
+  "\"Show in Finder\"": {
+   "zh": "\"在资源管理器中显示\"",
+   "occ": [
+    {
+     "pos": 214293,
+     "l": ",accelerator:\"Ctrl+`\",click:Te(\"open-in-shell\")},{label:",
+     "r": ",id:\"open-working-directory\",accelerator:\"CmdOrCtrl+Shif"
+    }
+   ],
+   "total": 1
+  },
+  "`Open in ${e??\"External Editor\"}`": {
+   "zh": "`在${e ?? \"外部编辑器\"}中打开`",
+   "occ": [
+    {
+     "pos": 214413,
+     "l": "trl+Shift+F\",click:Te(\"open-working-directory\")},{label:",
+     "r": ",id:\"open-external-editor\",accelerator:\"CmdOrCtrl+Shift+"
+    }
+   ],
+   "total": 1
+  },
+  "\"Create Issue on GitHub\"": {
+   "zh": "\"在GitHub上创建问题(issue)\"",
+   "occ": [
+    {
+     "pos": 214717,
+     "l": "\")},ke,{id:\"create-issue-in-repository-on-github\",label:",
+     "r": ",accelerator:\"CmdOrCtrl+I\",click:Te(\"create-issue-in-rep"
+    }
+   ],
+   "total": 1
+  },
+  "\"Repository Settings…\"": {
+   "zh": "\"存储库设置\"",
+   "occ": [
+    {
+     "pos": 214947,
+     "l": "),accelerator:\"CmdOrCtrl+Shift+W\",visible:!0},ke,{label:",
+     "r": ",id:\"show-repository-settings\",click:Te(\"show-repository"
+    }
+   ],
+   "total": 1
+  },
+  "\"New Branch…\"": {
+   "zh": "\"新建\"",
+   "occ": [
+    {
+     "pos": 215057,
+     "l": "lick:Te(\"show-repository-settings\")}]});const v=[{label:",
+     "r": ",id:\"create-branch\",accelerator:\"CmdOrCtrl+Shift+N\",clic"
+    }
+   ],
+   "total": 1
+  },
+  "\"Rename…\"": {
+   "zh": "\"重命名\"",
+   "occ": [
+    {
+     "pos": 215156,
+     "l": "r:\"CmdOrCtrl+Shift+N\",click:Te(\"create-branch\")},{label:",
+     "r": ",id:\"rename-branch\",accelerator:\"CmdOrCtrl+Shift+R\",clic"
+    }
+   ],
+   "total": 1
+  },
+  "\"Delete…\"": {
+   "zh": "\"删除\"",
+   "occ": [
+    {
+     "pos": 215251,
+     "l": "r:\"CmdOrCtrl+Shift+R\",click:Te(\"rename-branch\")},{label:",
+     "r": ",id:\"delete-branch\",accelerator:\"CmdOrCtrl+Shift+D\",clic"
+    }
+   ],
+   "total": 1
+  },
+  "\"Discard All Changes…\"": {
+   "zh": "\"放弃所有更改\"",
+   "occ": [
+    {
+     "pos": 215349,
+     "l": "CmdOrCtrl+Shift+D\",click:Te(\"delete-branch\")},ke,{label:",
+     "r": ",id:\"discard-all-changes\",accelerator:\"CmdOrCtrl+Shift+B"
+    }
+   ],
+   "total": 1
+  },
+  "\"Stash All Changes…\"": {
+   "zh": "\"暂存所有更改(stash)\"",
+   "occ": [
+    {
+     "pos": 215479,
+     "l": "ft+Backspace\",click:Te(\"discard-all-changes\")},{label:u?",
+     "r": ":\"Stash All Changes\",id:\"stash-all-changes\",accelerator:"
+    }
+   ],
+   "total": 1
+  },
+  "\"Stash All Changes\"": {
+   "zh": "\"暂存所有更改(stash)\"",
+   "occ": [
+    {
+     "pos": 215500,
+     "l": "e(\"discard-all-changes\")},{label:u?\"Stash All Changes…\":",
+     "r": ",id:\"stash-all-changes\",accelerator:\"CmdOrCtrl+Shift+S\","
+    }
+   ],
+   "total": 1
+  },
+  "`Update from ${a}`": {
+   "zh": "`从${a}更新`",
+   "occ": [
+    {
+     "pos": 215616,
+     "l": "rCtrl+Shift+S\",click:Te(\"stash-all-changes\")},ke,{label:",
+     "r": ",id:\"update-branch-with-contribution-target-branch\",acce"
+    }
+   ],
+   "total": 1
+  },
+  "\"Compare to Branch\"": {
+   "zh": "\"与其他分支比较\"",
+   "occ": [
+    {
+     "pos": 215784,
+     "l": "update-branch-with-contribution-target-branch\")},{label:",
+     "r": ",id:\"compare-to-branch\",accelerator:\"CmdOrCtrl+Shift+B\","
+    }
+   ],
+   "total": 1
+  },
+  "\"Merge into Current Branch…\"": {
+   "zh": "\"合并到当前分支\"",
+   "occ": [
+    {
+     "pos": 215897,
+     "l": "mdOrCtrl+Shift+B\",click:Te(\"compare-to-branch\")},{label:",
+     "r": ",id:\"merge-branch\",accelerator:\"CmdOrCtrl+Shift+M\",click"
+    }
+   ],
+   "total": 1
+  },
+  "\"Squash and Merge into Current Branch…\"": {
+   "zh": "\"压缩合并到当前分支\"",
+   "occ": [
+    {
+     "pos": 216009,
+     "l": "or:\"CmdOrCtrl+Shift+M\",click:Te(\"merge-branch\")},{label:",
+     "r": ",id:\"squash-and-merge-branch\",accelerator:\"CmdOrCtrl+Shi"
+    }
+   ],
+   "total": 1
+  },
+  "\"Rebase Current Branch…\"": {
+   "zh": "\"变基当前分支(Rebase)\"",
+   "occ": [
+    {
+     "pos": 216154,
+     "l": "rl+Shift+H\",click:Te(\"squash-and-merge-branch\")},{label:",
+     "r": ",id:\"rebase-branch\",accelerator:\"CmdOrCtrl+Shift+E\",clic"
+    }
+   ],
+   "total": 1
+  },
+  "\"Compare on GitHub\"": {
+   "zh": "\"在GitHub上比较\"",
+   "occ": [
+    {
+     "pos": 216267,
+     "l": "CmdOrCtrl+Shift+E\",click:Te(\"rebase-branch\")},ke,{label:",
+     "r": ",id:\"compare-on-github\",accelerator:\"CmdOrCtrl+Shift+C\","
+    }
+   ],
+   "total": 1
+  },
+  "\"View Branch on GitHub\"": {
+   "zh": "\"在GitHub上查看\"",
+   "occ": [
+    {
+     "pos": 216380,
+     "l": "mdOrCtrl+Shift+C\",click:Te(\"compare-on-github\")},{label:",
+     "r": ",id:\"branch-on-github\",accelerator:\"CmdOrCtrl+Alt+B\",cli"
+    }
+   ],
+   "total": 1
+  },
+  "\"Branch\"": {
+   "zh": "\"分支\"",
+   "occ": [
+    {
+     "pos": 216728,
+     "l": "OrCtrl+R\",click:Te(\"open-pull-request\")}),p.push({label:",
+     "r": ",id:\"branch\",submenu:v}),p.push({role:\"window\",submenu:["
+    }
+   ],
+   "total": 1
+  },
+  "\"Report Issue…\"": {
+   "zh": "\"问题反馈\"",
+   "occ": [
+    {
+     "pos": 216876,
+     "l": "m\"},{role:\"close\"},ke,{role:\"front\"}]});const w=[{label:",
+     "r": ",click(){r.shell.openExternal(\"https://github.com/deskto"
+    }
+   ],
+   "total": 1
+  },
+  "\"Contact GitHub Support…\"": {
+   "zh": "\"联系GitHub支持\"",
+   "occ": [
+    {
+     "pos": 217046,
+     "l": "error(\"Failed opening issue creation page\",e))}},{label:",
+     "r": ",click(){r.shell.openExternal(`https://github.com/contac"
+    }
+   ],
+   "total": 1
+  },
+  "\"Show User Guides\"": {
+   "zh": "\"用户指南\"",
+   "occ": [
+    {
+     "pos": 217254,
+     "l": "rror(\"Failed opening contact support page\",e))}},{label:",
+     "r": ",click(){r.shell.openExternal(\"https://docs.github.com/e"
+    }
+   ],
+   "total": 1
+  },
+  "\"Show Keyboard Shortcuts\"": {
+   "zh": "\"键盘快捷键\"",
+   "occ": [
+    {
+     "pos": 217406,
+     "l": "og.error(\"Failed opening user guides page\",e))}},{label:",
+     "r": ",click(){r.shell.openExternal(\"https://docs.github.com/e"
+    }
+   ],
+   "total": 1
+  },
+  "\"Show Logs in Finder\"": {
+   "zh": "\"日志\"",
+   "occ": [
+    {
+     "pos": 217642,
+     "l": "r(\"Failed opening keyboard shortcuts page\",e))}},{label:",
+     "r": ",click(){const e=i();(0,y.mkdir)(e,{recursive:!0}).then("
+    }
+   ],
+   "total": 1
+  },
+  "\"Failed opening logs directory\"": {
+   "zh": "\"无法打开日志目录\"",
+   "occ": [
+    {
+     "pos": 217749,
+     "l": "r)(e,{recursive:!0}).then(()=>Ce(e)).catch(e=>log.error(",
+     "r": ",e))}}];return w.push(...Re()),p.push({role:\"help\",subme"
+    }
+   ],
+   "total": 1
+  },
+  "\"Hide Stashed Changes\"": {
+   "zh": "\"隐藏暂存更改\"",
+   "occ": [
+    {
+     "pos": 217880,
+     "l": "\"help\",submenu:w}),xe(p),p}(e))}function je(e){return e?",
+     "r": ":\"Show Stashed Changes\"}function Te(e){return(t,n)=>{con"
+    }
+   ],
+   "total": 1
+  },
+  "\"Show Stashed Changes\"": {
+   "zh": "\"显示暂存更改\"",
+   "occ": [
+    {
+     "pos": 217903,
+     "l": "),p}(e))}function je(e){return e?\"Hide Stashed Changes\":",
+     "r": "}function Te(e){return(t,n)=>{const o=n instanceof r.Bro"
+    }
+   ],
+   "total": 1
+  }
+ },
+ "renderer.js": {
+  "\" ago\"": {
+   "zh": "\"前\"",
+   "occ": [
+    {
+     "pos": 685379,
+     "l": "()),n?.addSuffix?n.comparison&&n.comparison>0?\"in \"+s:s+",
+     "r": ":s},formatLong:At,formatRelative:(e,t,n,s)=>Tt[e],locali"
+    }
+   ],
+   "total": 1
+  },
+  "\"Notifications\"": {
+   "zh": "\"通知\"",
+   "occ": [
+    {
+     "pos": 741757,
+     "l": "it\",e[e.Appearance=4]=\"Appearance\",e[e.Notifications=5]=",
+     "r": ",e[e.Prompts=6]=\"Prompts\",e[e.Advanced=7]=\"Advanced\",e[e"
+    },
+    {
+     "pos": 2431674,
+     "l": "lassName:\"advanced-section\"},Ae.createElement(\"h2\",null,",
+     "r": "),Ae.createElement(YF,{label:\"Enable notifications\",valu"
+    },
+    {
+     "pos": 2462523,
+     "l": "ons)},Ae.createElement(Wr,{className:\"icon\",symbol:ao}),",
+     "r": "),Ae.createElement(\"span\",{id:this.getTabId(cr.Prompts)}"
+    }
+   ],
+   "total": 3
+  },
+  "\"Copy File Path\"": {
+   "zh": "\"复制文件路径\"",
+   "occ": [
+    {
+     "pos": 1150892,
+     "l": "reeFailed=\"DeleteWorktreeFailed\"}(Bp||(Bp={}));const Fp=",
+     "r": ",Np=\"Copy Relative File Path\",Hp=\"Open in External Edito"
+    }
+   ],
+   "total": 1
+  },
+  "\"Copy Relative File Path\"": {
+   "zh": "\"复制文件相对路径\"",
+   "occ": [
+    {
+     "pos": 1150912,
+     "l": "ktreeFailed\"}(Bp||(Bp={}));const Fp=\"Copy File Path\",Np=",
+     "r": ",Hp=\"Open in External Editor\",Up=\"Reveal in Finder\",Wp=\""
+    }
+   ],
+   "total": 1
+  },
+  "\"Open in External Editor\"": {
+   "zh": "\"打开于 External Editor\"",
+   "occ": [
+    {
+     "pos": 1150941,
+     "l": "nst Fp=\"Copy File Path\",Np=\"Copy Relative File Path\",Hp=",
+     "r": ",Up=\"Reveal in Finder\",Wp=\"Trash\",qp=\"Open with Default "
+    }
+   ],
+   "total": 1
+  },
+  "\"Reveal in Finder\"": {
+   "zh": "\"在Finder中显示\"",
+   "occ": [
+    {
+     "pos": 1150970,
+     "l": "opy Relative File Path\",Hp=\"Open in External Editor\",Up=",
+     "r": ",Wp=\"Trash\",qp=\"Open with Default Program\",Zp=e=>{const{"
+    }
+   ],
+   "total": 1
+  },
+  "\"Open with Default Program\"": {
+   "zh": "\"使用默认程序打开\"",
+   "occ": [
+    {
+     "pos": 1151003,
+     "l": "in External Editor\",Up=\"Reveal in Finder\",Wp=\"Trash\",qp=",
+     "r": ",Zp=e=>{const{repository:t}=e,n=t instanceof dr&&t.missi"
+    }
+   ],
+   "total": 1
+  },
+  "`Open in ${e.externalEditorLabel}`": {
+   "zh": "`打开于 ${e.externalEditorLabel}`",
+   "occ": [
+    {
+     "pos": 1151157,
+     "l": "of dr&&null!=t.gitHubRepository,i=e.externalEditorLabel?",
+     "r": ":Hp,r=e.shellLabel?`Open in ${e.shellLabel}`:\"Open in Sh"
+    }
+   ],
+   "total": 1
+  },
+  "`Open in ${e.shellLabel}`": {
+   "zh": "`打开于 ${e.shellLabel}`",
+   "occ": [
+    {
+     "pos": 1151210,
+     "l": "el?`Open in ${e.externalEditorLabel}`:Hp,r=e.shellLabel?",
+     "r": ":\"Open in Shell\";return[...$p(e),...Vp(e),{label:\"Copy R"
+    }
+   ],
+   "total": 1
+  },
+  "\"Open in Shell\"": {
+   "zh": "\"打开于 Shell\"",
+   "occ": [
+    {
+     "pos": 1151236,
+     "l": "itorLabel}`:Hp,r=e.shellLabel?`Open in ${e.shellLabel}`:",
+     "r": ";return[...$p(e),...Vp(e),{label:\"Copy Repo Name\",action"
+    }
+   ],
+   "total": 1
+  },
+  "\"Copy Repo Name\"": {
+   "zh": "\"复制仓库名称\"",
+   "occ": [
+    {
+     "pos": 1151284,
+     "l": "Label}`:\"Open in Shell\";return[...$p(e),...Vp(e),{label:",
+     "r": ",action:()=>m.clipboard.writeText(t.name)},{label:\"Copy "
+    }
+   ],
+   "total": 1
+  },
+  "\"Copy Repo Path\"": {
+   "zh": "\"复制仓库路径\"",
+   "occ": [
+    {
+     "pos": 1151350,
+     "l": " Name\",action:()=>m.clipboard.writeText(t.name)},{label:",
+     "r": ",action:()=>m.clipboard.writeText(t.path)},{type:\"separa"
+    }
+   ],
+   "total": 1
+  },
+  "\"View on GitHub\"": {
+   "zh": "\"在GitHub上查看\"",
+   "occ": [
+    {
+     "pos": 1151435,
+     "l": ".clipboard.writeText(t.path)},{type:\"separator\"},{label:",
+     "r": ",action:()=>e.onViewOnGitHub(t),enabled:s},{label:r,acti"
+    },
+    {
+     "pos": 1940042,
+     "l": "rong\",null,t.fullName),\".\"),Ae.createElement(\"li\",null,'",
+     "r": " will open ',Ae.createElement(\"strong\",null,t.fullName),"
+    },
+    {
+     "pos": 2231464,
+     "l": "ton-with-icon\",onClick:this.onViewOnGitHub,role:\"link\"},",
+     "r": ",Ae.createElement(Wr,{symbol:Tc})));renderPRStatus(e){re"
+    },
+    {
+     "pos": 2303894,
+     "l": "ngth,o=!0===this.props.canResetToCommits&&r,a=e>0;let l=",
+     "r": ";const c=this.props.gitHubRepository;c&&c.endpoint!==wi("
+    },
+    {
+     "pos": 2323135,
+     "l": "iteText(t.normalize(e.path))},{type:\"separator\"}];let h=",
+     "r": ";const u=r.gitHubRepository;u&&u.endpoint!==wi()&&(h=\"Vi"
+    },
+    {
+     "pos": 2714541,
+     "l": "HubRepository:h}=s,u=h&&h.endpoint!==wi();l.push({label:",
+     "r": "+(u?\" Enterprise\":\"\"),action:()=>this.onViewOnGitHub(e),"
+    }
+   ],
+   "total": 6
+  },
+  "\"Remove…\"": {
+   "zh": "\"移除...\"",
+   "occ": [
+    {
+     "pos": 1151725,
+     "l": "parator\"},{label:e.askForConfirmationOnRemoveRepository?",
+     "r": ":\"Remove\",action:()=>e.onRemoveRepository(t)}]},$p=e=>{c"
+    }
+   ],
+   "total": 1
+  },
+  "\"Remove\"": {
+   "zh": "\"移除\"",
+   "occ": [
+    {
+     "pos": 1151735,
+     "l": "{label:e.askForConfirmationOnRemoveRepository?\"Remove…\":",
+     "r": ",action:()=>e.onRemoveRepository(t)}]},$p=e=>{const{repo"
+    },
+    {
+     "pos": 2492121,
+     "l": "N,null,Ae.createElement(yN,{destructive:!0,okButtonText:",
+     "r": "})))}renderSecretConsequence(){switch(this.props.provide"
+    },
+    {
+     "pos": 2571989,
+     "l": "N,null,Ae.createElement(yN,{destructive:!0,okButtonText:",
+     "r": "})))}onConfirmRepositoryDeletion=e=>{const t=e.currentTa"
+    }
+   ],
+   "total": 4
+  },
+  "\"Create\"": {
+   "zh": "\"创建\"",
+   "occ": [
+    {
+     "pos": 1151873,
+     "l": " instanceof dr))return[];const n=[{label:(null==t.alias?",
+     "r": ":\"Change\")+\" Alias\",action:()=>e.onChangeRepositoryAlias"
+    },
+    {
+     "pos": 2615448,
+     "l": "render(){const e=this.props.repository,t=null===e.alias?",
+     "r": ":\"Change\";return Ae.createElement(mN,{id:\"change-reposit"
+    }
+   ],
+   "total": 2
+  },
+  "\"Change\"": {
+   "zh": "\"变更\"",
+   "occ": [
+    {
+     "pos": 1151882,
+     "l": "of dr))return[];const n=[{label:(null==t.alias?\"Create\":",
+     "r": ")+\" Alias\",action:()=>e.onChangeRepositoryAlias(t)}];ret"
+    },
+    {
+     "pos": 2615457,
+     "l": "const e=this.props.repository,t=null===e.alias?\"Create\":",
+     "r": ";return Ae.createElement(mN,{id:\"change-repository-alias"
+    }
+   ],
+   "total": 2
+  },
+  "\" Alias\"": {
+   "zh": "\" 别名\"",
+   "occ": [
+    {
+     "pos": 1151892,
+     "l": "urn[];const n=[{label:(null==t.alias?\"Create\":\"Change\")+",
+     "r": ",action:()=>e.onChangeRepositoryAlias(t)}];return null!="
+    }
+   ],
+   "total": 1
+  },
+  "\"Remove Alias\"": {
+   "zh": "\"移除别名\"",
+   "occ": [
+    {
+     "pos": 1151980,
+     "l": "positoryAlias(t)}];return null!==t.alias&&n.push({label:",
+     "r": ",action:()=>e.onRemoveRepositoryAlias(t)}),n},Vp=e=>{con"
+    }
+   ],
+   "total": 1
+  },
+  "\"The SSH key is unverified.\"": {
+   "zh": "\"SSH密钥未验证.\"",
+   "occ": [
+    {
+     "pos": 1383060,
+     "l": "${n.key}'`;case dv.GitError.SSHKeyAuditUnverified:return",
+     "r": ";case dv.GitError.RemoteDisconnection:return\"The remote "
+    }
+   ],
+   "total": 1
+  },
+  "\"The remote disconnected. Check your Internet connection and try again.\"": {
+   "zh": "\"远程已断开连接。请检查您的Internet连接，然后重试.\"",
+   "occ": [
+    {
+     "pos": 1383132,
+     "l": "unverified.\";case dv.GitError.RemoteDisconnection:return",
+     "r": ";case dv.GitError.HostDown:return\"The host is down. Chec"
+    }
+   ],
+   "total": 1
+  },
+  "\"The host is down. Check your Internet connection and try again.\"": {
+   "zh": "\"主机已关闭。请检查您的Internet连接，然后重试.\"",
+   "occ": [
+    {
+     "pos": 1383237,
+     "l": "nection and try again.\";case dv.GitError.HostDown:return",
+     "r": ";case dv.GitError.RebaseConflicts:return\"We found some c"
+    }
+   ],
+   "total": 1
+  },
+  "\"We found some conflicts while trying to rebase. Please resolve the conflicts before continuing.\"": {
+   "zh": "\"我们在尝试重新变基时发现了一些冲突。请在继续之前解决冲突.\"",
+   "occ": [
+    {
+     "pos": 1383342,
+     "l": " and try again.\";case dv.GitError.RebaseConflicts:return",
+     "r": ";case dv.GitError.MergeConflicts:return\"We found some co"
+    }
+   ],
+   "total": 1
+  },
+  "\"We found some conflicts while trying to merge. Please resolve the conflicts and commit the changes.\"": {
+   "zh": "\"尝试合并时发现一些冲突。请解决冲突并提交更改.\"",
+   "occ": [
+    {
+     "pos": 1383478,
+     "l": "fore continuing.\";case dv.GitError.MergeConflicts:return",
+     "r": ";case dv.GitError.HTTPSRepositoryNotFound:case dv.GitErr"
+    }
+   ],
+   "total": 1
+  },
+  "\"The repository does not seem to exist anymore. You may not have access, or it may have been deleted or renamed.\"": {
+   "zh": "\"存储库似乎不再存在。您可能没有访问权限，或者它可能已被删除或重命名.\"",
+   "occ": [
+    {
+     "pos": 1383666,
+     "l": "ryNotFound:case dv.GitError.SSHRepositoryNotFound:return",
+     "r": ";case dv.GitError.PushNotFastForward:return\"The reposito"
+    }
+   ],
+   "total": 1
+  },
+  "\"The repository has been updated since you last pulled. Try pulling before pushing.\"": {
+   "zh": "\"自上次提取后，存储库已更新。在推送之前试着拉取.\"",
+   "occ": [
+    {
+     "pos": 1383822,
+     "l": " or renamed.\";case dv.GitError.PushNotFastForward:return",
+     "r": ";case dv.GitError.BranchDeletionFailed:return\"Could not "
+    }
+   ],
+   "total": 1
+  },
+  "\"Could not delete the branch. It was probably already deleted.\"": {
+   "zh": "\"无法删除分支。它可能已被删除.\"",
+   "occ": [
+    {
+     "pos": 1383951,
+     "l": "e pushing.\";case dv.GitError.BranchDeletionFailed:return",
+     "r": ";case dv.GitError.DefaultBranchDeletionFailed:return\"The"
+    }
+   ],
+   "total": 1
+  },
+  "\"The branch is the repository's default branch and cannot be deleted.\"": {
+   "zh": "\"该分支是仓库的默认分支，无法删除.\"",
+   "occ": [
+    {
+     "pos": 1384066,
+     "l": "ed.\";case dv.GitError.DefaultBranchDeletionFailed:return",
+     "r": ";case dv.GitError.RevertConflicts:return\"To finish rever"
+    }
+   ],
+   "total": 1
+  },
+  "\"To finish reverting, please merge and commit the changes.\"": {
+   "zh": "\"要完成还原，请合并并提交更改.\"",
+   "occ": [
+    {
+     "pos": 1384176,
+     "l": "not be deleted.\";case dv.GitError.RevertConflicts:return",
+     "r": ";case dv.GitError.EmptyRebasePatch:return\"There aren’t a"
+    }
+   ],
+   "total": 1
+  },
+  "\"There aren’t any changes left to apply.\"": {
+   "zh": "\"没有要应用的任何更改.\"",
+   "occ": [
+    {
+     "pos": 1384276,
+     "l": "t the changes.\";case dv.GitError.EmptyRebasePatch:return",
+     "r": ";case dv.GitError.NoMatchingRemoteBranch:return\"There ar"
+    }
+   ],
+   "total": 1
+  },
+  "\"There aren’t any remote branches that match the current branch.\"": {
+   "zh": "\"没有任何与当前分支匹配的远程分支.\"",
+   "occ": [
+    {
+     "pos": 1384364,
+     "l": "o apply.\";case dv.GitError.NoMatchingRemoteBranch:return",
+     "r": ";case dv.GitError.NothingToCommit:return\"There are no ch"
+    }
+   ],
+   "total": 1
+  },
+  "\"There are no changes to commit.\"": {
+   "zh": "\"没有要提交的更改.\"",
+   "occ": [
+    {
+     "pos": 1384469,
+     "l": "current branch.\";case dv.GitError.NothingToCommit:return",
+     "r": ";case dv.GitError.NoSubmoduleMapping:return\"A submodule "
+    }
+   ],
+   "total": 1
+  },
+  "\"A submodule was removed from .gitmodules, but the folder still exists in the repository. Delete the folder, commit the change, then try again.\"": {
+   "zh": "\"已从中删除子模块。gitmodules，但该文件夹仍存在于仓库中。删除文件夹，提交更改，然后重试.\"",
+   "occ": [
+    {
+     "pos": 1384545,
+     "l": "s to commit.\";case dv.GitError.NoSubmoduleMapping:return",
+     "r": ";case dv.GitError.SubmoduleRepositoryDoesNotExist:return"
+    }
+   ],
+   "total": 1
+  },
+  "\"A submodule points to a location which does not exist.\"": {
+   "zh": "\"子模块指向不存在的位置.\"",
+   "occ": [
+    {
+     "pos": 1384745,
+     "l": ";case dv.GitError.SubmoduleRepositoryDoesNotExist:return",
+     "r": ";case dv.GitError.InvalidSubmoduleSHA:return\"A submodule"
+    }
+   ],
+   "total": 1
+  },
+  "\"A submodule points to a commit which does not exist.\"": {
+   "zh": "\"子模块指向不存在的提交.\"",
+   "occ": [
+    {
+     "pos": 1384845,
+     "l": " not exist.\";case dv.GitError.InvalidSubmoduleSHA:return",
+     "r": ";case dv.GitError.LocalPermissionDenied:return\"Permissio"
+    }
+   ],
+   "total": 1
+  },
+  "\"Permission denied.\"": {
+   "zh": "\"权限被拒绝。\"",
+   "occ": [
+    {
+     "pos": 1384945,
+     "l": "ot exist.\";case dv.GitError.LocalPermissionDenied:return",
+     "r": ";case dv.GitError.InvalidMerge:return\"This is not someth"
+    }
+   ],
+   "total": 1
+  },
+  "\"This is not something we can merge.\"": {
+   "zh": "\"这不是我们可以合并的东西.\"",
+   "occ": [
+    {
+     "pos": 1385002,
+     "l": "Permission denied.\";case dv.GitError.InvalidMerge:return",
+     "r": ";case dv.GitError.InvalidRebase:return\"This is not somet"
+    }
+   ],
+   "total": 1
+  },
+  "\"This is not something we can rebase.\"": {
+   "zh": "\"这不是我们可以调整的变基.\"",
+   "occ": [
+    {
+     "pos": 1385077,
+     "l": "ing we can merge.\";case dv.GitError.InvalidRebase:return",
+     "r": ";case dv.GitError.NonFastForwardMergeIntoEmptyHead:retur"
+    }
+   ],
+   "total": 1
+  },
+  "\"The merge you attempted is not a fast-forward, so it cannot be performed on an empty branch.\"": {
+   "zh": "\"您尝试的合并不是快进，因此无法在空分支上执行.\"",
+   "occ": [
+    {
+     "pos": 1385172,
+     "l": "case dv.GitError.NonFastForwardMergeIntoEmptyHead:return",
+     "r": ";case dv.GitError.PatchDoesNotApply:return\"The requested"
+    }
+   ],
+   "total": 1
+  },
+  "\"The requested changes conflict with one or more files in the repository.\"": {
+   "zh": "\"请求的更改与仓库中的一个或多个文件冲突.\"",
+   "occ": [
+    {
+     "pos": 1385308,
+     "l": "empty branch.\";case dv.GitError.PatchDoesNotApply:return",
+     "r": ";case dv.GitError.BranchAlreadyExists:return\"A branch wi"
+    }
+   ],
+   "total": 1
+  },
+  "\"A branch with that name already exists.\"": {
+   "zh": "\"具有该名称的分支已存在.\"",
+   "occ": [
+    {
+     "pos": 1385426,
+     "l": "repository.\";case dv.GitError.BranchAlreadyExists:return",
+     "r": ";case dv.GitError.BadRevision:return\"Bad revision.\";case"
+    }
+   ],
+   "total": 1
+  },
+  "\"Bad revision.\"": {
+   "zh": "\"错误的修订.\"",
+   "occ": [
+    {
+     "pos": 1385503,
+     "l": "ame already exists.\";case dv.GitError.BadRevision:return",
+     "r": ";case dv.GitError.NotAGitRepository:return\"This is not a"
+    }
+   ],
+   "total": 1
+  },
+  "\"This is not a git repository.\"": {
+   "zh": "\"这不是git仓库.\"",
+   "occ": [
+    {
+     "pos": 1385560,
+     "l": "Bad revision.\";case dv.GitError.NotAGitRepository:return",
+     "r": ";case dv.GitError.ProtectedBranchForcePush:return\"This b"
+    }
+   ],
+   "total": 1
+  },
+  "\"This branch is protected from force-push operations.\"": {
+   "zh": "\"此分支受到强制推送操作的保护.\"",
+   "occ": [
+    {
+     "pos": 1385640,
+     "l": "itory.\";case dv.GitError.ProtectedBranchForcePush:return",
+     "r": ";case dv.GitError.ProtectedBranchRequiresReview:return\"T"
+    }
+   ],
+   "total": 1
+  },
+  "\"This branch is protected and any changes requires an approved review. Open a pull request with changes targeting this branch instead.\"": {
+   "zh": "\"此分支受到保护，任何更改都需要经过批准的审查。打开一个pull请求，更改的目标改为此分支.\"",
+   "occ": [
+    {
+     "pos": 1385748,
+     "l": ".\";case dv.GitError.ProtectedBranchRequiresReview:return",
+     "r": ";case dv.GitError.PushWithFileSizeExceedingLimit:return\""
+    }
+   ],
+   "total": 1
+  },
+  "\"The push operation includes a file which exceeds GitHub's file size restriction of 100MB. Please remove the file from history and try again.\"": {
+   "zh": "\"推送操作包括一个超过GitHub的100MB文件大小限制的文件。请从历史记录中删除该文件，然后重试.\"",
+   "occ": [
+    {
+     "pos": 1385938,
+     "l": "\";case dv.GitError.PushWithFileSizeExceedingLimit:return",
+     "r": ";case dv.GitError.HexBranchNameRejected:return\"The branc"
+    }
+   ],
+   "total": 1
+  },
+  "\"The branch name cannot be a 40-character string of hexadecimal characters, as this is the format that Git uses for representing objects.\"": {
+   "zh": "\"分支名称不能是由十六进制字符组成的40个字符的字符串，因为这是Git用于表示对象的格式.\"",
+   "occ": [
+    {
+     "pos": 1386126,
+     "l": "ry again.\";case dv.GitError.HexBranchNameRejected:return",
+     "r": ";case dv.GitError.ForcePushRejected:return\"The force pus"
+    }
+   ],
+   "total": 1
+  },
+  "\"The force push has been rejected for the current branch.\"": {
+   "zh": "\"当前分支的强制推送已被拒绝.\"",
+   "occ": [
+    {
+     "pos": 1386306,
+     "l": "ting objects.\";case dv.GitError.ForcePushRejected:return",
+     "r": ";case dv.GitError.InvalidRefLength:return\"A ref cannot b"
+    }
+   ],
+   "total": 1
+  },
+  "\"A ref cannot be longer than 255 characters.\"": {
+   "zh": "\"引用长度不能超过255个字符.\"",
+   "occ": [
+    {
+     "pos": 1386405,
+     "l": "urrent branch.\";case dv.GitError.InvalidRefLength:return",
+     "r": ";case dv.GitError.CannotMergeUnrelatedHistories:return\"U"
+    }
+   ],
+   "total": 1
+  },
+  "\"Unable to merge unrelated histories in this repository.\"": {
+   "zh": "\"无法在此仓库中合并不相关的历史记录.\"",
+   "occ": [
+    {
+     "pos": 1386504,
+     "l": ".\";case dv.GitError.CannotMergeUnrelatedHistories:return",
+     "r": ";case dv.GitError.PushWithPrivateEmail:return'Cannot pus"
+    }
+   ],
+   "total": 1
+  },
+  "'Cannot push these commits as they contain an email address marked as private on GitHub. To push anyway, visit https://github.com/settings/emails, uncheck \"Keep my email address private\", then switch back to GitHub Desktop to push your commits. You can then enable the setting again.'": {
+   "zh": "'无法推送这些提交，因为它们包含GitHub上标记为专用的电子邮件地址。要继续推送，请访问https://github.com/settings/emails，取消选中“保持我的电子邮件地址私有”，然后切换回GitHub桌面以推动提交。然后可以再次启用该设置.'",
+   "occ": [
+    {
+     "pos": 1386606,
+     "l": "epository.\";case dv.GitError.PushWithPrivateEmail:return",
+     "r": ";case dv.GitError.LFSAttributeDoesNotMatch:return\"Git LF"
+    }
+   ],
+   "total": 1
+  },
+  "\"Git LFS attribute found in global Git configuration does not match expected value.\"": {
+   "zh": "\"在全局Git配置中找到的Git LFS属性与预期值不匹配.\"",
+   "occ": [
+    {
+     "pos": 1386939,
+     "l": "again.';case dv.GitError.LFSAttributeDoesNotMatch:return",
+     "r": ";case dv.GitError.ProtectedBranchDeleteRejected:return\"T"
+    }
+   ],
+   "total": 1
+  },
+  "\"This branch cannot be deleted from the remote repository because it is marked as protected.\"": {
+   "zh": "\"无法从远程仓库中删除此分支，因为它被标记为受保护.\"",
+   "occ": [
+    {
+     "pos": 1387077,
+     "l": ".\";case dv.GitError.ProtectedBranchDeleteRejected:return",
+     "r": ";case dv.GitError.ProtectedBranchRequiredStatus:return\"T"
+    }
+   ],
+   "total": 1
+  },
+  "\"The push was rejected by the remote server because a required status check has not been satisfied.\"": {
+   "zh": "\"推送被远程服务器拒绝，因为未满足所需的状态检查.\"",
+   "occ": [
+    {
+     "pos": 1387224,
+     "l": ".\";case dv.GitError.ProtectedBranchRequiredStatus:return",
+     "r": ";case dv.GitError.BranchRenameFailed:return\"The branch c"
+    }
+   ],
+   "total": 1
+  },
+  "\"The branch could not be renamed.\"": {
+   "zh": "\"无法重命名分支.\"",
+   "occ": [
+    {
+     "pos": 1387367,
+     "l": "n satisfied.\";case dv.GitError.BranchRenameFailed:return",
+     "r": ";case dv.GitError.PathDoesNotExist:return\"The path does "
+    }
+   ],
+   "total": 1
+  },
+  "\"The path does not exist on disk.\"": {
+   "zh": "\"磁盘上不存在路径.\"",
+   "occ": [
+    {
+     "pos": 1387442,
+     "l": "ot be renamed.\";case dv.GitError.PathDoesNotExist:return",
+     "r": ";case dv.GitError.InvalidObjectName:return\"The object wa"
+    }
+   ],
+   "total": 1
+  },
+  "\"The object was not found in the Git repository.\"": {
+   "zh": "\"在Git仓库中找不到该对象.\"",
+   "occ": [
+    {
+     "pos": 1387518,
+     "l": "xist on disk.\";case dv.GitError.InvalidObjectName:return",
+     "r": ";case dv.GitError.OutsideRepository:return\"This path is "
+    }
+   ],
+   "total": 1
+  },
+  "\"This path is not a valid path inside the repository.\"": {
+   "zh": "\"此路径不是仓库中的有效路径.\"",
+   "occ": [
+    {
+     "pos": 1387609,
+     "l": "t repository.\";case dv.GitError.OutsideRepository:return",
+     "r": ";case dv.GitError.LockFileAlreadyExists:return\"A lock fi"
+    }
+   ],
+   "total": 1
+  },
+  "\"A lock file already exists in the repository, which blocks this operation from completing.\"": {
+   "zh": "\"仓库中已存在锁定文件，这将阻止此操作完成.\"",
+   "occ": [
+    {
+     "pos": 1387709,
+     "l": "pository.\";case dv.GitError.LockFileAlreadyExists:return",
+     "r": ";case dv.GitError.NoMergeToAbort:return\"There is no merg"
+    }
+   ],
+   "total": 1
+  },
+  "\"There is no merge in progress, so there is nothing to abort.\"": {
+   "zh": "\"没有正在进行的合并，因此没有要中止的内容.\"",
+   "occ": [
+    {
+     "pos": 1387840,
+     "l": "from completing.\";case dv.GitError.NoMergeToAbort:return",
+     "r": ";case dv.GitError.NoExistingRemoteBranch:return\"The remo"
+    }
+   ],
+   "total": 1
+  },
+  "\"The remote branch does not exist.\"": {
+   "zh": "\"远程分支不存在.\"",
+   "occ": [
+    {
+     "pos": 1387949,
+     "l": "o abort.\";case dv.GitError.NoExistingRemoteBranch:return",
+     "r": ";case dv.GitError.LocalChangesOverwritten:return\"Unable "
+    }
+   ],
+   "total": 1
+  },
+  "\"Unable to switch branches as there are working directory changes which would be overwritten. Please commit or stash your changes.\"": {
+   "zh": "\"无法切换分支，因为存在将被覆盖的工作目录更改。请提交或隐藏您的更改.\"",
+   "occ": [
+    {
+     "pos": 1388032,
+     "l": " exist.\";case dv.GitError.LocalChangesOverwritten:return",
+     "r": ";case dv.GitError.UnresolvedConflicts:return\"There are u"
+    }
+   ],
+   "total": 1
+  },
+  "\"There are unresolved conflicts in the working directory.\"": {
+   "zh": "\"工作目录中存在未解决的冲突.\"",
+   "occ": [
+    {
+     "pos": 1388207,
+     "l": "ur changes.\";case dv.GitError.UnresolvedConflicts:return",
+     "r": ";case dv.GitError.ConfigLockFileAlreadyExists:case dv.Gi"
+    }
+   ],
+   "total": 1
+  },
+  "\"A tag with that name already exists\"": {
+   "zh": "\"具有该名称的标记已存在\"",
+   "occ": [
+    {
+     "pos": 1388400,
+     "l": "sts:return null;case dv.GitError.TagAlreadyExists:return",
+     "r": ";case dv.GitError.MergeWithLocalChanges:case dv.GitError"
+    }
+   ],
+   "total": 1
+  },
+  "\"Checking out files\"": {
+   "zh": "\"检出文件\"",
+   "occ": [
+    {
+     "pos": 1445841,
+     "l": "E=/^(\\d{1,3})% \\((\\d+)\\/(\\d+)\\)$/,DE=/^\\d+$/,ME=[{title:",
+     "r": ",weight:1}];class PE extends TE{constructor(){super(ME)}"
+    },
+    {
+     "pos": 1446058,
+     "l": ",weight:.6},{title:\"Resolving deltas\",weight:.1},{title:",
+     "r": ",weight:.2}];class LE extends TE{constructor(){super(IE)"
+    },
+    {
+     "pos": 1446633,
+     "l": "weight:.7},{title:\"Resolving deltas\",weight:.15},{title:",
+     "r": ",weight:.15}];class UE extends TE{constructor(){super(HE"
+    }
+   ],
+   "total": 3
+  },
+  "\"remote: Compressing objects\"": {
+   "zh": "\"远程: 压缩对象\"",
+   "occ": [
+    {
+     "pos": 1445935,
+     "l": "PE extends TE{constructor(){super(ME)}}const IE=[{title:",
+     "r": ",weight:.1},{title:\"Receiving objects\",weight:.6},{title"
+    },
+    {
+     "pos": 1446330,
+     "l": "BE extends TE{constructor(){super(OE)}}const FE=[{title:",
+     "r": ",weight:.1},{title:\"Receiving objects\",weight:.7},{title"
+    },
+    {
+     "pos": 1446509,
+     "l": "NE extends TE{constructor(){super(FE)}}const HE=[{title:",
+     "r": ",weight:.1},{title:\"Receiving objects\",weight:.7},{title"
+    }
+   ],
+   "total": 3
+  },
+  "\"Receiving objects\"": {
+   "zh": "\"接收对象\"",
+   "occ": [
+    {
+     "pos": 1445983,
+     "l": "[{title:\"remote: Compressing objects\",weight:.1},{title:",
+     "r": ",weight:.6},{title:\"Resolving deltas\",weight:.1},{title:"
+    },
+    {
+     "pos": 1446378,
+     "l": "[{title:\"remote: Compressing objects\",weight:.1},{title:",
+     "r": ",weight:.7},{title:\"Resolving deltas\",weight:.2}];class "
+    },
+    {
+     "pos": 1446557,
+     "l": "[{title:\"remote: Compressing objects\",weight:.1},{title:",
+     "r": ",weight:.7},{title:\"Resolving deltas\",weight:.15},{title"
+    }
+   ],
+   "total": 3
+  },
+  "\"Resolving deltas\"": {
+   "zh": "\"解决增量\"",
+   "occ": [
+    {
+     "pos": 1446021,
+     "l": "weight:.1},{title:\"Receiving objects\",weight:.6},{title:",
+     "r": ",weight:.1},{title:\"Checking out files\",weight:.2}];clas"
+    },
+    {
+     "pos": 1446416,
+     "l": "weight:.1},{title:\"Receiving objects\",weight:.7},{title:",
+     "r": ",weight:.2}];class NE extends TE{constructor(){super(FE)"
+    },
+    {
+     "pos": 1446595,
+     "l": "weight:.1},{title:\"Receiving objects\",weight:.7},{title:",
+     "r": ",weight:.15},{title:\"Checking out files\",weight:.15}];cl"
+    }
+   ],
+   "total": 3
+  },
+  "\"Compressing objects\"": {
+   "zh": "\"压缩对象\"",
+   "occ": [
+    {
+     "pos": 1446153,
+     "l": "LE extends TE{constructor(){super(IE)}}const OE=[{title:",
+     "r": ",weight:.2},{title:\"Writing objects\",weight:.7},{title:\""
+    }
+   ],
+   "total": 1
+  },
+  "\"Writing objects\"": {
+   "zh": "\"写入对象\"",
+   "occ": [
+    {
+     "pos": 1446193,
+     "l": "onst OE=[{title:\"Compressing objects\",weight:.2},{title:",
+     "r": ",weight:.7},{title:\"remote: Resolving deltas\",weight:.1}"
+    }
+   ],
+   "total": 1
+  },
+  "\"remote: Resolving deltas\"": {
+   "zh": "\"远程: 解决增量\"",
+   "occ": [
+    {
+     "pos": 1446229,
+     "l": "\",weight:.2},{title:\"Writing objects\",weight:.7},{title:",
+     "r": ",weight:.1}];class BE extends TE{constructor(){super(OE)"
+    }
+   ],
+   "total": 1
+  },
+  "\"Switching to Branch\"": {
+   "zh": "\"切换到 Branch\"",
+   "occ": [
+    {
+     "pos": 1451212,
+     "l": " ${t.name}`,o=await nk(e,r,t.name,n,s?AE(0,JE,s):void 0,",
+     "r": "),a=[...ek(s),...await tk(t)];return await xw(a,e.path,\""
+    }
+   ],
+   "total": 1
+  },
+  "`Fetching ${t.name}`": {
+   "zh": "`同步 ${t.name}`",
+   "occ": [
+    {
+     "pos": 1499076,
+     "l": "itCodes:new Set([0]),env:await SE(t.url)};if(n){const e=",
+     "r": ",r=\"fetch\";i=await KE({...i,trackLFSProgress:!0,isBackgr"
+    }
+   ],
+   "total": 1
+  },
+  "`${(e/1e3).toFixed(3)}s ago`": {
+   "zh": "`${(e/1e3).toFixed(3)}s前`",
+   "occ": [
+    {
+     "pos": 1521772,
+     "l": "stRefreshStartedAt,t=Math.max(9e5-e,0)+KR,n=isFinite(e)?",
+     "r": ":\"never\",s=`${(t/1e3).toFixed(3)}s`;log.debug(`[Reposito"
+    }
+   ],
+   "total": 1
+  },
+  "\"Filter\"": {
+   "zh": "\"请输入筛选条件\"",
+   "occ": [
+    {
+     "pos": 1824778,
+     "l": "au,autoFocus:!0,placeholder:this.props.placeholderText||",
+     "r": ",className:\"filter-list-filter-field\",onValueChanged:thi"
+    },
+    {
+     "pos": 2060401,
+     "l": "au,autoFocus:!0,placeholder:this.props.placeholderText||",
+     "r": ",className:\"filter-list-filter-field\",onValueChanged:thi"
+    }
+   ],
+   "total": 3
+  },
+  "\"Add\"": {
+   "zh": "\"添加\"",
+   "occ": [
+    {
+     "pos": 1835624,
+     "l": "nuExpanded,onKeyDown:this.onNewRepositoryButtonKeyDown},",
+     "r": ",Ae.createElement(Wr,{symbol:gd}));onNewRepositoryButton"
+    }
+   ],
+   "total": 4
+  },
+  "\"Sorry, I can't find that repository\"": {
+   "zh": "\"抱歉，未找到存储库\"",
+   "occ": [
+    {
+     "pos": 1835946,
+     "l": "ge\",alt:\"\"}),Ae.createElement(\"div\",{className:\"title\"},",
+     "r": "),Ae.createElement(\"div\",{className:\"protip\"},\"ProTip! P"
+    }
+   ],
+   "total": 1
+  },
+  "\"to quickly add a local repository, and\"": {
+   "zh": "\"可快速添加本地存储库，\"",
+   "occ": [
+    {
+     "pos": 1836166,
+     "l": "ement(zd,{darwinKeys:[\"⌘\",\"O\"],keys:[\"Ctrl\",\"O\"]})),\" \",",
+     "r": ",\" \",Ae.createElement(\"div\",{className:\"kbd-shortcut\"},A"
+    }
+   ],
+   "total": 1
+  },
+  "\"Clone Repository…\"": {
+   "zh": "\"克隆存储库\"",
+   "occ": [
+    {
+     "pos": 1836430,
+     "l": " app\"));onNewRepositoryButtonClick=()=>{const e=[{label:",
+     "r": ",action:this.onCloneRepository},{label:\"Create New Repos"
+    }
+   ],
+   "total": 1
+  },
+  "\"Create New Repository…\"": {
+   "zh": "\"创建存储库\"",
+   "occ": [
+    {
+     "pos": 1836488,
+     "l": "lone Repository…\",action:this.onCloneRepository},{label:",
+     "r": ",action:this.onCreateNewRepository},{label:\"Add Existing"
+    }
+   ],
+   "total": 1
+  },
+  "\"Add Existing Repository…\"": {
+   "zh": "\"添加存储库\"",
+   "occ": [
+    {
+     "pos": 1836555,
+     "l": " Repository…\",action:this.onCreateNewRepository},{label:",
+     "r": ",action:this.onAddExistingRepository}];this.setState({ne"
+    }
+   ],
+   "total": 1
+  },
+  "\"just now\"": {
+   "zh": "\"此刻\"",
+   "occ": [
+    {
+     "pos": 1843273,
+     "l": "\"short\"}),duration:s}:s<JO?{absoluteText:i,relativeText:",
+     "r": ",duration:JO-s}:s<eB?{absoluteText:i,relativeText:r,dura"
+    }
+   ],
+   "total": 1
+  },
+  "\"Undo is disabled while the repository is being updated\"": {
+   "zh": "\"更新仓库时禁用撤消\"",
+   "occ": [
+    {
+     "pos": 1844794,
+     "l": ".isPushPullFetchInProgress||this.props.isCommitting,t=e?",
+     "r": ":void 0,n=this.props.commit.author.date;return Ae.create"
+    }
+   ],
+   "total": 1
+  },
+  "\"Undo commit\"": {
+   "zh": "\"撤消提交\"",
+   "occ": [
+    {
+     "pos": 1844964,
+     "l": "ement(\"div\",{id:\"undo-commit\",role:\"group\",\"aria-label\":",
+     "r": "},Ae.createElement(\"div\",{className:\"commit-info\"},Ae.cr"
+    },
+    {
+     "pos": 2430449,
+     "l": ".onConfirmForcePushChanged}),Ae.createElement(YF,{label:",
+     "r": ",value:this.state.confirmUndoCommit?jF.On:jF.Off,onChang"
+    }
+   ],
+   "total": 2
+  },
+  "\"Committed \"": {
+   "zh": "\"提交于\"",
+   "occ": [
+    {
+     "pos": 1845069,
+     "l": "\"commit-info\"},Ae.createElement(\"div\",{className:\"ago\"},",
+     "r": ",Ae.createElement(sB,{date:n})),Ae.createElement(QO,{emo"
+    }
+   ],
+   "total": 1
+  },
+  "\"Undo\"": {
+   "zh": "\"撤销\"",
+   "occ": [
+    {
+     "pos": 1845359,
+     "l": "\"small\",disabled:e,onClick:this.props.onUndo,tooltip:t},",
+     "r": ")))}}function rB(e,t,n=e=>!0){if(0===e)return null;const"
+    }
+   ],
+   "total": 3
+  },
+  "\"Cancel\"": {
+   "zh": "\"取消\"",
+   "occ": [
+    {
+     "pos": 1926650,
+     "l": "tructive?\"submit\":\"reset\"},this.props.cancelButtonText||",
+     "r": ")}renderButtons(){return Ae.createElement(Ae.Fragment,nu"
+    },
+    {
+     "pos": 2704392,
+     "l": "anges and they will be unrecoverable.\",cancelButtonText:",
+     "r": ",destructive:!0}))}onConfirmDiscardChangesChanged=e=>{co"
+    },
+    {
+     "pos": 2720844,
+     "l": "ent(yN,{okButtonText:l,okButtonTitle:a,cancelButtonText:",
+     "r": ",okButtonDisabled:null===i||0===i.length}))}render(){ret"
+    },
+    {
+     "pos": 2737175,
+     "l": "uctive:!0,okButtonText:\"Commit Anyway\",cancelButtonText:",
+     "r": ",onCancelButtonClick:this.props.onDismissed})))}onShowMe"
+    }
+   ],
+   "total": 7
+  },
+  "\"Close\"": {
+   "zh": "\"关闭\"",
+   "occ": [
+    {
+     "pos": 1927082,
+     "l": "e.createElement(yN,{okButtonText:this.props.buttonText||",
+     "r": ",okButtonTitle:this.props.buttonTitle,onOkButtonClick:th"
+    },
+    {
+     "pos": 2499323,
+     "l": "createElement(gN,null,Ae.createElement(yN,{okButtonText:",
+     "r": ",onOkButtonClick:this.onCloseButtonClick,cancelButtonTex"
+    },
+    {
+     "pos": 2583852,
+     "l": "createElement(gN,null,Ae.createElement(yN,{okButtonText:",
+     "r": ",cancelButtonText:\"Open Preferences\",onCancelButtonClick"
+    },
+    {
+     "pos": 2589024,
+     "l": "eateElement(Hr,{type:\"submit\",onClick:this.onDismissed},",
+     "r": "):Ae.createElement(yN,{destructive:!0,okButtonText:\"Inst"
+    },
+    {
+     "pos": 2589121,
+     "l": ":!0,okButtonText:\"Install and Restart\",cancelButtonText:",
+     "r": "});render(){const e=this.getDisplayRelease();if(void 0=="
+    },
+    {
+     "pos": 2612641,
+     "l": "em by restoring the stash afterwards.\",cancelButtonText:",
+     "r": "})):Ae.createElement(vN,null)}onSubmit=async()=>{const{h"
+    },
+    {
+     "pos": 2732391,
+     "l": "eateElement(gN,null,Te().createElement(yN,{okButtonText:",
+     "r": ",okButtonDisabled:!1,cancelButtonDisabled:!1,cancelButto"
+    },
+    {
+     "pos": 2758469,
+     "l": "createElement(gN,null,Ae.createElement(yN,{okButtonText:",
+     "r": ",cancelButtonVisible:!1})))}}class VY extends Ae.Compone"
+    }
+   ],
+   "total": 13
+  },
+  "\"repository settings\"": {
+   "zh": "\"存储库设置\"",
+   "occ": [
+    {
+     "pos": 1930849,
+     "l": "e,n=t?\"local\":\"global\",s=t?\"for your repository\":\"\",i=t?",
+     "r": ":\"git settings\";return Te().createElement(Te().Fragment,"
+    },
+    {
+     "pos": 1931272,
+     "l": "eateElement(jO,{onClick:this.onRepositorySettingsClick},",
+     "r": "),\".\"),Te().createElement(OO,{className:\"button-row\"},Te"
+    },
+    {
+     "pos": 1932249,
+     "l": "eateElement(jO,{onClick:this.onRepositorySettingsClick},",
+     "r": "),\".\")),Te().createElement(OO,{className:\"button-row\"},T"
+    }
+   ],
+   "total": 3
+  },
+  "\"The email in your global Git config (\"": {
+   "zh": "\"Git 全局配置文件中的邮箱 (\"",
+   "occ": [
+    {
+     "pos": 1931600,
+     "l": "s:t}=this.props,n=Te().createElement(Te().Fragment,null,",
+     "r": ",Te().createElement(\"span\",{className:\"git-email\"},this."
+    }
+   ],
+   "total": 1
+  },
+  "\"Ignore\"": {
+   "zh": "\"忽略\"",
+   "occ": [
+    {
+     "pos": 1932390,
+     "l": "teElement(Hr,{onClick:this.onIgnoreClick,type:\"button\"},",
+     "r": "),s&&Te().createElement(Hr,{onClick:this.onUpdateEmailCl"
+    },
+    {
+     "pos": 2586908,
+     "l": ",{destructive:!0,okButtonText:\"Update\",cancelButtonText:",
+     "r": ",onCancelButtonClick:this.onIgnore})))}onUpdate=()=>{thi"
+    }
+   ],
+   "total": 2
+  },
+  "\" doesn't match your GitHub\"": {
+   "zh": "\" 与你的 GitHub 邮箱地址不匹配\"",
+   "occ": [
+    {
+     "pos": 1932750,
+     "l": ").createElement(OO,null,Te().createElement(\"div\",null,n,",
+     "r": ",e,\" \",\"account\",t,\".\",\" \",Te().createElement(jO,{ariaLa"
+    }
+   ],
+   "total": 1
+  },
+  "\"Learn more\"": {
+   "zh": "\"了解更多\"",
+   "occ": [
+    {
+     "pos": 1932996,
+     "l": "r-project/why-are-my-commits-linked-to-the-wrong-user\"},",
+     "r": "))),i)}if(\"disallowedEmail\"===e&&t&&this.props.branch&&t"
+    }
+   ],
+   "total": 1
+  },
+  "\"Committing as \"": {
+   "zh": "\"提交者为 \"",
+   "occ": [
+    {
+     "pos": 1933429,
+     "l": "ail:n}=e;return t?Te().createElement(Te().Fragment,null,",
+     "r": ",Te().createElement(\"strong\",null,t)):Te().createElement"
+    }
+   ],
+   "total": 1
+  },
+  "\"This commit will be misattributed\"": {
+   "zh": "\"此次提交有误\"",
+   "occ": [
+    {
+     "pos": 1933654,
+     "l": "\";switch(this.props.warningType){case\"misattribution\":t=",
+     "r": ";break;case\"disallowedEmail\":t=\"This email address is di"
+    }
+   ],
+   "total": 1
+  },
+  "\"Remote URL\"": {
+   "zh": "\"远程 URL\"",
+   "occ": [
+    {
+     "pos": 1937191,
+     "l": ".createElement(lN,null,Ae.createElement(LO,{placeholder:",
+     "r": ",label:`Primary Remote Repository (${e.name}) URL`,value"
+    }
+   ],
+   "total": 1
+  },
+  "\"Editing \"": {
+   "zh": "\"编辑 \"",
+   "occ": [
+    {
+     "pos": 1938349,
+     "l": "l,Ae.createElement(\"p\",{id:\"ignored-files-description\"},",
+     "r": ",Ae.createElement(TN,null,\".gitignore\"),\". This file spe"
+    }
+   ],
+   "total": 1
+  },
+  "\". This file specifies intentionally untracked files that Git should ignore. Files already tracked by Git are not affected.\"": {
+   "zh": "\". 文件，该文件指定Git应该忽略的故意未跟踪的文件，Git已经跟踪的文件不受影响.\"",
+   "occ": [
+    {
+     "pos": 1938399,
+     "l": "ion\"},\"Editing \",Ae.createElement(TN,null,\".gitignore\"),",
+     "r": ",\" \",Ae.createElement(jO,{onClick:this.props.onShowExamp"
+    }
+   ],
+   "total": 1
+  },
+  "\"Ignored files\"": {
+   "zh": "\"忽略的文件\"",
+   "occ": [
+    {
+     "pos": 1938724,
+     "l": "ariaDescribedBy:\"ignored-files-description\",placeholder:",
+     "r": ",value:this.props.text||\"\",onValueChanged:this.props.onI"
+    }
+   ],
+   "total": 2
+  },
+  "\"Publish\"": {
+   "zh": "\"发布\"",
+   "occ": [
+    {
+     "pos": 1939283,
+     "l": ".createElement(lN,null,Ae.createElement(DN,{actionTitle:",
+     "r": ",onAction:this.props.onPublish},Ae.createElement(\"div\",{"
+    }
+   ],
+   "total": 1
+  },
+  "\"Publish your repository to GitHub. Need help?\"": {
+   "zh": "\"将存储库发布到Github。需要帮助？\"",
+   "occ": [
+    {
+     "pos": 1939387,
+     "l": "teElement(\"div\",{className:\"no-remote-publish-message\"},",
+     "r": ",\" \",Ae.createElement(jO,{uri:\"https://help.github.com/a"
+    }
+   ],
+   "total": 1
+  },
+  "\"Learn more about remote repositories.\"": {
+   "zh": "\"Learn more 关于远程存储库。\"",
+   "occ": [
+    {
+     "pos": 1939527,
+     "l": "//help.github.com/articles/about-remote-repositories/\"},",
+     "r": "))))}}function PN(e){const t=e.forkContributionTarget==="
+    }
+   ],
+   "total": 1
+  },
+  "\"Pull requests targeting \"": {
+   "zh": "\"针对的拉取请求目标 \"",
+   "occ": [
+    {
+     "pos": 1939793,
+     "l": "\"fork-settings-description\"},Ae.createElement(\"li\",null,",
+     "r": ",Ae.createElement(\"strong\",null,t.fullName),\" \",\"will be"
+    }
+   ],
+   "total": 1
+  },
+  "\"will be shown in the pull request list.\"": {
+   "zh": "\"将显示在拉取请求列表中.\"",
+   "occ": [
+    {
+     "pos": 1939867,
+     "l": "geting \",Ae.createElement(\"strong\",null,t.fullName),\" \",",
+     "r": "),Ae.createElement(\"li\",null,\"Issues will be created in "
+    }
+   ],
+   "total": 1
+  },
+  "\"I'll be using this fork…\"": {
+   "zh": "\"使用这个 fork…\"",
+   "occ": [
+    {
+     "pos": 1942149,
+     "l": "lN,null,Ae.createElement(\"h2\",{id:\"fork-usage-heading\"},",
+     "r": "),Ae.createElement(LN,{ariaLabelledBy:\"fork-usage-headin"
+    }
+   ],
+   "total": 1
+  },
+  "\"Learn more.\"": {
+   "zh": "\"学习更多\"",
+   "occ": [
+    {
+     "pos": 1942999,
+     "l": "r-project/why-are-my-commits-linked-to-the-wrong-user\"},",
+     "r": ");return Ae.createElement(Ae.Fragment,null,t,this.buildS"
+    }
+   ],
+   "total": 1
+  },
+  "\"Email\"": {
+   "zh": "\"邮箱\"",
+   "occ": [
+    {
+     "pos": 1945389,
+     "l": "urn Ae.createElement(OO,null,Ae.createElement(aN,{label:",
+     "r": ",value:this.state.emailIsOther?FN:this.props.email,disab"
+    },
+    {
+     "pos": 2388553,
+     "l": "eateElement(Ae.Fragment,null,Ae.createElement(aN,{label:",
+     "r": ",value:this.state.gitHubEmail,onChange:this.onSelectedGi"
+    },
+    {
+     "pos": 2388829,
+     "l": "e.Fragment,null,Ae.createElement(LO,{type:\"email\",label:",
+     "r": ",placeholder:\"your-email@example.com\",value:this.state.m"
+    }
+   ],
+   "total": 5
+  },
+  "\"Use my global Git config\"": {
+   "zh": "\"使用全局Git配置\"",
+   "occ": [
+    {
+     "pos": 1946693,
+     "l": "derConfigOptionLabel=e=>{switch(e){case HN.Global:return",
+     "r": ";case HN.Local:return\"Use a local Git config\";default:re"
+    }
+   ],
+   "total": 1
+  },
+  "\"Use a local Git config\"": {
+   "zh": "\"使用本地Git配置\"",
+   "occ": [
+    {
+     "pos": 1946740,
+     "l": "al:return\"Use my global Git config\";case HN.Local:return",
+     "r": ";default:return ht(0,`Unknown git config location: ${e}`"
+    }
+   ],
+   "total": 1
+  },
+  "\"For this repository I wish to\"": {
+   "zh": "\"对于此仓库，我想\"",
+   "occ": [
+    {
+     "pos": 1947053,
+     "l": "ction\"},Ae.createElement(\"h2\",{id:\"git-config-heading\"},",
+     "r": "),Ae.createElement(OO,null,Ae.createElement(LN,{ariaLabe"
+    }
+   ],
+   "total": 1
+  },
+  "\"Repository Settings\"": {
+   "zh": "\"存储库设置\"",
+   "occ": [
+    {
+     "pos": 1949473,
+     "l": "urn Ae.createElement(mN,{id:\"repository-settings\",title:",
+     "r": ",onDismissed:this.props.onDismissed,onSubmit:this.onSubm"
+    }
+   ],
+   "total": 1
+  },
+  "\"Remote\"": {
+   "zh": "\"远程\"",
+   "occ": [
+    {
+     "pos": 1949840,
+     "l": ",null,Ae.createElement(Wr,{className:\"icon\",symbol:lu}),",
+     "r": "),Ae.createElement(\"span\",null,Ae.createElement(Wr,{clas"
+    }
+   ],
+   "total": 3
+  },
+  "\"Ignored Files\"": {
+   "zh": "\"忽略文件\"",
+   "occ": [
+    {
+     "pos": 1949929,
+     "l": ",null,Ae.createElement(Wr,{className:\"icon\",symbol:ol}),",
+     "r": "),Ae.createElement(\"span\",null,Ae.createElement(Wr,{clas"
+    }
+   ],
+   "total": 1
+  },
+  "\"Save\"": {
+   "zh": "\"保存\"",
+   "occ": [
+    {
+     "pos": 1950271,
+     "l": "createElement(gN,null,Ae.createElement(yN,{okButtonText:",
+     "r": ",okButtonDisabled:this.state.saveDisabled})))}renderActi"
+    },
+    {
+     "pos": 2474304,
+     "l": "createElement(gN,null,Ae.createElement(yN,{okButtonText:",
+     "r": ",okButtonDisabled:e}))}onSave=async()=>{const{dispatcher"
+    }
+   ],
+   "total": 5
+  },
+  "\"Your changes will modify your \"": {
+   "zh": "\"您的更改将修改 \"",
+   "occ": [
+    {
+     "pos": 1970794,
+     "l": "turn null!==e?Ae.createElement(sN,{icon:KF.Information},",
+     "r": ",Ae.createElement(\"strong\",null,\"most recent commit\"),\"."
+    }
+   ],
+   "total": 1
+  },
+  "\"most recent commit\"": {
+   "zh": "\"最近提交\"",
+   "occ": [
+    {
+     "pos": 1970858,
+     "l": "anges will modify your \",Ae.createElement(\"strong\",null,",
+     "r": "),\".\",\" \",Ae.createElement(jO,{onClick:this.props.onStop"
+    }
+   ],
+   "total": 1
+  },
+  "\"Stop amending\"": {
+   "zh": "\"停止修改\"",
+   "occ": [
+    {
+     "pos": 1970944,
+     "l": "Ae.createElement(jO,{onClick:this.props.onStopAmending},",
+     "r": "),\" \",\"to make these changes as a new commit.\"):null}ren"
+    }
+   ],
+   "total": 1
+  },
+  "\"to make these changes as a new commit.\"": {
+   "zh": "\"将这些更改作为新提交。\"",
+   "occ": [
+    {
+     "pos": 1970965,
+     "l": "onClick:this.props.onStopAmending},\"Stop amending\"),\" \",",
+     "r": "):null}renderBranchProtectionsRepoRulesCommitWarning(){c"
+    }
+   ],
+   "total": 1
+  },
+  "\"You don't have write access to \"": {
+   "zh": "\"您没有写入权限 \"",
+   "occ": [
+    {
+     "pos": 1971686,
+     "l": "reak}}if(e)return Ae.createElement(sN,{icon:KF.Warning},",
+     "r": ",Ae.createElement(\"strong\",null,i.name),\". Want to\",\" \","
+    }
+   ],
+   "total": 1
+  },
+  "\". Want to\"": {
+   "zh": "\". 想要\"",
+   "occ": [
+    {
+     "pos": 1971759,
+     "l": "rite access to \",Ae.createElement(\"strong\",null,i.name),",
+     "r": ",\" \",Ae.createElement(jO,{onClick:this.props.onShowCreat"
+    },
+    {
+     "pos": 1972485,
+     "l": "ed with caution!\",!e&&Ae.createElement(Ae.Fragment,null,",
+     "r": ",\" \",Ae.createElement(jO,{onClick:this.onSwitchBranch},\""
+    },
+    {
+     "pos": 1973493,
+     "l": "ed with caution!\",!e&&Ae.createElement(Ae.Fragment,null,",
+     "r": ",\" \",Ae.createElement(jO,{onClick:this.onSwitchBranch},\""
+    }
+   ],
+   "total": 3
+  },
+  "\"create a fork\"": {
+   "zh": "\"创建分支\"",
+   "occ": [
+    {
+     "pos": 1971839,
+     "l": "eElement(jO,{onClick:this.props.onShowCreateForkDialog},",
+     "r": "),\"?\");if(t)return null===r?null:Ae.createElement(sN,{ic"
+    }
+   ],
+   "total": 1
+  },
+  "\" is a protected branch. Want to\"": {
+   "zh": "\" 是受保护的分支。想要\"",
+   "occ": [
+    {
+     "pos": 1971959,
+     "l": "(sN,{icon:KF.Warning},Ae.createElement(\"strong\",null,r),",
+     "r": ",\" \",Ae.createElement(jO,{onClick:this.onSwitchBranch},\""
+    }
+   ],
+   "total": 1
+  },
+  "\"switch branches\"": {
+   "zh": "\"交换分支\"",
+   "occ": [
+    {
+     "pos": 1972047,
+     "l": "\",\" \",Ae.createElement(jO,{onClick:this.onSwitchBranch},",
+     "r": "),\"?\");if(\"publish\"===c){const e=\"bypass\"===l.get(\"publi"
+    },
+    {
+     "pos": 1972551,
+     "l": "\",\" \",Ae.createElement(jO,{onClick:this.onSwitchBranch},",
+     "r": "),\"?\"))}if(\"commitSigning\"===c){const e=\"bypass\"===n.sig"
+    },
+    {
+     "pos": 1973559,
+     "l": "\",\" \",Ae.createElement(jO,{onClick:this.onSwitchBranch},",
+     "r": "),\"?\"))}return null}renderRuleFailurePopover(){const{bra"
+    }
+   ],
+   "total": 3
+  },
+  "\" that\"": {
+   "zh": "\" 那\"",
+   "occ": [
+    {
+     "pos": 1973353,
+     "l": "apply to the branch \",Ae.createElement(\"strong\",null,r),",
+     "r": ",\" \",e?\"would\":\"will\",\" prevent pushing\",e&&\", but you c"
+    },
+    {
+     "pos": 2281100,
+     "l": "?\"a commit\":\"commits\",\" on\",\" \",r?\"GitHub\":\"the remote\",",
+     "r": ",\" \",1===n.behind?\"does not\":\"do not\",\" exist on your ma"
+    }
+   ],
+   "total": 2
+  },
+  "\"Amending\"": {
+   "zh": "\"修改中\"",
+   "occ": [
+    {
+     "pos": 1974580,
+     "l": "mitting:e,commitToAmend:t}=this.props;return null!==t?e?",
+     "r": ":\"Amend\":e?\"Committing\":\"Commit\"}getCommittingButtonText"
+    }
+   ],
+   "total": 1
+  },
+  "\"Amend\"": {
+   "zh": "\"修改\"",
+   "occ": [
+    {
+     "pos": 1974591,
+     "l": "ommitToAmend:t}=this.props;return null!==t?e?\"Amending\":",
+     "r": ":e?\"Committing\":\"Commit\"}getCommittingButtonText(){const"
+    },
+    {
+     "pos": 3016498,
+     "l": "return this._showPopup({type:Bp.WarnForcePush,operation:",
+     "r": ",onBegin:()=>{this._startAmendingRepository(e,t,n,!0)}})"
+    }
+   ],
+   "total": 2
+  },
+  "\"Committing\"": {
+   "zh": "\"提交中\"",
+   "occ": [
+    {
+     "pos": 1974601,
+     "l": "nd:t}=this.props;return null!==t?e?\"Amending\":\"Amend\":e?",
+     "r": ":\"Commit\"}getCommittingButtonText(){const{branch:e}=this"
+    }
+   ],
+   "total": 1
+  },
+  "`${this.getButtonVerb()} last commit`": {
+   "zh": "`${this.getButtonVerb()} 上次提交`",
+   "occ": [
+    {
+     "pos": 1975337,
+     "l": "nd:e,commitButtonText:t}=this.props;return t||(null!==e?",
+     "r": ":this.getCommittingButtonTitle())}getButtonTooltip(e){re"
+    }
+   ],
+   "total": 1
+  },
+  "\"A commit summary is required to commit\"": {
+   "zh": "\"提交时需要提交摘要\"",
+   "occ": [
+    {
+     "pos": 1975489,
+     "l": "n e?this.getButtonTitle():KN(this.summaryOrPlaceholder)?",
+     "r": ":this.props.anyFilesSelected||!this.props.anyFilesAvaila"
+    }
+   ],
+   "total": 1
+  },
+  "\"Committing changes…\"": {
+   "zh": "\"正在提交更改…\"",
+   "occ": [
+    {
+     "pos": 1975642,
+     "l": "le||this.props.allowEmptyCommit?this.props.isCommitting?",
+     "r": ":void 0:\"Select one or more files to commit\"}renderSubmi"
+    }
+   ],
+   "total": 1
+  },
+  "\"Select one or more files to commit\"": {
+   "zh": "\"请选择一个或多个要提交的文件\"",
+   "occ": [
+    {
+     "pos": 1975671,
+     "l": "it?this.props.isCommitting?\"Committing changes…\":void 0:",
+     "r": "}renderSubmitButton(){const{isCommitting:e,isGeneratingC"
+    }
+   ],
+   "total": 1
+  },
+  "\"Great commit summaries contain fewer than 50 characters\"": {
+   "zh": "\"优秀的提交摘要要精简\"",
+   "occ": [
+    {
+     "pos": 1976415,
+     "l": "ragment,null,Ae.createElement(\"div\",{className:\"title\"},",
+     "r": "),Ae.createElement(\"div\",{className:\"description\"},\"Plac"
+    }
+   ],
+   "total": 1
+  },
+  "\"Place extra information in the description field.\"": {
+   "zh": "\"在描述字段中放置额外信息。\"",
+   "occ": [
+    {
+     "pos": 1976523,
+     "l": "ters\"),Ae.createElement(\"div\",{className:\"description\"},",
+     "r": ")),ariaLiveMessage:\"Great commit summaries contain fewer"
+    }
+   ],
+   "total": 1
+  },
+  "\"Great commit summaries contain fewer than 50 characters. Place extra information in the description field.\"": {
+   "zh": "\"优秀的提交摘要要精简. 在描述字段中放置额外信息。\"",
+   "occ": [
+    {
+     "pos": 1976593,
+     "l": "nformation in the description field.\")),ariaLiveMessage:",
+     "r": ",direction:Ir.NORTH,className:\"length-hint\",tooltipClass"
+    }
+   ],
+   "total": 1
+  },
+  "\"Description\"": {
+   "zh": "\"描述\"",
+   "occ": [
+    {
+     "pos": 1979919,
+     "l": "showInputLabels?\"Commit description\":void 0,placeholder:",
+     "r": ",value:this.state.commitMessage.description||\"\",onValueC"
+    }
+   ],
+   "total": 4
+  },
+  "\"Stashed changes\"": {
+   "zh": "\"暂存的更改\"",
+   "occ": [
+    {
+     "pos": 1989901,
+     "l": "t(\"div\",{className:\"header\"},Ae.createElement(\"h3\",null,",
+     "r": "),Ae.createElement(\"div\",{className:\"row\"},Ae.createElem"
+    }
+   ],
+   "total": 1
+  },
+  "\"Restore\"": {
+   "zh": "\"恢复\"",
+   "occ": [
+    {
+     "pos": 1989995,
+     "l": "iv\",{className:\"row\"},Ae.createElement(yN,{okButtonText:",
+     "r": ",okButtonDisabled:e||t,onOkButtonClick:this.onRestoreCli"
+    }
+   ],
+   "total": 2
+  },
+  "\"Discard\"": {
+   "zh": "\"放弃\"",
+   "occ": [
+    {
+     "pos": 1990080,
+     "l": "|t,onOkButtonClick:this.onRestoreClick,cancelButtonText:",
+     "r": ",cancelButtonDisabled:e||t,onCancelButtonClick:this.onDi"
+    },
+    {
+     "pos": 2598597,
+     "l": "N,null,Ae.createElement(yN,{destructive:!0,okButtonText:",
+     "r": "})))}onAskForConfirmationOnDiscardStashChanged=e=>{const"
+    }
+   ],
+   "total": 2
+  },
+  "\"This binary file has changed.\"": {
+   "zh": "\"此二进制文件已更改\"",
+   "occ": [
+    {
+     "pos": 2002704,
+     "l": "iff\"},Ae.createElement(\"div\",{className:\"image-header\"},",
+     "r": "),Ae.createElement(\"div\",{className:\"image-header\"},Ae.c"
+    }
+   ],
+   "total": 1
+  },
+  "\"Open file in external program.\"": {
+   "zh": "\"使用外部程序打开文件\"",
+   "occ": [
+    {
+     "pos": 2002827,
+     "l": "\"image-header\"},Ae.createElement(jO,{onClick:this.open},",
+     "r": ")))}}const _H=new Array,RH=jn(__dirname,\"highlighter.js\""
+    }
+   ],
+   "total": 1
+  },
+  "\"Expand Up\"": {
+   "zh": "\"展开上方\"",
+   "occ": [
+    {
+     "pos": 2010398,
+     "l": "mentInfo(e,t){switch(t){case ep.Up:return{icon:Pl,title:",
+     "r": ",handler:this.onExpandHunk(e,t)};case ep.Down:return{ico"
+    }
+   ],
+   "total": 1
+  },
+  "\"Expand Down\"": {
+   "zh": "\"展开下方\"",
+   "occ": [
+    {
+     "pos": 2010476,
+     "l": "is.onExpandHunk(e,t)};case ep.Down:return{icon:Ml,title:",
+     "r": ",handler:this.onExpandHunk(e-1,t)};case ep.Short:return{"
+    }
+   ],
+   "total": 1
+  },
+  "\"Expand All\"": {
+   "zh": "\"全部展开\"",
+   "occ": [
+    {
+     "pos": 2010559,
+     "l": "onExpandHunk(e-1,t)};case ep.Short:return{icon:Dl,title:",
+     "r": ",handler:this.onExpandHunk(e,t)}}throw new Error(`Unexpe"
+    }
+   ],
+   "total": 1
+  },
+  "\" to \"": {
+   "zh": "\" 到 \"",
+   "occ": [
+    {
+     "pos": 2012570,
+     "l": "ement(\"span\",{className:\"sr-only\"},\" \",\"Lines \",l.at(0),",
+     "r": ",l.at(-1),\" \",h===gS.Added?\"added\":h===gS.Deleted?\"delet"
+    },
+    {
+     "pos": 2676166,
+     "l": "n}`;return null!==e?Ae.createElement(Ae.Fragment,null,s,",
+     "r": ",Ae.createElement(\"strong\",null,e.name),\"…\"):s}onFilterL"
+    }
+   ],
+   "total": 2
+  },
+  "\"Copy\"": {
+   "zh": "\"复制\"",
+   "occ": [
+    {
+     "pos": 2037210,
+     "l": "get instanceof HTMLInputElement))return;const n=[{label:",
+     "r": ",role:t>0?\"copy\":void 0,enabled:t>0},{label:\"Select All\""
+    }
+   ],
+   "total": 1
+  },
+  "\"Select All\"": {
+   "zh": "\"全选\"",
+   "occ": [
+    {
+     "pos": 2037260,
+     "l": "label:\"Copy\",role:t>0?\"copy\":void 0,enabled:t>0},{label:",
+     "r": ",action:()=>this.onSelectAll()}],s=this.buildExpandMenuI"
+    }
+   ],
+   "total": 1
+  },
+  "\"Expand Whole File\"": {
+   "zh": "\"展开整个文件\"",
+   "occ": [
+    {
+     "pos": 2037783,
+     "l": "n this.canExpandDiff()?null===this.diffToRestore?{label:",
+     "r": ",action:this.onExpandWholeFile,enabled:1!==e.hunks.lengt"
+    }
+   ],
+   "total": 1
+  },
+  "\"Collapse Expanded Lines\"": {
+   "zh": "\"折叠扩展的行\"",
+   "occ": [
+    {
+     "pos": 2037904,
+     "l": "unks.length||e.hunks[0].expansionType!==ep.None}:{label:",
+     "r": ",action:this.onCollapseExpandedLines}:null}onExpandWhole"
+    }
+   ],
+   "total": 1
+  },
+  "\"Submodule changes\"": {
+   "zh": "\"子模块变更\"",
+   "occ": [
+    {
+     "pos": 2047226,
+     "l": "t(\"div\",{className:\"text\"},Te().createElement(\"h1\",null,",
+     "r": "))),this.renderSubmoduleInfo(),this.renderCommitChangeIn"
+    }
+   ],
+   "total": 1
+  },
+  "\"This is a submodule based on the repository\"": {
+   "zh": "\"这是一个基于代码库的子模块。\"",
+   "occ": [
+    {
+     "pos": 2047661,
+     "l": "Name:\"info-icon\"},Te().createElement(Te().Fragment,null,",
+     "r": ",\" \",Te().createElement(jO,{uri:`https://${e.hostname}/$"
+    }
+   ],
+   "total": 1
+  },
+  "\"modified and untracked\"": {
+   "zh": "\"修改过的和未跟踪的\"",
+   "occ": [
+    {
+     "pos": 2049063,
+     "l": "t t=e.status.untrackedChanges&&e.status.modifiedChanges?",
+     "r": ":e.status.untrackedChanges?\"untracked\":\"modified\";return"
+    }
+   ],
+   "total": 1
+  },
+  "\"untracked\"": {
+   "zh": "\"未跟踪的\"",
+   "occ": [
+    {
+     "pos": 2049114,
+     "l": "nges?\"modified and untracked\":e.status.untrackedChanges?",
+     "r": ":\"modified\";return this.renderSubmoduleDiffItem({octicon"
+    }
+   ],
+   "total": 4
+  },
+  "\"modified\"": {
+   "zh": "\"修改过的\"",
+   "occ": [
+    {
+     "pos": 2049126,
+     "l": "ed and untracked\":e.status.untrackedChanges?\"untracked\":",
+     "r": ";return this.renderSubmoduleDiffItem({octicon:dl,classNa"
+    }
+   ],
+   "total": 7
+  },
+  "\"This submodule has \"": {
+   "zh": "\"这个子模块有 \"",
+   "occ": [
+    {
+     "pos": 2049251,
+     "l": "\"untracked-icon\"},Te().createElement(Te().Fragment,null,",
+     "r": ",t,\" changes. Those changes must be committed inside of "
+    }
+   ],
+   "total": 1
+  },
+  "\" changes. Those changes must be committed inside of the submodule before they can be part of the parent repository.\"": {
+   "zh": "\" 更改。这些更改必须在子模块内提交后才能成为父仓库的一部分。\"",
+   "occ": [
+    {
+     "pos": 2049275,
+     "l": "reateElement(Te().Fragment,null,\"This submodule has \",t,",
+     "r": "))}renderSubmoduleDiffItem(e,t){return Te().createElemen"
+    }
+   ],
+   "total": 1
+  },
+  "\"Open this submodule on GitHub Desktop\"": {
+   "zh": "\"在 GitHub 桌面版中打开此子模块\"",
+   "occ": [
+    {
+     "pos": 2049717,
+     "l": ".createElement(\"span\",null,Te().createElement(rU,{title:",
+     "r": ",description:\"You can open this submodule on GitHub Desk"
+    }
+   ],
+   "total": 1
+  },
+  "\"You can open this submodule on GitHub Desktop as a normal repository to manage and commit any changes in it.\"": {
+   "zh": "\"你可以将这个子模块在 GitHub Desktop 中作为普通代码库打开，以便管理并提交其中的任何更改。\"",
+   "occ": [
+    {
+     "pos": 2049769,
+     "l": "tle:\"Open this submodule on GitHub Desktop\",description:",
+     "r": ",buttonText:\"Open Repository\",type:\"primary\",onClick:thi"
+    }
+   ],
+   "total": 1
+  },
+  "\"The diff is too large to be displayed by default.\"": {
+   "zh": "\"差异太大，无法默认显示。\"",
+   "occ": [
+    {
+     "pos": 2051278,
+     "l": "iv\",{className:\"description\"},Ae.createElement(\"p\",null,",
+     "r": "),Ae.createElement(\"p\",null,\"You can try to show it anyw"
+    }
+   ],
+   "total": 1
+  },
+  "\"You can try to show it anyway, but performance may be negatively impacted.\"": {
+   "zh": "\"你可以尝试强制显示，但可能会影响性能。\"",
+   "occ": [
+    {
+     "pos": 2051357,
+     "l": "to be displayed by default.\"),Ae.createElement(\"p\",null,",
+     "r": ")),Ae.createElement(Hr,{onClick:this.showLargeDiff},\"Sho"
+    }
+   ],
+   "total": 1
+  },
+  "\"The diff is too large to be displayed.\"": {
+   "zh": "\"差异太大，无法显示。\"",
+   "occ": [
+    {
+     "pos": 2051657,
+     "l": "lement(\"img\",{src:dU,alt:\"\"}),Ae.createElement(\"p\",null,",
+     "r": "))}renderLargeText(e){const t={text:e.text,hunks:e.hunks"
+    }
+   ],
+   "total": 1
+  },
+  "\"The file is empty\"": {
+   "zh": "\"空文件\"",
+   "occ": [
+    {
+     "pos": 2052076,
+     "l": "racked?Ae.createElement(\"div\",{className:\"panel empty\"},",
+     "r": "):this.props.file.status.kind===sp.Renamed?this.props.fi"
+    }
+   ],
+   "total": 1
+  },
+  "\"The file was renamed but not changed\"": {
+   "zh": "\"文件已重命名，但未进行更改\"",
+   "occ": [
+    {
+     "pos": 2052370,
+     "l": "s.\"):Ae.createElement(\"div\",{className:\"panel renamed\"},",
+     "r": "):dp(this.props.file.status)&&mp(this.props.file.status)"
+    }
+   ],
+   "total": 1
+  },
+  "\"The file is in conflict and must be resolved via the command line.\"": {
+   "zh": "\"文件冲突，必须通过命令行解决\"",
+   "occ": [
+    {
+     "pos": 2052514,
+     "l": "tatus)?Ae.createElement(\"div\",{className:\"panel empty\"},",
+     "r": "):this.props.hideWhitespaceInDiff?Ae.createElement(\"div\""
+    }
+   ],
+   "total": 1
+  },
+  "\"Only whitespace changes found\"": {
+   "zh": "\"仅找到空白更改\"",
+   "occ": [
+    {
+     "pos": 2052665,
+     "l": "InDiff?Ae.createElement(\"div\",{className:\"panel empty\"},",
+     "r": "):Ae.createElement(\"div\",{className:\"panel empty\"},\"No c"
+    }
+   ],
+   "total": 1
+  },
+  "\"No content changes found\"": {
+   "zh": "\"未找到更改内容\"",
+   "occ": [
+    {
+     "pos": 2052747,
+     "l": "ound\"):Ae.createElement(\"div\",{className:\"panel empty\"},",
+     "r": "):this.renderTextDiff(e)}renderSubmoduleDiff(e){return A"
+    }
+   ],
+   "total": 1
+  },
+  "\"Discard All Changes…\"": {
+   "zh": "\"放弃所有更改…\"",
+   "occ": [
+    {
+     "pos": 2076391,
+     "l": "nflictState||A_(this.props.workingDirectory);Lp([{label:",
+     "r": ",action:this.onDiscardAllChanges,enabled:t},{label:n?\"St"
+    }
+   ],
+   "total": 1
+  },
+  "\"Copy Paths\"": {
+   "zh": "\"复制路径\"",
+   "occ": [
+    {
+     "pos": 2076954,
+     "l": "lize(e.path))});getCopySelectedPathsMenuItem=e=>({label:",
+     "r": ",action:()=>{const n=e.map(e=>t.join(this.props.reposito"
+    }
+   ],
+   "total": 1
+  },
+  "\"Copy Relative Paths\"": {
+   "zh": "\"复制相对路径\"",
+   "occ": [
+    {
+     "pos": 2077128,
+     "l": "OL))}});getCopySelectedRelativePathsMenuItem=e=>({label:",
+     "r": ",action:()=>{const n=e.map(e=>t.normalize(e.path));m.cli"
+    }
+   ],
+   "total": 1
+  },
+  "`Open in ${n}`": {
+   "zh": "`打开于 ${n}`",
+   "occ": [
+    {
+     "pos": 2077462,
+     "l": "{const{externalEditorLabel:n}=this.props;return{label:n?",
+     "r": ":Hp,action:()=>{this.props.onOpenItemInExternalEditor(e."
+    }
+   ],
+   "total": 1
+  },
+  "\"Ignore File (Add to .gitignore)\"": {
+   "zh": "\"Ignore file (添加到 .gitignore)\"",
+   "occ": [
+    {
+     "pos": 2077970,
+     "l": "(1===l.length){const e=t.basename(s)!==OU;u.push({label:",
+     "r": ",action:()=>this.props.onIgnoreFile(s),enabled:e});const"
+    }
+   ],
+   "total": 1
+  },
+  "\"Include Selected Files\"": {
+   "zh": "\"包含所选文件\"",
+   "occ": [
+    {
+     "pos": 2078686,
+     "l": "*${e}`)})}),l.length>1?u.push({type:\"separator\"},{label:",
+     "r": ",action:()=>{a.map(e=>this.props.onIncludeChanged(e,!0))"
+    }
+   ],
+   "total": 1
+  },
+  "\"Exclude Selected Files\"": {
+   "zh": "\"排除所选文件\"",
+   "occ": [
+    {
+     "pos": 2078776,
+     "l": "=>{a.map(e=>this.props.onIncludeChanged(e,!0))}},{label:",
+     "r": ",action:()=>{a.map(e=>this.props.onIncludeChanged(e,!1))"
+    }
+   ],
+   "total": 1
+  },
+  "\"Summary (required)\"": {
+   "zh": "\"摘要(必填)\"",
+   "occ": [
+    {
+     "pos": 2079932,
+     "l": "ontextMenu(n)))};getPlaceholderMessage(e,n){if(!n)return",
+     "r": ";const s=e[0],i=(0,t.basename)(s.path);switch(s.status.k"
+    }
+   ],
+   "total": 1
+  },
+  "`Create ${i}`": {
+   "zh": "`创建 ${i}`",
+   "occ": [
+    {
+     "pos": 2080049,
+     "l": "itch(s.status.kind){case sp.New:case sp.Untracked:return",
+     "r": ";case sp.Deleted:return`Delete ${i}`;default:return`Upda"
+    }
+   ],
+   "total": 1
+  },
+  "`Delete ${i}`": {
+   "zh": "`删除 ${i}`",
+   "occ": [
+    {
+     "pos": 2080085,
+     "l": " sp.Untracked:return`Create ${i}`;case sp.Deleted:return",
+     "r": ";default:return`Update ${i}`}}onScroll=(e,t)=>{this.prop"
+    }
+   ],
+   "total": 1
+  },
+  "`Update ${i}`": {
+   "zh": "`更新 ${i}`",
+   "occ": [
+    {
+     "pos": 2080113,
+     "l": "${i}`;case sp.Deleted:return`Delete ${i}`;default:return",
+     "r": "}}onScroll=(e,t)=>{this.props.onChangesListScrolled(e)};"
+    }
+   ],
+   "total": 1
+  },
+  "\"Stashed Changes\"": {
+   "zh": "\"暂存的更改\"",
+   "occ": [
+    {
+     "pos": 2085340,
+     "l": "\",symbol:LU}),Ae.createElement(\"div\",{className:\"text\"},",
+     "r": "),Ae.createElement(Wr,{symbol:Bo}))}onChangedFileDoubleC"
+    }
+   ],
+   "total": 1
+  },
+  "\"Diff display\"": {
+   "zh": "\"差异显示\"",
+   "occ": [
+    {
+     "pos": 2102221,
+     "l": "set\",{role:\"radiogroup\"},Ae.createElement(\"legend\",null,",
+     "r": "),Ae.createElement(IN,{value:\"Unified\",checked:!this.pro"
+    }
+   ],
+   "total": 1
+  },
+  "\"Unified\"": {
+   "zh": "\"标准\"",
+   "occ": [
+    {
+     "pos": 2102319,
+     "l": ":\"Unified\",checked:!this.props.showSideBySideDiff,label:",
+     "r": ",onSelected:this.onUnifiedSelected}),Ae.createElement(IN"
+    }
+   ],
+   "total": 2
+  },
+  "\"Split\"": {
+   "zh": "\"分割\"",
+   "occ": [
+    {
+     "pos": 2102506,
+     "l": "ateElement(Ae.Fragment,null,Ae.createElement(\"div\",null,",
+     "r": ")),onSelected:this.onSideBySideSelected}))}renderHideWhi"
+    }
+   ],
+   "total": 2
+  },
+  "\"Whitespace\"": {
+   "zh": "\"空格\"",
+   "occ": [
+    {
+     "pos": 2102657,
+     "l": "eElement(\"fieldset\",null,Ae.createElement(\"legend\",null,",
+     "r": "),Ae.createElement(YF,{value:this.props.hideWhitespaceCh"
+    }
+   ],
+   "total": 1
+  },
+  "\"Hide Whitespace Changes\"": {
+   "zh": "\"隐藏空格更改\"",
+   "occ": [
+    {
+     "pos": 2102795,
+     "l": ".Off,onChange:this.onHideWhitespaceChangesChanged,label:",
+     "r": "}),this.props.isInteractiveDiff&&Ae.createElement(\"p\",{c"
+    }
+   ],
+   "total": 1
+  },
+  "\"Interacting with individual lines or hunks will be disabled while hiding whitespace.\"": {
+   "zh": "\"隐藏空格时将禁用与单行或块的交互。\"",
+   "occ": [
+    {
+     "pos": 2102903,
+     "l": "Diff&&Ae.createElement(\"p\",{className:\"secondary-text\"},",
+     "r": "))}}class WU extends Ae.Component{render(){const e=this."
+    }
+   ],
+   "total": 1
+  },
+  "\"Last fetched \"": {
+   "zh": "\"最后一次同步在 \"",
+   "occ": [
+    {
+     "pos": 2119661,
+     "l": "i)}function rW(e){return e?Ae.createElement(\"span\",null,",
+     "r": ",Ae.createElement(sB,{date:e})):\"Never fetched\"}!functio"
+    }
+   ],
+   "total": 1
+  },
+  "\"Never fetched\"": {
+   "zh": "\"从未获取\"",
+   "occ": [
+    {
+     "pos": 2119708,
+     "l": "an\",null,\"Last fetched \",Ae.createElement(sB,{date:e})):",
+     "r": "}!function(e){e.Fetch=\"fetch\",e.ForcePush=\"force-push\"}("
+    }
+   ],
+   "total": 1
+  },
+  "\"Hang on…\"": {
+   "zh": "\"请稍后...\"",
+   "occ": [
+    {
+     "pos": 2120795,
+     "l": "turn;const{description:t,title:n,kind:s}=e,i=`${n} ${t??",
+     "r": "}`,r=null===this.state.actionInProgress&&this.isPullPush"
+    },
+    {
+     "pos": 2123928,
+     "l": "tButtonProps(),title:e.title,description:e.description||",
+     "r": ",progressValue:e.value,icon:Cp,iconClassName:t?\"spin\":\"\""
+    },
+    {
+     "pos": 2268030,
+     "l": "idth()};render(){const e=this.props.progress,t=e.title||",
+     "r": ";return Ae.createElement(zA,{width:this.props.width.valu"
+    }
+   ],
+   "total": 3
+  },
+  "\"Publish repository\"": {
+   "zh": "\"发布存储库\"",
+   "occ": [
+    {
+     "pos": 2124121,
+     "l": "Ae.createElement(JU,{...this.defaultButtonProps(),title:",
+     "r": ",description:\"Publish this repository to GitHub\",classNa"
+    },
+    {
+     "pos": 2279576,
+     "l": "orate with others.\",discoverabilityContent:n,buttonText:",
+     "r": ",menuItemId:e,type:\"primary\",disabled:!t.enabled,onClick"
+    }
+   ],
+   "total": 2
+  },
+  "\"Publish this repository to GitHub\"": {
+   "zh": "\"将此仓库发布到GitHub\"",
+   "occ": [
+    {
+     "pos": 2124154,
+     "l": "ultButtonProps(),title:\"Publish repository\",description:",
+     "r": ",className:\"push-pull-button\",icon:Dd,style:XU.Subtitle,"
+    }
+   ],
+   "total": 1
+  },
+  "\"Rebase in progress\"": {
+   "zh": "\"正在重设变基\"",
+   "occ": [
+    {
+     "pos": 2124289,
+     "l": "XU.Subtitle,onClick:e})}detachedHeadButton(e){const t=e?",
+     "r": ":\"Cannot publish detached HEAD\";return Ae.createElement("
+    }
+   ],
+   "total": 1
+  },
+  "\"Publish branch\"": {
+   "zh": "\"发布分支\"",
+   "occ": [
+    {
+     "pos": 2124404,
+     "l": "Ae.createElement(JU,{...this.defaultButtonProps(),title:",
+     "r": ",description:t,icon:Dd,disabled:!0})}publishBranchButton"
+    },
+    {
+     "pos": 2124708,
+     "l": ".createElement(eW,{...this.defaultDropdownProps(),title:",
+     "r": ",description:s,icon:Dd,onClick:t,className:i,dropdownCon"
+    },
+    {
+     "pos": 2280529,
+     "l": "mId:t,description:i,discoverabilityContent:r,buttonText:",
+     "r": ",type:\"primary\",disabled:!n.enabled,onClick:this.onPubli"
+    }
+   ],
+   "total": 3
+  },
+  "\"Publish this branch to GitHub\"": {
+   "zh": "\"将此分支发布到GitHub\"",
+   "occ": [
+    {
+     "pos": 2124494,
+     "l": "n:Dd,disabled:!0})}publishBranchButton(e,t,n){const s=e?",
+     "r": ":\"Publish this branch to the remote\",i=Tr()(this.default"
+    }
+   ],
+   "total": 1
+  },
+  "\"Publish this branch to the remote\"": {
+   "zh": "\"将此分支发布到远程\"",
+   "occ": [
+    {
+     "pos": 2124526,
+     "l": "Button(e,t,n){const s=e?\"Publish this branch to GitHub\":",
+     "r": ",i=Tr()(this.defaultDropdownProps().className,\"nudge-arr"
+    }
+   ],
+   "total": 1
+  },
+  "`Fetch ${e}`": {
+   "zh": "`同步(拉取然后推送) ${e}`",
+   "occ": [
+    {
+     "pos": 2124866,
+     "l": "ontentRenderer([sW.Fetch])})}fetchButton(e,t,n){const s=",
+     "r": ";return Ae.createElement(JU,{...this.defaultButtonProps("
+    }
+   ],
+   "total": 1
+  },
+  "`Pull ${e} with rebase`": {
+   "zh": "`拉取 ${e} 至变基`",
+   "occ": [
+    {
+     "pos": 2125018,
+     "l": "icon:Cp,onClick:n})}pullButton(e,t,n,s,i,r,o){const a=i?",
+     "r": ":`Pull ${e}`,l=[sW.Fetch];return r!==Uk.NotAvailable&&l."
+    }
+   ],
+   "total": 1
+  },
+  "`Pull ${e}`": {
+   "zh": "`拉取 ${e}`",
+   "occ": [
+    {
+     "pos": 2125042,
+     "l": "Button(e,t,n,s,i,r,o){const a=i?`Pull ${e} with rebase`:",
+     "r": ",l=[sW.Fetch];return r!==Uk.NotAvailable&&l.push(sW.Forc"
+    }
+   ],
+   "total": 1
+  },
+  "`Push ${e}`": {
+   "zh": "`推送 ${e}`",
+   "occ": [
+    {
+     "pos": 2125488,
+     "l": ".createElement(eW,{...this.defaultDropdownProps(),title:",
+     "r": ",description:rW(s),icon:so,onClick:i,dropdownContentRend"
+    }
+   ],
+   "total": 1
+  },
+  "`Force push ${e}`": {
+   "zh": "`强制推送 ${e}`",
+   "occ": [
+    {
+     "pos": 2125706,
+     "l": ".createElement(eW,{...this.defaultDropdownProps(),title:",
+     "r": ",description:rW(s),icon:oW,onClick:i,dropdownContentRend"
+    }
+   ],
+   "total": 1
+  },
+  "\"Your branch must be published before opening a pull request.\"": {
+   "zh": "\"您的分支必须在打开拉取请求之前发布。\"",
+   "occ": [
+    {
+     "pos": 2126537,
+     "l": "l,Ae.createElement(\"p\",{id:\"push-branch-commits-title\"},",
+     "r": "),Ae.createElement(\"p\",{id:\"push-branch-commits-message\""
+    }
+   ],
+   "total": 1
+  },
+  "\"Would you like to publish \"": {
+   "zh": "\"发布 \"",
+   "occ": [
+    {
+     "pos": 2126657,
+     "l": "Ae.createElement(\"p\",{id:\"push-branch-commits-message\"},",
+     "r": ",Ae.createElement(TN,null,this.props.branch.name),\" now "
+    }
+   ],
+   "total": 1
+  },
+  "\" now and open a pull request?\"": {
+   "zh": "\" 并且拉取？\"",
+   "occ": [
+    {
+     "pos": 2126735,
+     "l": "lish \",Ae.createElement(TN,null,this.props.branch.name),",
+     "r": "));const e=(n=\"local commit\",1===(t=this.props.unPushedC"
+    }
+   ],
+   "total": 1
+  },
+  "\"You have \"": {
+   "zh": "\"你有 \"",
+   "occ": [
+    {
+     "pos": 2126950,
+     "l": "l,Ae.createElement(\"p\",{id:\"push-branch-commits-title\"},",
+     "r": ",e,\" that haven't been pushed to the remote yet.\"),Ae.cr"
+    },
+    {
+     "pos": 2278312,
+     "l": ".files.files.length,r=Ae.createElement(Ae.Fragment,null,",
+     "r": ",i,\" \",1===i?\"change\":\"changes\",\" in progress that you h"
+    }
+   ],
+   "total": 2
+  },
+  "\" that haven't been pushed to the remote yet.\"": {
+   "zh": "\" 尚未推送到远程的提交。\"",
+   "occ": [
+    {
+     "pos": 2126964,
+     "l": "ment(\"p\",{id:\"push-branch-commits-title\"},\"You have \",e,",
+     "r": "),Ae.createElement(\"p\",{id:\"push-branch-commits-message\""
+    }
+   ],
+   "total": 1
+  },
+  "\"Would you like to push your changes to\"": {
+   "zh": "\"推送更改到\"",
+   "occ": [
+    {
+     "pos": 2127068,
+     "l": "Ae.createElement(\"p\",{id:\"push-branch-commits-message\"},",
+     "r": ",\" \",Ae.createElement(TN,null,this.props.branch.name),\" "
+    }
+   ],
+   "total": 1
+  },
+  "\" before creating your pull request?\"": {
+   "zh": "\" 在创建拉取请求之前？\"",
+   "occ": [
+    {
+     "pos": 2127162,
+     "l": "o\",\" \",Ae.createElement(TN,null,this.props.branch.name),",
+     "r": "))}renderDialogTitle(){return lW(this.props.unPushedComm"
+    }
+   ],
+   "total": 1
+  },
+  "\"Publish Branch?\"": {
+   "zh": "\"发布分支?\"",
+   "occ": [
+    {
+     "pos": 2127260,
+     "l": "nderDialogTitle(){return lW(this.props.unPushedCommits)?",
+     "r": ":\"Push Local Changes?\"}renderButtonGroup(){return lW(thi"
+    }
+   ],
+   "total": 1
+  },
+  "\"Publish Branch\"": {
+   "zh": "\"发布分支\"",
+   "occ": [
+    {
+     "pos": 2127392,
+     "l": "rops.unPushedCommits)?Ae.createElement(yN,{okButtonText:",
+     "r": "}):Ae.createElement(yN,{okButtonText:\"Push Commits\",canc"
+    }
+   ],
+   "total": 1
+  },
+  "\"Push Commits\"": {
+   "zh": "\"推送提交\"",
+   "occ": [
+    {
+     "pos": 2127445,
+     "l": "xt:\"Publish Branch\"}):Ae.createElement(yN,{okButtonText:",
+     "r": ",cancelButtonText:\"Create Without Pushing\",onCancelButto"
+    }
+   ],
+   "total": 1
+  },
+  "\"Sorry, I can't find that branch\"": {
+   "zh": "\"抱歉，未找到分支\"",
+   "occ": [
+    {
+     "pos": 2128728,
+     "l": "ge\",alt:\"\"}),Ae.createElement(\"div\",{className:\"title\"},",
+     "r": "),Ae.createElement(\"div\",{className:\"subtitle\"},\"Do you "
+    },
+    {
+     "pos": 2129268,
+     "l": "{className:\"no-branches\"},this.props.noBranchesMessage??",
+     "r": ")}}function pW(e){const{branch:t,onRenameBranch:n,onView"
+    }
+   ],
+   "total": 2
+  },
+  "\"Do you want to create a new branch instead?\"": {
+   "zh": "\"是否创建新分支？\"",
+   "occ": [
+    {
+     "pos": 2128809,
+     "l": " branch\"),Ae.createElement(\"div\",{className:\"subtitle\"},",
+     "r": "),Ae.createElement(Hr,{className:\"create-branch-button\","
+    }
+   ],
+   "total": 1
+  },
+  "\"to quickly create a new branch from anywhere within the app\"": {
+   "zh": "\"可快速创建分支\"",
+   "occ": [
+    {
+     "pos": 2129125,
+     "l": "arwinKeys:[\"⌘\",\"⇧\",\"N\"],keys:[\"Ctrl\",\"Shift\",\"N\"]}),\" \",",
+     "r": ")):Ae.createElement(\"div\",{className:\"no-branches\"},this"
+    }
+   ],
+   "total": 1
+  },
+  "\"Rename…\"": {
+   "zh": "\"重命名\"",
+   "occ": [
+    {
+     "pos": 2129493,
+     "l": "ktree:o}=e,a=new Array;return void 0!==n&&a.push({label:",
+     "r": ",action:()=>n(t.name),enabled:t.type===vb.Local}),a.push"
+    },
+    {
+     "pos": 2264788,
+     "l": "asename(n),l=new Array;return void 0!==r&&l.push({label:",
+     "r": ",action:()=>r(n),enabled:!s&&!i}),l.push({label:\"Copy Wo"
+    }
+   ],
+   "total": 2
+  },
+  "\"Copy Branch Name\"": {
+   "zh": "\"复制分支名\"",
+   "occ": [
+    {
+     "pos": 2129566,
+     "l": "()=>n(t.name),enabled:t.type===vb.Local}),a.push({label:",
+     "r": ",action:()=>m.clipboard.writeText(t.name)}),void 0!==s&&"
+    }
+   ],
+   "total": 1
+  },
+  "\"Delete…\"": {
+   "zh": "\"删除\"",
+   "occ": [
+    {
+     "pos": 2129893,
+     "l": "}),a.push({type:\"separator\"}),void 0!==r&&a.push({label:",
+     "r": ",action:()=>r(t.name)}),a}const mW=new Map;class fW exte"
+    },
+    {
+     "pos": 2265030,
+     "l": "}),l.push({type:\"separator\"}),void 0!==o&&l.push({label:",
+     "r": ",action:()=>o(n),enabled:!s&&!i}),l}class f$ extends Ae."
+    }
+   ],
+   "total": 2
+  },
+  "\"Default Branch\"": {
+   "zh": "\"默认分支\"",
+   "occ": [
+    {
+     "pos": 2133772,
+     "l": "oupLabel(t)):null};getGroupLabel(e){return\"default\"===e?",
+     "r": ":\"recent\"===e?\"Recent Branches\":\"other\"===e?\"Other Branc"
+    }
+   ],
+   "total": 1
+  },
+  "\"Recent Branches\"": {
+   "zh": "\"最近分支\"",
+   "occ": [
+    {
+     "pos": 2133802,
+     "l": "el(e){return\"default\"===e?\"Default Branch\":\"recent\"===e?",
+     "r": ":\"other\"===e?\"Other Branches\":ht(0,`Unknown identifier: "
+    }
+   ],
+   "total": 1
+  },
+  "`Unknown identifier: ${e}`": {
+   "zh": "`未知标识符: ${e}`",
+   "occ": [
+    {
+     "pos": 2133854,
+     "l": "==e?\"Recent Branches\":\"other\"===e?\"Other Branches\":ht(0,",
+     "r": ")}onRenderNoItems=()=>Ae.createElement(dW,{onCreateNewBr"
+    }
+   ],
+   "total": 1
+  },
+  "\"New Branch\"": {
+   "zh": "\"新建分支\"",
+   "occ": [
+    {
+     "pos": 2134197,
+     "l": "ame:\"new-branch-button\",onClick:this.onCreateNewBranch},",
+     "r": "):null;onItemClick=(e,t)=>{this.props.onItemClick&&this."
+    },
+    {
+     "pos": 2236906,
+     "l": "\",symbol:Dh}),Ae.createElement(\"div\",{className:\"name\"},",
+     "r": ")):null;onMouseUpNewBranchDrop=async()=>{const{dragData:"
+    }
+   ],
+   "total": 3
+  },
+  "\"sandboxed-markdown-component\"": {
+   "zh": "\"沙盒 Markdown 组件\"",
+   "occ": [
+    {
+     "pos": 2229788,
+     "l": "frameContainingDivRef},Ae.createElement(\"iframe\",{title:",
+     "r": ",className:\"sandboxed-markdown-component\",sandbox:\"allow"
+    }
+   ],
+   "total": 2
+  },
+  "`Choose a branch to merge into ${e.name}`": {
+   "zh": "`选择一个分支合并到 ${e.name}`",
+   "occ": [
+    {
+     "pos": 2234423,
+     "l": "ssName:\"merge-button\",onClick:this.onMergeClick,tooltip:",
+     "r": "},Ae.createElement(Wr,{className:\"icon\",symbol:Hl}),\"Cho"
+    }
+   ],
+   "total": 1
+  },
+  "\"Choose a branch to merge into \"": {
+   "zh": "\"选择一个分支合并到 \"",
+   "occ": [
+    {
+     "pos": 2234516,
+     "l": "me}`},Ae.createElement(Wr,{className:\"icon\",symbol:Hl}),",
+     "r": ",Ae.createElement(\"strong\",null,e.name)))}renderOpenPull"
+    }
+   ],
+   "total": 1
+  },
+  "\"Re-run Failed Checks\"": {
+   "zh": "\"重新运行失败的检查\"",
+   "occ": [
+    {
+     "pos": 2249761,
+     "l": "props.canReRunFailed&&this.failedChecksExist?Lp([{label:",
+     "r": ",action:()=>this.props.onRerunChecks(!0)},{label:\"Re-run"
+    }
+   ],
+   "total": 1
+  },
+  "\"Re-run All Checks\"": {
+   "zh": "\"重新运行所有检查\"",
+   "occ": [
+    {
+     "pos": 2249832,
+     "l": "Checks\",action:()=>this.props.onRerunChecks(!0)},{label:",
+     "r": ",action:()=>this.props.onRerunChecks(!1)}]):this.props.o"
+    }
+   ],
+   "total": 1
+  },
+  "\"Current Branch\"": {
+   "zh": "\"当前分支\"",
+   "occ": [
+    {
+     "pos": 2256701,
+     "l": "ip:r}=n,{conflictState:o}=i,a=r.kind;let l,c,h,u,d=Ol,p=",
+     "r": ",m=!0,f=!1;if(this.props.currentPullRequest&&(d=Wl),r.ki"
+    }
+   ],
+   "total": 1
+  },
+  "`Current branch is ${r.ref}`": {
+   "zh": "`当前分支是 ${r.ref}`",
+   "occ": [
+    {
+     "pos": 2256833,
+     "l": "=hr.Unknown)return null;if(r.kind===hr.Unborn)c=r.ref,h=",
+     "r": ",m=n.allBranches.some(e=>!e.isDesktopForkRemoteBranch);e"
+    }
+   ],
+   "total": 1
+  },
+  "\"Rebasing branch\"": {
+   "zh": "\"变基分支\"",
+   "occ": [
+    {
+     "pos": 2257300,
+     "l": "=Cp,l=\"spin\",m=!1):null!==o&&at(o)&&(c=o.targetBranch,p=",
+     "r": ",d=Ol,m=!1,f=!0,h=`Rebasing ${o.targetBranch}`);const g="
+    }
+   ],
+   "total": 1
+  },
+  "`Rebasing ${o.targetBranch}`": {
+   "zh": "`变基中 ${o.targetBranch}`",
+   "occ": [
+    {
+     "pos": 2257335,
+     "l": "&(c=o.targetBranch,p=\"Rebasing branch\",d=Ol,m=!1,f=!0,h=",
+     "r": ");const g=this.props.isOpen,y=g&&m?\"open\":\"closed\",v=Tr("
+    }
+   ],
+   "total": 1
+  },
+  "\"Reverting…\"": {
+   "zh": "\"恢复...\"",
+   "occ": [
+    {
+     "pos": 2268275,
+     "l": "on:\"Revert progress button\"},Ae.createElement(JU,{title:",
+     "r": ",description:t,progressValue:e.value,className:\"revert-p"
+    }
+   ],
+   "total": 1
+  },
+  "\" menu or\"": {
+   "zh": "\"菜单 或 快捷键:\"",
+   "occ": [
+    {
+     "pos": 2275437,
+     "l": "(\" -> \")}(e);return Ae.createElement(Ae.Fragment,null,t,",
+     "r": ",\" \",this.renderDiscoverabilityKeyboardShortcut(e))}rend"
+    }
+   ],
+   "total": 1
+  },
+  "`Could not find matching menu item for ${e}`": {
+   "zh": "`找不到的匹配菜单项 ${e}`",
+   "occ": [
+    {
+     "pos": 2275715,
+     "l": " i=this.getMenuItemInfo(e);return void 0===i?(log.error(",
+     "r": "),null):Ae.createElement(oU,{title:t,description:n,disco"
+    },
+    {
+     "pos": 2276858,
+     "l": "r\";if(void 0===this.getMenuItemInfo(e))return log.error(",
+     "r": "),null;if(void 0===this.getMenuItemInfo(\"preferences\"))r"
+    },
+    {
+     "pos": 2276974,
+     "l": "===this.getMenuItemInfo(\"preferences\"))return log.error(",
+     "r": "),null;const t=Ae.createElement(Ae.Fragment,null,\"Select"
+    },
+    {
+     "pos": 2279079,
+     "l": "=this.getMenuItemInfo(e);if(void 0===t)return log.error(",
+     "r": "),null;const n=Ae.createElement(Ae.Fragment,null,\"Always"
+    }
+   ],
+   "total": 4
+  },
+  "`View the files of your repository in ${e}`": {
+   "zh": "`在资源管理器中查看存储库`",
+   "occ": [
+    {
+     "pos": 2276063,
+     "l": "rn this.renderMenuBackedAction(\"open-working-directory\",",
+     "r": ",void 0,this.onShowInFileManagerClicked)}onShowInFileMan"
+    }
+   ],
+   "total": 1
+  },
+  "\"Open the repository page on GitHub in your browser\"": {
+   "zh": "\"在浏览器中查看存储库\"",
+   "occ": [
+    {
+     "pos": 2276383,
+     "l": "this.renderMenuBackedAction(\"view-repository-on-github\",",
+     "r": ",void 0,this.onViewOnGitHubClicked):null}onViewOnGitHubC"
+    }
+   ],
+   "total": 1
+  },
+  "\"Select your editor in\"": {
+   "zh": "\"选择编辑器：\"",
+   "occ": [
+    {
+     "pos": 2277067,
+     "l": "r ${e}`),null;const t=Ae.createElement(Ae.Fragment,null,",
+     "r": ",\" \",Ae.createElement(jO,{onClick:this.openIntegrationPr"
+    }
+   ],
+   "total": 1
+  },
+  "\"Open the repository in your external editor\"": {
+   "zh": "\"在文件管理器中查看存储库\"",
+   "occ": [
+    {
+     "pos": 2277207,
+     "l": "nces},\"Settings\"));return this.renderMenuBackedAction(e,",
+     "r": ",t,this.onOpenInExternalEditorClicked)}onOpenInExternalE"
+    }
+   ],
+   "total": 1
+  },
+  "\"change\"": {
+   "zh": "\"项更改\"",
+   "occ": [
+    {
+     "pos": 2278336,
+     "l": ".createElement(Ae.Fragment,null,\"You have \",i,\" \",1===i?",
+     "r": ":\"changes\",\" in progress that you have not yet committed"
+    }
+   ],
+   "total": 5
+  },
+  "\"changes\"": {
+   "zh": "\"项更改\"",
+   "occ": [
+    {
+     "pos": 2278345,
+     "l": "ement(Ae.Fragment,null,\"You have \",i,\" \",1===i?\"change\":",
+     "r": ",\" in progress that you have not yet committed.\"),o=Ae.c"
+    }
+   ],
+   "total": 2
+  },
+  "\" in progress that you have not yet committed.\"": {
+   "zh": "\"在你的程序中，您尚未提交。\"",
+   "occ": [
+    {
+     "pos": 2278355,
+     "l": "ragment,null,\"You have \",i,\" \",1===i?\"change\":\"changes\",",
+     "r": "),o=Ae.createElement(Ae.Fragment,null,\"When a stash exis"
+    }
+   ],
+   "total": 1
+  },
+  "\"When a stash exists, access it at the bottom of the Changes tab to the left.\"": {
+   "zh": "\"当暂存更改存在时，可以在左侧的“更改”选项卡的底部查看这些暂存的更改。\"",
+   "occ": [
+    {
+     "pos": 2278440,
+     "l": "ot yet committed.\"),o=Ae.createElement(Ae.Fragment,null,",
+     "r": "),a=\"toggle-stashed-changes\",l=this.getMenuItemInfo(a);r"
+    }
+   ],
+   "total": 1
+  },
+  "\"View your stashed changes\"": {
+   "zh": "\"查看暂存更改\"",
+   "occ": [
+    {
+     "pos": 2278705,
+     "l": "ull):Ae.createElement(oU,{key:\"view-stash-action\",title:",
+     "r": ",menuItemId:a,description:r,discoverabilityContent:o,but"
+    }
+   ],
+   "total": 1
+  },
+  "\"View stash\"": {
+   "zh": "\"查看暂存\"",
+   "occ": [
+    {
+     "pos": 2278796,
+     "l": "mId:a,description:r,discoverabilityContent:o,buttonText:",
+     "r": ",type:\"primary\",disabled:null!==l&&!l.enabled,onClick:th"
+    }
+   ],
+   "total": 1
+  },
+  "\"Always available in the toolbar for local repositories or\"": {
+   "zh": "\"使用快捷键\"",
+   "occ": [
+    {
+     "pos": 2279172,
+     "l": "r ${e}`),null;const n=Ae.createElement(Ae.Fragment,null,",
+     "r": ",\" \",this.renderDiscoverabilityKeyboardShortcut(t));retu"
+    }
+   ],
+   "total": 1
+  },
+  "\"Publish your repository to GitHub\"": {
+   "zh": "\"将仓库发布到GitHub\"",
+   "occ": [
+    {
+     "pos": 2279349,
+     "l": "createElement(oU,{key:\"publish-repository-action\",title:",
+     "r": ",description:\"This repository is currently only availabl"
+    }
+   ],
+   "total": 1
+  },
+  "\"This repository is currently only available on your local machine. By publishing it on GitHub you can share it, and collaborate with others.\"": {
+   "zh": "\"此仓库当前仅在本地计算机上可用。通过在GitHub上发布，您可以共享它，并与其他人协作。\"",
+   "occ": [
+    {
+     "pos": 2279397,
+     "l": "\",title:\"Publish your repository to GitHub\",description:",
+     "r": ",discoverabilityContent:n,buttonText:\"Publish repository"
+    }
+   ],
+   "total": 1
+  },
+  "\"The current branch (\"": {
+   "zh": "\"当前分支(\"",
+   "occ": [
+    {
+     "pos": 2280032,
+     "l": "ry.gitHubRepository,i=Ae.createElement(Ae.Fragment,null,",
+     "r": ",Ae.createElement(TN,null,e.branch.name),\") hasn't been "
+    },
+    {
+     "pos": 2280957,
+     "l": "ry.gitHubRepository,o=Ae.createElement(Ae.Fragment,null,",
+     "r": ",Ae.createElement(TN,null,e.branch.name),\") has\",\" \",1=="
+    },
+    {
+     "pos": 2282889,
+     "l": "quest'\"),null;const n=Ae.createElement(Ae.Fragment,null,",
+     "r": ",Ae.createElement(TN,null,e.branch.name),\") is already p"
+    },
+    {
+     "pos": 2283623,
+     "l": " Request\",description:Ae.createElement(Ae.Fragment,null,",
+     "r": ",Ae.createElement(TN,null,e.branch.name),\") is already p"
+    }
+   ],
+   "total": 4
+  },
+  "\") hasn't been published to the remote yet. By publishing it \"": {
+   "zh": "\")尚未发布到远程。通过发布它 \"",
+   "occ": [
+    {
+     "pos": 2280095,
+     "l": "rrent branch (\",Ae.createElement(TN,null,e.branch.name),",
+     "r": ",s?\"to GitHub\":\"\",\" you can share it, \",s?\"open a pull r"
+    }
+   ],
+   "total": 1
+  },
+  "\"to GitHub\"": {
+   "zh": "\"到 GitHub\"",
+   "occ": [
+    {
+     "pos": 2280160,
+     "l": " been published to the remote yet. By publishing it \",s?",
+     "r": ":\"\",\" you can share it, \",s?\"open a pull request, \":\"\",\""
+    }
+   ],
+   "total": 1
+  },
+  "\" you can share it, \"": {
+   "zh": "\" 你可以分享, \"",
+   "occ": [
+    {
+     "pos": 2280175,
+     "l": " to the remote yet. By publishing it \",s?\"to GitHub\":\"\",",
+     "r": ",s?\"open a pull request, \":\"\",\"and collaborate with othe"
+    }
+   ],
+   "total": 1
+  },
+  "\"open a pull request, \"": {
+   "zh": "\"打开拉取请求 \"",
+   "occ": [
+    {
+     "pos": 2280199,
+     "l": "ublishing it \",s?\"to GitHub\":\"\",\" you can share it, \",s?",
+     "r": ":\"\",\"and collaborate with others.\"),r=Ae.createElement(A"
+    }
+   ],
+   "total": 1
+  },
+  "\"and collaborate with others.\"": {
+   "zh": "\"并与他人合作。\"",
+   "occ": [
+    {
+     "pos": 2280226,
+     "l": "\":\"\",\" you can share it, \",s?\"open a pull request, \":\"\",",
+     "r": "),r=Ae.createElement(Ae.Fragment,null,\"Always available "
+    }
+   ],
+   "total": 1
+  },
+  "\"Publish your branch\"": {
+   "zh": "\"发布分支\"",
+   "occ": [
+    {
+     "pos": 2280444,
+     "l": " Ae.createElement(oU,{key:\"publish-branch-action\",title:",
+     "r": ",menuItemId:t,description:i,discoverabilityContent:r,but"
+    }
+   ],
+   "total": 1
+  },
+  "\") has\"": {
+   "zh": "\")有\"",
+   "occ": [
+    {
+     "pos": 2281020,
+     "l": "rrent branch (\",Ae.createElement(TN,null,e.branch.name),",
+     "r": ",\" \",1===n.behind?\"a commit\":\"commits\",\" on\",\" \",r?\"GitH"
+    }
+   ],
+   "total": 1
+  },
+  "\"a commit\"": {
+   "zh": "\"1项提交\"",
+   "occ": [
+    {
+     "pos": 2281045,
+     "l": "Element(TN,null,e.branch.name),\") has\",\" \",1===n.behind?",
+     "r": ":\"commits\",\" on\",\" \",r?\"GitHub\":\"the remote\",\" that\",\" \""
+    }
+   ],
+   "total": 1
+  },
+  "\"commits\"": {
+   "zh": "\"多项提交\"",
+   "occ": [
+    {
+     "pos": 2281056,
+     "l": "null,e.branch.name),\") has\",\" \",1===n.behind?\"a commit\":",
+     "r": ",\" on\",\" \",r?\"GitHub\":\"the remote\",\" that\",\" \",1===n.beh"
+    },
+    {
+     "pos": 2281832,
+     "l": "epository.gitHubRepository,a=[],l=[];n.ahead>0&&(a.push(",
+     "r": "),l.push(1===n.ahead?\"1 local commit\":`${qE(n.ahead)} lo"
+    },
+    {
+     "pos": 2870626,
+     "l": "ures.put(i)})}async recordCommit(){await this.increment(",
+     "r": "),kO(vO)}recordCommitUndone=e=>this.increment(e?\"commits"
+    }
+   ],
+   "total": 20
+  },
+  "\" on\"": {
+   "zh": "\" 在\"",
+   "occ": [
+    {
+     "pos": 2281066,
+     "l": "nch.name),\") has\",\" \",1===n.behind?\"a commit\":\"commits\",",
+     "r": ",\" \",r?\"GitHub\":\"the remote\",\" that\",\" \",1===n.behind?\"d"
+    },
+    {
+     "pos": 2601180,
+     "l": ",Ae.createElement(TN,null,\"@\",this.props.account.login),",
+     "r": ",\" \",Ae.createElement(jO,{uri:yi(e.endpoint)},e.friendly"
+    }
+   ],
+   "total": 2
+  },
+  "\"the remote\"": {
+   "zh": "\"远程\"",
+   "occ": [
+    {
+     "pos": 2281087,
+     "l": ",1===n.behind?\"a commit\":\"commits\",\" on\",\" \",r?\"GitHub\":",
+     "r": ",\" that\",\" \",1===n.behind?\"does not\":\"do not\",\" exist on"
+    }
+   ],
+   "total": 2
+  },
+  "\"does not\"": {
+   "zh": "\"不是\"",
+   "occ": [
+    {
+     "pos": 2281125,
+     "l": "n\",\" \",r?\"GitHub\":\"the remote\",\" that\",\" \",1===n.behind?",
+     "r": ":\"do not\",\" exist on your machine.\"),a=Ae.createElement("
+    }
+   ],
+   "total": 1
+  },
+  "\"do not\"": {
+   "zh": "\"不要\"",
+   "occ": [
+    {
+     "pos": 2281136,
+     "l": "itHub\":\"the remote\",\" that\",\" \",1===n.behind?\"does not\":",
+     "r": ",\" exist on your machine.\"),a=Ae.createElement(Ae.Fragme"
+    }
+   ],
+   "total": 1
+  },
+  "\" exist on your machine.\"": {
+   "zh": "\" 存在于您的计算机上。\"",
+   "occ": [
+    {
+     "pos": 2281145,
+     "l": "he remote\",\" that\",\" \",1===n.behind?\"does not\":\"do not\",",
+     "r": "),a=Ae.createElement(Ae.Fragment,null,\"Always available "
+    }
+   ],
+   "total": 1
+  },
+  "\"Always available in the toolbar when there are remote changes or\"": {
+   "zh": "\"存储库菜单 或 快捷键\"",
+   "occ": [
+    {
+     "pos": 2281208,
+     "l": " on your machine.\"),a=Ae.createElement(Ae.Fragment,null,",
+     "r": ",\" \",this.renderDiscoverabilityKeyboardShortcut(i)),l=`P"
+    }
+   ],
+   "total": 1
+  },
+  "`Pull ${t.name}`": {
+   "zh": "`拉取 ${t.name}`",
+   "occ": [
+    {
+     "pos": 2281414,
+     "l": "behind?\"commit\":\"commits\"} from the ${t.name} remote`,c=",
+     "r": ";return Ae.createElement(oU,{key:\"pull-branch-action\",ti"
+    }
+   ],
+   "total": 1
+  },
+  "\"1 local commit\"": {
+   "zh": "\"1 个本地提交\"",
+   "occ": [
+    {
+     "pos": 2281862,
+     "l": "],l=[];n.ahead>0&&(a.push(\"commits\"),l.push(1===n.ahead?",
+     "r": ":`${qE(n.ahead)} local commits`)),null!==s&&s.length>0&&"
+    }
+   ],
+   "total": 1
+  },
+  "`${qE(n.ahead)} local commits`": {
+   "zh": "`${qE(n.ahead)} 个本地提交`",
+   "occ": [
+    {
+     "pos": 2281879,
+     "l": "&(a.push(\"commits\"),l.push(1===n.ahead?\"1 local commit\":",
+     "r": ")),null!==s&&s.length>0&&(a.push(\"tags\"),l.push(1===s.le"
+    }
+   ],
+   "total": 1
+  },
+  "`You have ${l.join(\" and \")} waiting to be pushed to ${o?\"GitHub\":\"the remote\"}.`": {
+   "zh": "`你有 ${l.join(\" and \")} 等待被推送到 ${o?\"GitHub\":\"远程\"}.`",
+   "occ": [
+    {
+     "pos": 2282011,
+     "l": "h(1===s.length?\"1 tag\":`${qE(s.length)} tags`));const c=",
+     "r": ",h=Ae.createElement(Ae.Fragment,null,\"Always available i"
+    }
+   ],
+   "total": 1
+  },
+  "\"Always available in the toolbar when there are local commits waiting to be pushed or \"": {
+   "zh": "\"存储库菜单 或 快捷键:\"",
+   "occ": [
+    {
+     "pos": 2282129,
+     "l": "ub\":\"the remote\"}.`,h=Ae.createElement(Ae.Fragment,null,",
+     "r": ",this.renderDiscoverabilityKeyboardShortcut(r)),u=`Push "
+    }
+   ],
+   "total": 1
+  },
+  "`Push ${a.join(\" and \")} to the ${t.name} remote`": {
+   "zh": "`推送 ${a.join(\" and \")} 到远程 ${t.name}`",
+   "occ": [
+    {
+     "pos": 2282266,
+     "l": "d or \",this.renderDiscoverabilityKeyboardShortcut(r)),u=",
+     "r": ",d=`Push ${t.name}`;return Ae.createElement(oU,{key:\"pus"
+    }
+   ],
+   "total": 1
+  },
+  "`Push ${t.name}`": {
+   "zh": "`推送 ${t.name}`",
+   "occ": [
+    {
+     "pos": 2282318,
+     "l": "),u=`Push ${a.join(\" and \")} to the ${t.name} remote`,d=",
+     "r": ";return Ae.createElement(oU,{key:\"push-branch-action\",ti"
+    }
+   ],
+   "total": 1
+  },
+  "\"Create a Pull Request from your current branch\"": {
+   "zh": "\"从当前分支创建拉取请求\"",
+   "occ": [
+    {
+     "pos": 2283217,
+     "l": "u item for 'preview-pull-request'\"),null;const i={title:",
+     "r": ",label:\"Create Pull Request\",description:n,id:bb.CreateP"
+    }
+   ],
+   "total": 1
+  },
+  "\"Create Pull Request\"": {
+   "zh": "\"创建拉取请求\"",
+   "occ": [
+    {
+     "pos": 2283272,
+     "l": ":\"Create a Pull Request from your current branch\",label:",
+     "r": ",description:n,id:bb.CreatePullRequest,menuItemId:\"creat"
+    }
+   ],
+   "total": 1
+  },
+  "\"Preview the Pull Request from your current branch\"": {
+   "zh": "\"从当前分支预览拉取请求\"",
+   "occ": [
+    {
+     "pos": 2283496,
+     "l": "abled,onClick:this.onCreatePullRequestClicked},r={title:",
+     "r": ",label:\"Preview Pull Request\",description:Ae.createEleme"
+    }
+   ],
+   "total": 1
+  },
+  "\"Preview Pull Request\"": {
+   "zh": "\"预览拉取请求\"",
+   "occ": [
+    {
+     "pos": 2283554,
+     "l": "review the Pull Request from your current branch\",label:",
+     "r": ",description:Ae.createElement(Ae.Fragment,null,\"The curr"
+    }
+   ],
+   "total": 1
+  },
+  "\"No local changes\"": {
+   "zh": "\"本地无更改\"",
+   "occ": [
+    {
+     "pos": 2285089,
+     "l": "ent(\"div\",{className:\"text\"},Ae.createElement(\"h1\",null,",
+     "r": "),Ae.createElement(\"p\",null,\"There are no uncommitted ch"
+    }
+   ],
+   "total": 1
+  },
+  "\"There are no uncommitted changes in this repository. Here are some friendly suggestions for what to do next.\"": {
+   "zh": "\"此存储库中没有未提交的更改\"",
+   "occ": [
+    {
+     "pos": 2285135,
+     "l": "\"h1\",null,\"No local changes\"),Ae.createElement(\"p\",null,",
+     "r": ")),Ae.createElement(\"img\",{src:w$,className:\"blankslate-"
+    }
+   ],
+   "total": 1
+  },
+  "\"View on GitHub Enterprise\"": {
+   "zh": "\"在Github上查看 Enterprise\"",
+   "occ": [
+    {
+     "pos": 2303972,
+     "l": " c=this.props.gitHubRepository;c&&c.endpoint!==wi()&&(l=",
+     "r": ");const h=[];i&&h.push({label:\"Amend Commit…\",action:()="
+    },
+    {
+     "pos": 2323204,
+     "l": "ub\";const u=r.gitHubRepository;u&&u.endpoint!==wi()&&(h=",
+     "r": "),c.push({label:h,action:()=>this.onViewOnGitHub(s[0].sh"
+    }
+   ],
+   "total": 2
+  },
+  "\"Amend Commit…\"": {
+   "zh": "\"修改提交\"",
+   "occ": [
+    {
+     "pos": 2304029,
+     "l": "View on GitHub Enterprise\");const h=[];i&&h.push({label:",
+     "r": ",action:()=>this.props.onAmendCommit?.(t,n)}),s&&h.push("
+    }
+   ],
+   "total": 1
+  },
+  "\"Undo Commit…\"": {
+   "zh": "\"撤销提交\"",
+   "occ": [
+    {
+     "pos": 2304107,
+     "l": ":()=>this.props.onAmendCommit?.(t,n)}),s&&h.push({label:",
+     "r": ",action:()=>{this.props.onUndoCommit&&this.props.onUndoC"
+    }
+   ],
+   "total": 1
+  },
+  "\"Reset to Commit…\"": {
+   "zh": "\"重置到提交…\"",
+   "occ": [
+    {
+     "pos": 2304244,
+     "l": "nabled:void 0!==this.props.onUndoCommit}),h.push({label:",
+     "r": ",action:()=>{this.props.onResetToCommit&&this.props.onRe"
+    }
+   ],
+   "total": 1
+  },
+  "\"Revert Changes in Commit\"": {
+   "zh": "\"在提交中还原更改\"",
+   "occ": [
+    {
+     "pos": 2304633,
+     "l": "order?.([t])},enabled:this.canReorder()}),h.push({label:",
+     "r": ",action:()=>{this.props.onRevertCommit&&this.props.onRev"
+    }
+   ],
+   "total": 1
+  },
+  "\"Create Branch from Commit\"": {
+   "zh": "\"根据提交创建分支\"",
+   "occ": [
+    {
+     "pos": 2304799,
+     "l": "!==this.props.onRevertCommit},{type:\"separator\"},{label:",
+     "r": ",action:()=>{this.props.onCreateBranch&&this.props.onCre"
+    }
+   ],
+   "total": 1
+  },
+  "\"Create Tag…\"": {
+   "zh": "\"创建标签\"",
+   "occ": [
+    {
+     "pos": 2304904,
+     "l": "s.onCreateBranch&&this.props.onCreateBranch(t)}},{label:",
+     "r": ",action:()=>this.props.onCreateTag?.(t.sha),enabled:void"
+    }
+   ],
+   "total": 1
+  },
+  "\"Copy Tags\"": {
+   "zh": "\"复制 Tag\"",
+   "occ": [
+    {
+     "pos": 2305104,
+     "l": "u&&h.push({type:\"separator\"},u);const d=t.tags.length>1?",
+     "r": ":\"Copy Tag\";return t.tags.length,h.push({label:\"Cherry-p"
+    }
+   ],
+   "total": 1
+  },
+  "\"Copy Tag\"": {
+   "zh": "\"复制 Tag\"",
+   "occ": [
+    {
+     "pos": 2305116,
+     "l": "ype:\"separator\"},u);const d=t.tags.length>1?\"Copy Tags\":",
+     "r": ";return t.tags.length,h.push({label:\"Cherry-pick Commit…"
+    }
+   ],
+   "total": 1
+  },
+  "\"Cherry-pick Commit…\"": {
+   "zh": "\"筛选提交\"",
+   "occ": [
+    {
+     "pos": 2305162,
+     "l": "opy Tags\":\"Copy Tag\";return t.tags.length,h.push({label:",
+     "r": ",action:()=>this.props.onCherryPick?.(this.selectedCommi"
+    }
+   ],
+   "total": 1
+  },
+  "\"Copy SHA\"": {
+   "zh": "\"复制SHA\"",
+   "occ": [
+    {
+     "pos": 2305299,
+     "l": "enabled:this.canCherryPick()},{type:\"separator\"},{label:",
+     "r": ",action:()=>m.clipboard.writeText(t.sha)},{label:d,actio"
+    }
+   ],
+   "total": 1
+  },
+  "\"Delete tag…\"": {
+   "zh": "\"删除标签…\"",
+   "occ": [
+    {
+     "pos": 2306176,
+     "l": ",enabled:n.includes(s)}}const s=new Set(n);return{label:",
+     "r": ",submenu:e.tags.map(e=>({label:e,action:()=>t(e),enabled"
+    }
+   ],
+   "total": 1
+  },
+  "\"in the ancestry path of the most recent commit in your selection.\"": {
+   "zh": "\"in the ancestry path of the 最近提交 in your selection.\"",
+   "occ": [
+    {
+     "pos": 2309336,
+     "l": " \",this.state.selectedTab===F$.Unreachable?\"not\":\"\",\" \",",
+     "r": ",\" \",Ae.createElement(jO,{uri:\"https://github.com/deskto"
+    }
+   ],
+   "total": 1
+  },
+  "\"Commit Reachability\"": {
+   "zh": "\"提交可达性\"",
+   "occ": [
+    {
+     "pos": 2309645,
+     "l": "createElement(mN,{className:\"unreachable-commits\",title:",
+     "r": ",onSubmit:this.props.onDismissed,onDismissed:this.props."
+    }
+   ],
+   "total": 1
+  },
+  "\"file\"": {
+   "zh": "\"文件\"",
+   "occ": [
+    {
+     "pos": 2320728,
+     "l": "){const e=this.props.changesetData.files.length,t=1===e?",
+     "r": ":\"files\";return Ae.createElement(\"div\",{className:\"file-"
+    },
+    {
+     "pos": 2332916,
+     "l": "ory\")}renderConflictedMergeMessage(e,t,n){const s=1===n?",
+     "r": ":\"files\";return Ae.createElement(\"div\",{className:\"merge"
+    },
+    {
+     "pos": 2672260,
+     "l": "ory\")}renderConflictedMergeMessage(e,t,n){const s=1===n?",
+     "r": ":\"files\";return Te().createElement(Te().Fragment,null,\"T"
+    }
+   ],
+   "total": 12
+  },
+  "\"files\"": {
+   "zh": "\"文件\"",
+   "occ": [
+    {
+     "pos": 2320735,
+     "l": " e=this.props.changesetData.files.length,t=1===e?\"file\":",
+     "r": ";return Ae.createElement(\"div\",{className:\"file-list-hea"
+    },
+    {
+     "pos": 2332923,
+     "l": "enderConflictedMergeMessage(e,t,n){const s=1===n?\"file\":",
+     "r": ";return Ae.createElement(\"div\",{className:\"merge-message"
+    },
+    {
+     "pos": 2672267,
+     "l": "enderConflictedMergeMessage(e,t,n){const s=1===n?\"file\":",
+     "r": ";return Te().createElement(Te().Fragment,null,\"There wil"
+    }
+   ],
+   "total": 4
+  },
+  "\"Unable to display diff when multiple non-consecutive selected.\"": {
+   "zh": "\"无法显示差异，当选择多个 非连续性的 selected.\"",
+   "occ": [
+    {
+     "pos": 2322010,
+     "l": "),Ae.createElement(\"div\",null,Ae.createElement(\"p\",null,",
+     "r": "),Ae.createElement(\"div\",null,\"You can:\"),Ae.createEleme"
+    }
+   ],
+   "total": 1
+  },
+  "\"You can:\"": {
+   "zh": "\"你可以：\"",
+   "occ": [
+    {
+     "pos": 2322104,
+     "l": "non-consecutive selected.\"),Ae.createElement(\"div\",null,",
+     "r": "),Ae.createElement(\"ul\",null,Ae.createElement(\"li\",null,"
+    }
+   ],
+   "total": 1
+  },
+  "\"Select a single commit or a range of consecutive commits to view a diff.\"": {
+   "zh": "\"选择单个提交 或连续的提交范围。 以查看差异。\"",
+   "occ": [
+    {
+     "pos": 2322170,
+     "l": "),Ae.createElement(\"ul\",null,Ae.createElement(\"li\",null,",
+     "r": "),Ae.createElement(\"li\",null,\"Drag the commits to the br"
+    }
+   ],
+   "total": 1
+  },
+  "\"Drag the commits to the branch menu to cherry-pick them.\"": {
+   "zh": "\"将提交拖动到分支菜单中以挑选它们。\"",
+   "occ": [
+    {
+     "pos": 2322273,
+     "l": "ve commits to view a diff.\"),Ae.createElement(\"li\",null,",
+     "r": "),Ae.createElement(\"li\",null,\"Drag the commits to squash"
+    }
+   ],
+   "total": 1
+  },
+  "\"Drag the commits to squash or reorder them.\"": {
+   "zh": "\"将提交拖动到一起以压缩它们或重新排序。\"",
+   "occ": [
+    {
+     "pos": 2322360,
+     "l": " menu to cherry-pick them.\"),Ae.createElement(\"li\",null,",
+     "r": "),Ae.createElement(\"li\",null,\"Right click on multiple co"
+    }
+   ],
+   "total": 1
+  },
+  "\"Right click on multiple commits to see options.\"": {
+   "zh": "\"右键单击多个提交以查看选项。\"",
+   "occ": [
+    {
+     "pos": 2322434,
+     "l": "to squash or reorder them.\"),Ae.createElement(\"li\",null,",
+     "r": ")))),this.renderDragOverlay())}onContextMenu=async(e,n)="
+    }
+   ],
+   "total": 1
+  },
+  "`Open in ${o}`": {
+   "zh": "`打开于 ${o}`",
+   "occ": [
+    {
+     "pos": 2322840,
+     "l": "=[{label:Up,action:()=>mt(r,e.path),enabled:l},{label:o?",
+     "r": ":Hp,action:()=>this.props.onOpenInExternalEditor(e.path)"
+    },
+    {
+     "pos": 2714174,
+     "l": "Up,action:()=>mt(s,e.path),enabled:r},{label:void 0!==o?",
+     "r": ":Hp,action:()=>a.openInExternalEditor(i),enabled:r},{lab"
+    }
+   ],
+   "total": 2
+  },
+  "\"No commit selected\"": {
+   "zh": "\"未选择提交\"",
+   "occ": [
+    {
+     "pos": 2323647,
+     "l": "ment(\"img\",{src:e,className:\"blankslate-image\",alt:\"\"}),",
+     "r": ")}function Z$(e){return`genericGitAuth/username/${e}`}fu"
+    }
+   ],
+   "total": 1
+  },
+  "\"Create a merge commit\"": {
+   "zh": "\"创建合并提交\"",
+   "occ": [
+    {
+     "pos": 2330519,
+     "l": "ckedOption:this.state.selectedOperation,options:[{label:",
+     "r": ",description:\"The commits from the selected branch will "
+    },
+    {
+     "pos": 2669250,
+     "l": "(),Ae.createElement(y$,{checkedOption:n,options:[{label:",
+     "r": ",description:\"The commits from the selected branch will "
+    }
+   ],
+   "total": 2
+  },
+  "\"The commits from the selected branch will be added to the current branch via a merge commit.\"": {
+   "zh": "\"来自所选分支的提交将通过合并提交添加到当前分支.\"",
+   "occ": [
+    {
+     "pos": 2330555,
+     "l": "ion,options:[{label:\"Create a merge commit\",description:",
+     "r": ",id:\"Merge\"},{label:\"Squash and merge\",description:\"The "
+    },
+    {
+     "pos": 2669286,
+     "l": "n:n,options:[{label:\"Create a merge commit\",description:",
+     "r": ",id:\"Merge\"},{label:\"Squash and merge\",description:\"The "
+    }
+   ],
+   "total": 2
+  },
+  "\"Squash and merge\"": {
+   "zh": "\"压缩合并\"",
+   "occ": [
+    {
+     "pos": 2330669,
+     "l": " current branch via a merge commit.\",id:\"Merge\"},{label:",
+     "r": ",description:\"The commits in the selected branch will be"
+    },
+    {
+     "pos": 2669400,
+     "l": " current branch via a merge commit.\",id:\"Merge\"},{label:",
+     "r": ",description:\"The commits in the selected branch will be"
+    }
+   ],
+   "total": 2
+  },
+  "\"The commits in the selected branch will be combined into one commit in the current branch.\"": {
+   "zh": "\"选定分支中的提交将合并为当前分支中的一个提交.\"",
+   "occ": [
+    {
+     "pos": 2330700,
+     "l": "mit.\",id:\"Merge\"},{label:\"Squash and merge\",description:",
+     "r": ",id:\"Squash\"},{label:\"Rebase\",description:\"The commits f"
+    },
+    {
+     "pos": 2669431,
+     "l": "mit.\",id:\"Merge\"},{label:\"Squash and merge\",description:",
+     "r": ",id:\"Squash\"},{label:\"Rebase\",description:\"The commits f"
+    }
+   ],
+   "total": 2
+  },
+  "\"Rebase\"": {
+   "zh": "\"变基\"",
+   "occ": [
+    {
+     "pos": 2330813,
+     "l": " one commit in the current branch.\",id:\"Squash\"},{label:",
+     "r": ",description:\"The commits from the selected branch will "
+    },
+    {
+     "pos": 2669544,
+     "l": " one commit in the current branch.\",id:\"Squash\"},{label:",
+     "r": ",description:\"The commits from the selected branch will "
+    }
+   ],
+   "total": 34
+  },
+  "\"The commits from the selected branch will be rebased and added to the current branch.\"": {
+   "zh": "\"来自所选分支的提交将重新设置基础并添加到当前分支.\"",
+   "occ": [
+    {
+     "pos": 2330834,
+     "l": "rrent branch.\",id:\"Squash\"},{label:\"Rebase\",description:",
+     "r": ",id:\"Rebase\"}],dropdownAriaLabel:\"Merge options\",disable"
+    },
+    {
+     "pos": 2669565,
+     "l": "rrent branch.\",id:\"Squash\"},{label:\"Rebase\",description:",
+     "r": ",id:\"Rebase\"}],disabled:!i,ariaDescribedBy:\"merge-status"
+    }
+   ],
+   "total": 2
+  },
+  "\"This will merge\"": {
+   "zh": "\"这将合并\"",
+   "occ": [
+    {
+     "pos": 2332397,
+     "l": "me)):Ae.createElement(\"div\",{className:\"merge-message\"},",
+     "r": ",Ae.createElement(\"strong\",null,` ${this.commitCount} ${"
+    },
+    {
+     "pos": 2671909,
+     "l": ":\"commits\";return Te().createElement(Te().Fragment,null,",
+     "r": ",Te().createElement(\"strong\",null,` ${qE(n)} ${s}`),\" fr"
+    }
+   ],
+   "total": 2
+  },
+  "\" from \"": {
+   "zh": "\" 自 \"",
+   "occ": [
+    {
+     "pos": 2332475,
+     "l": "reateElement(\"strong\",null,` ${this.commitCount} ${n}`),",
+     "r": ",Ae.createElement(\"strong\",null,t.name),\" into \",Ae.crea"
+    },
+    {
+     "pos": 2403158,
+     "l": "-pick undone. Successfully removed the \",e,\" copied \",s,",
+     "r": ",Ae.createElement(\"strong\",null,t),\".\")}}class pG extend"
+    },
+    {
+     "pos": 2671978,
+     "l": "rge\",Te().createElement(\"strong\",null,` ${qE(n)} ${s}`),",
+     "r": ",Te().createElement(\"strong\",null,e.name),\" into \",Te()."
+    }
+   ],
+   "total": 3
+  },
+  "\" into \"": {
+   "zh": "\" 到 \"",
+   "occ": [
+    {
+     "pos": 2332523,
+     "l": " ${n}`),\" from \",Ae.createElement(\"strong\",null,t.name),",
+     "r": ",Ae.createElement(\"strong\",null,e.name))}renderInvalidMe"
+    },
+    {
+     "pos": 2333117,
+     "l": "\" when merging \",Ae.createElement(\"strong\",null,t.name),",
+     "r": ",Ae.createElement(\"strong\",null,e.name))}}class lV exten"
+    },
+    {
+     "pos": 2399991,
+     "l": "Successfully merged \",Ae.createElement(\"strong\",null,t),",
+     "r": ",Ae.createElement(\"strong\",null,e)):Ae.createElement(\"sp"
+    },
+    {
+     "pos": 2638148,
+     "l": "ment(\"span\",null,\"Merging \",Ae.createElement(TN,null,n),",
+     "r": ",Ae.createElement(TN,null,t));case\"Rebase\":return Ae.cre"
+    },
+    {
+     "pos": 2638418,
+     "l": "null,\"Cherry-picking from \",Ae.createElement(TN,null,n),",
+     "r": ",Ae.createElement(TN,null,t));case\"Squash\":return Ae.cre"
+    },
+    {
+     "pos": 2672028,
+     "l": "{s}`),\" from \",Te().createElement(\"strong\",null,e.name),",
+     "r": ",Te().createElement(\"strong\",null,t.name))}renderInvalid"
+    },
+    {
+     "pos": 2672456,
+     "l": "when merging \",Te().createElement(\"strong\",null,e.name),",
+     "r": ",Te().createElement(\"strong\",null,t.name))}renderStatusP"
+    }
+   ],
+   "total": 7
+  },
+  "\"Unable to merge unrelated histories in this repository\"": {
+   "zh": "\"无法在此仓库中合并不相关的历史记录\"",
+   "occ": [
+    {
+     "pos": 2332808,
+     "l": "h.\"):Ae.createElement(\"div\",{className:\"merge-message\"},",
+     "r": ")}renderConflictedMergeMessage(e,t,n){const s=1===n?\"fil"
+    },
+    {
+     "pos": 2672152,
+     "l": "eMessage(){return Te().createElement(Te().Fragment,null,",
+     "r": ")}renderConflictedMergeMessage(e,t,n){const s=1===n?\"fil"
+    }
+   ],
+   "total": 2
+  },
+  "\"There will be\"": {
+   "zh": "\"这将会\"",
+   "occ": [
+    {
+     "pos": 2332989,
+     "l": "turn Ae.createElement(\"div\",{className:\"merge-message\"},",
+     "r": ",Ae.createElement(\"strong\",null,` ${n} conflicted ${s}`)"
+    },
+    {
+     "pos": 2672320,
+     "l": "e\":\"files\";return Te().createElement(Te().Fragment,null,",
+     "r": ",Te().createElement(\"strong\",null,` ${qE(n)} conflicted "
+    }
+   ],
+   "total": 2
+  },
+  "\" when merging \"": {
+   "zh": "\" 当合并时 \"",
+   "occ": [
+    {
+     "pos": 2333061,
+     "l": "Ae.createElement(\"strong\",null,` ${n} conflicted ${s}`),",
+     "r": ",Ae.createElement(\"strong\",null,t.name),\" into \",Ae.crea"
+    },
+    {
+     "pos": 2672398,
+     "l": "reateElement(\"strong\",null,` ${qE(n)} conflicted ${s}`),",
+     "r": ",Te().createElement(\"strong\",null,e.name),\" into \",Te()."
+    }
+   ],
+   "total": 2
+  },
+  "\"No history\"": {
+   "zh": "\"无记录\"",
+   "occ": [
+    {
+     "pos": 2335524,
+     "l": "=this.props.compareState;let n;if(e.kind===it.History)n=",
+     "r": ";else{const t=e.comparisonBranch.name;n=e.comparisonMode"
+    }
+   ],
+   "total": 1
+  },
+  "\"The compared branch (\"": {
+   "zh": "\"比较的分支 (\"",
+   "occ": [
+    {
+     "pos": 2335630,
+     "l": "n=e.comparisonMode===rt.Ahead?Ae.createElement(\"p\",null,",
+     "r": ",Ae.createElement(TN,null,t),\") is up to date with your "
+    }
+   ],
+   "total": 1
+  },
+  "\") is up to date with your branch\"": {
+   "zh": "\") 是您分支的最新信息\"",
+   "occ": [
+    {
+     "pos": 2335682,
+     "l": "ull,\"The compared branch (\",Ae.createElement(TN,null,t),",
+     "r": "):Ae.createElement(\"p\",null,\"Your branch is up to date w"
+    }
+   ],
+   "total": 1
+  },
+  "\"Your branch is up to date with the compared branch (\"": {
+   "zh": "\"您的分支与比较的分支是最新的 (\"",
+   "occ": [
+    {
+     "pos": 2335744,
+     "l": "up to date with your branch\"):Ae.createElement(\"p\",null,",
+     "r": ",Ae.createElement(TN,null,t),\")\")}return Ae.createElemen"
+    }
+   ],
+   "total": 1
+  },
+  "\"Open the Atom website\"": {
+   "zh": "\"打开 Atom 网站\"",
+   "occ": [
+    {
+     "pos": 2347722,
+     "l": "\" or \",Ae.createElement(jO,{uri:\"https://atom.io\",title:",
+     "r": "},\"Atom\"),\", but feel free to use any.\"),Ae.createElemen"
+    }
+   ],
+   "total": 1
+  },
+  "\"Explore projects on GitHub\"": {
+   "zh": "\"在 GitHub 上浏览项目\"",
+   "occ": [
+    {
+     "pos": 2353381,
+     "l": "})),Ae.createElement(cU,null,Ae.createElement(rU,{title:",
+     "r": ",description:\"Contribute to a project that interests you"
+    }
+   ],
+   "total": 1
+  },
+  "\"Contribute to a project that interests you\"": {
+   "zh": "\"为你感兴趣的项目做出贡献\"",
+   "occ": [
+    {
+     "pos": 2353422,
+     "l": "ment(rU,{title:\"Explore projects on GitHub\",description:",
+     "r": ",buttonText:\"Open in Browser\",onClick:this.openDotcomExp"
+    }
+   ],
+   "total": 1
+  },
+  "\"Open in Browser\"": {
+   "zh": "\"打开于 Browser\"",
+   "occ": [
+    {
+     "pos": 2353478,
+     "l": "\"Contribute to a project that interests you\",buttonText:",
+     "r": ",onClick:this.openDotcomExplore,type:\"normal\",image:wV})"
+    },
+    {
+     "pos": 2708805,
+     "l": "me:\"footer-links\"},Ae.createElement(jO,{uri:e.html_url},",
+     "r": ")),i)};onSubmit=async e=>{e.preventDefault();const{dispa"
+    },
+    {
+     "pos": 2734116,
+     "l": "me:\"footer-links\"},Ae.createElement(jO,{uri:n.html_url},",
+     "r": ")),i)};onSubmit=async e=>{e.preventDefault();const{dispa"
+    }
+   ],
+   "total": 3
+  },
+  "\"Create a new repository\"": {
+   "zh": "\"创建一个新的存储库\"",
+   "occ": [
+    {
+     "pos": 2353579,
+     "l": "ore,type:\"normal\",image:wV}),Ae.createElement(rU,{title:",
+     "r": ",description:\"Get started on a brand new project\",button"
+    }
+   ],
+   "total": 1
+  },
+  "\"Get started on a brand new project\"": {
+   "zh": "\"开始一个全新的项目\"",
+   "occ": [
+    {
+     "pos": 2353617,
+     "l": "Element(rU,{title:\"Create a new repository\",description:",
+     "r": ",buttonText:\"Create Repository\",onClick:this.onCreateNew"
+    }
+   ],
+   "total": 1
+  },
+  "\"Add a local repository\"": {
+   "zh": "\"添加本地存储库\"",
+   "occ": [
+    {
+     "pos": 2353772,
+     "l": "ory,type:\"normal\",image:CV}),Ae.createElement(rU,{title:",
+     "r": ",description:\"Work on an existing project in GitHub Desk"
+    }
+   ],
+   "total": 1
+  },
+  "\"Work on an existing project in GitHub Desktop\"": {
+   "zh": "\"在 GitHub Desktop 的一个项目上工作\"",
+   "occ": [
+    {
+     "pos": 2353809,
+     "l": "eElement(rU,{title:\"Add a local repository\",description:",
+     "r": ",buttonText:\"Add Repository\",onClick:this.onAddExistingR"
+    }
+   ],
+   "total": 1
+  },
+  "\"Add Repository\"": {
+   "zh": "\"添加存储库\"",
+   "occ": [
+    {
+     "pos": 2353868,
+     "l": "rk on an existing project in GitHub Desktop\",buttonText:",
+     "r": ",onClick:this.onAddExistingRepository,type:\"normal\",imag"
+    },
+    {
+     "pos": 2506842,
+     "l": "createElement(gN,null,Ae.createElement(yN,{okButtonText:",
+     "r": "})))}onPathChanged=async e=>{this.state.path!==e&&this.u"
+    }
+   ],
+   "total": 2
+  },
+  "\"Exit Tutorial\"": {
+   "zh": "\"退出教程\"",
+   "occ": [
+    {
+     "pos": 2354285,
+     "l": "Ae.Component{render(){return Ae.createElement(mN,{title:",
+     "r": ",onDismissed:this.props.onDismissed,onSubmit:this.onCont"
+    }
+   ],
+   "total": 3
+  },
+  "\"Changes\"": {
+   "zh": "\"更改\"",
+   "occ": [
+    {
+     "pos": 2355698,
+     "l": "dicator\",id:\"changes-tab\"},Ae.createElement(\"span\",null,",
+     "r": "),this.renderChangesBadge()),Ae.createElement(\"div\",{cla"
+    }
+   ],
+   "total": 4
+  },
+  "\"History\"": {
+   "zh": "\"历史\"",
+   "occ": [
+    {
+     "pos": 2355834,
+     "l": "dicator\",id:\"history-tab\"},Ae.createElement(\"span\",null,",
+     "r": ")))}onShowCommitProgress=()=>{this.props.state.subscribe"
+    }
+   ],
+   "total": 3
+  },
+  "\"Rename Branch\"": {
+   "zh": "\"重命名分支\"",
+   "occ": [
+    {
+     "pos": 2372544,
+     "l": "or;return Ae.createElement(mN,{id:\"rename-branch\",title:",
+     "r": ",onDismissed:this.props.onDismissed,onSubmit:this.rename"
+    }
+   ],
+   "total": 1
+  },
+  "\"Delete Branch\"": {
+   "zh": "\"删除分支\"",
+   "occ": [
+    {
+     "pos": 2374094,
+     "l": "(){return Ae.createElement(mN,{id:\"delete-branch\",title:",
+     "r": ",type:\"warning\",onSubmit:this.deleteBranch,onDismissed:t"
+    },
+    {
+     "pos": 2590023,
+     "l": "(){return Ae.createElement(mN,{id:\"delete-branch\",title:",
+     "r": ",type:\"warning\",onDismissed:this.props.onDismissed,onSub"
+    }
+   ],
+   "total": 2
+  },
+  "\"Delete branch \"": {
+   "zh": "\"删除分支 \"",
+   "occ": [
+    {
+     "pos": 2374479,
+     "l": "branch-confirmation-message\"},Ae.createElement(\"p\",null,",
+     "r": ",Ae.createElement(TN,null,this.props.branch.name),\"?\"),A"
+    }
+   ],
+   "total": 1
+  },
+  "\"This action cannot be undone.\"": {
+   "zh": "\"此操作不可撤销\"",
+   "occ": [
+    {
+     "pos": 2374576,
+     "l": ",this.props.branch.name),\"?\"),Ae.createElement(\"p\",null,",
+     "r": "),this.renderDeleteOnRemote())),Ae.createElement(gN,null"
+    },
+    {
+     "pos": 2376108,
+     "l": ",this.props.branch.name),\"?\"),Ae.createElement(\"p\",null,",
+     "r": "),Ae.createElement(\"p\",null,\"This branch does not exist "
+    }
+   ],
+   "total": 2
+  },
+  "\"Yes, delete this branch on the remote\"": {
+   "zh": "\"是的，在远程删除此分支\"",
+   "occ": [
+    {
+     "pos": 2375058,
+     "l": " delete it there as well?\")),Ae.createElement(YF,{label:",
+     "r": ",value:this.state.includeRemoteBranch?jF.On:jF.Off,onCha"
+    }
+   ],
+   "total": 1
+  },
+  "\"Delete Remote Branch\"": {
+   "zh": "\"删除远程分支\"",
+   "occ": [
+    {
+     "pos": 2375654,
+     "l": "(){return Ae.createElement(mN,{id:\"delete-branch\",title:",
+     "r": ",type:\"warning\",onSubmit:this.deleteBranch,onDismissed:t"
+    }
+   ],
+   "total": 1
+  },
+  "\"Changes can be restored by retrieving them from the \"": {
+   "zh": "\"变更可以恢复，通过检索\"",
+   "occ": [
+    {
+     "pos": 2377839,
+     "l": "Element(\"p\",{id:\"discard-changes-confirmation-message\"},",
+     "r": ",Wp,\".\"),this.renderConfirmDiscardChanges()),Ae.createEl"
+    }
+   ],
+   "total": 1
+  },
+  "\"Do not show this message again\"": {
+   "zh": "\"不再显示此消息\"",
+   "occ": [
+    {
+     "pos": 2378183,
+     "l": "ps.showDiscardChangesSetting?Ae.createElement(YF,{label:",
+     "r": ",value:this.state.confirmDiscardChanges?jF.Off:jF.On,onC"
+    },
+    {
+     "pos": 2598380,
+     "l": "?\"),Ae.createElement(OO,null,Ae.createElement(YF,{label:",
+     "r": ",value:this.state.confirmDiscardStash?jF.Off:jF.On,onCha"
+    },
+    {
+     "pos": 2599701,
+     "l": "?\"),Ae.createElement(OO,null,Ae.createElement(YF,{label:",
+     "r": ",value:this.state.confirmCheckoutCommit?jF.Off:jF.On,onC"
+    },
+    {
+     "pos": 2610482,
+     "l": "ath:this.props.file.path}))),Ae.createElement(YF,{label:",
+     "r": ",value:this.state.confirmDiscardSelection?jF.Off:jF.On,o"
+    },
+    {
+     "pos": 2614414,
+     "l": ",Ae.createElement(\"div\",null,Ae.createElement(YF,{label:",
+     "r": ",value:this.state.askToMoveToApplicationsFolder?jF.Off:j"
+    },
+    {
+     "pos": 2632752,
+     "l": ",Ae.createElement(\"div\",null,Ae.createElement(YF,{label:",
+     "r": ",value:this.state.askForConfirmationOnForcePush?jF.Off:j"
+    },
+    {
+     "pos": 2688096,
+     "l": "?\"),Ae.createElement(OO,null,Ae.createElement(YF,{label:",
+     "r": ",value:this.state.confirmUndoCommit?jF.Off:jF.On,onChang"
+    },
+    {
+     "pos": 2693448,
+     "l": ",Ae.createElement(\"div\",null,Ae.createElement(YF,{label:",
+     "r": ",value:this.state.askForConfirmationOnForcePush?jF.Off:j"
+    },
+    {
+     "pos": 2704058,
+     "l": "nfirmDiscardChanges(){return Ae.createElement(YF,{label:",
+     "r": ",value:this.state.confirmDiscardChanges?jF.Off:jF.On,onC"
+    },
+    {
+     "pos": 2736925,
+     "l": "?\"),Ae.createElement(OO,null,Ae.createElement(YF,{label:",
+     "r": ",value:this.state.askForConfirmationOnCommitFilteredChan"
+    },
+    {
+     "pos": 2753696,
+     "l": "ull,Ae.createElement(OO,null,Ae.createElement(YF,{label:",
+     "r": ",value:this.state.confirmCommitMessageOverride?jF.Off:jF"
+    },
+    {
+     "pos": 2762965,
+     "l": "reateElement(TN,null,e),\"?\"),Ae.createElement(YF,{label:",
+     "r": ",value:this.state.confirmWorktreeRemoval?jF.Off:jF.On,on"
+    }
+   ],
+   "total": 12
+  },
+  "\"Are you sure you want to discard all changes to:\"": {
+   "zh": "\"确定要放弃所有更改吗？\"",
+   "occ": [
+    {
+     "pos": 2378616,
+     "l": "nges-confirmation-file-list\"},Ae.createElement(\"p\",null,",
+     "r": "),Ae.createElement(\"div\",{className:\"file-list\"},Ae.crea"
+    }
+   ],
+   "total": 1
+  },
+  "\"Your browser will redirect you back to GitHub Desktop once you've signed in. If your browser asks for your permission to launch GitHub Desktop please allow it to.\"": {
+   "zh": "\"登录后，浏览器将会重定向到GitHub Desktop。如果您的浏览器请求您允许启动GitHub Desktop，请点击允许。\"",
+   "occ": [
+    {
+     "pos": 2379457,
+     "l": "(),this.props.onSubmit&&this.props.onSubmit()}}const UV=",
+     "r": ";class WV extends Ae.Component{render(){return Ae.create"
+    }
+   ],
+   "total": 1
+  },
+  "\"Configure manually\"": {
+   "zh": "\"手动配置\"",
+   "occ": [
+    {
+     "pos": 2388317,
+     "l": "thub-account\",autoFocus:!0}),Ae.createElement(IN,{label:",
+     "r": ",checked:!this.state.useGitHubAuthorInfo,onSelected:this"
+    }
+   ],
+   "total": 1
+  },
+  "\"your-email@example.com\"": {
+   "zh": "\"您的邮箱\"",
+   "occ": [
+    {
+     "pos": 2388849,
+     "l": "reateElement(LO,{type:\"email\",label:\"Email\",placeholder:",
+     "r": ",value:this.state.manualEmail,onValueChanged:this.onEmai"
+    }
+   ],
+   "total": 1
+  },
+  "\"restart GitHub Desktop\"": {
+   "zh": "\"重启 GitHub Desktop\"",
+   "occ": [
+    {
+     "pos": 2396904,
+     "l": "ch or\",\" \",Ae.createElement(jO,{onClick:this.updateNow},",
+     "r": "),\" \",\"now.\");if(this.props.isUpdateShowcaseVisible){con"
+    },
+    {
+     "pos": 2397800,
+     "l": "lease\",\" \",Ae.createElement(jO,{onClick:this.updateNow},",
+     "r": "),\" \",\"now to install pending updates.\"):Ae.createElemen"
+    },
+    {
+     "pos": 2398138,
+     "l": ",\" or\",\" \",Ae.createElement(jO,{onClick:this.updateNow},",
+     "r": "),\".\")};dismissUpdateShowCaseVisibility=()=>{const e=nul"
+    }
+   ],
+   "total": 3
+  },
+  "\"what's new\"": {
+   "zh": "\"更新内容\"",
+   "occ": [
+    {
+     "pos": 2397363,
+     "l": "\" \",Ae.createElement(jO,{onClick:this.showReleaseNotes},",
+     "r": "),\" or\",\" \",Ae.createElement(jO,{onClick:this.dismissUpd"
+    },
+    {
+     "pos": 2398069,
+     "l": "\" \",Ae.createElement(jO,{onClick:this.showReleaseNotes},",
+     "r": "),\" or\",\" \",Ae.createElement(jO,{onClick:this.updateNow}"
+    }
+   ],
+   "total": 2
+  },
+  "\" or\"": {
+   "zh": "\" 或\"",
+   "occ": [
+    {
+     "pos": 2397377,
+     "l": "lement(jO,{onClick:this.showReleaseNotes},\"what's new\"),",
+     "r": ",\" \",Ae.createElement(jO,{onClick:this.dismissUpdateShow"
+    },
+    {
+     "pos": 2398083,
+     "l": "lement(jO,{onClick:this.showReleaseNotes},\"what's new\"),",
+     "r": ",\" \",Ae.createElement(jO,{onClick:this.updateNow},\"resta"
+    }
+   ],
+   "total": 2
+  },
+  "\"An updated version of GitHub Desktop is available and will be installed at the next launch. See\"": {
+   "zh": "\" GitHub Desktop 有新版本可用，将在下次启动时安装。查看\"",
+   "occ": [
+    {
+     "pos": 2397915,
+     "l": "es.\"):Ae.createElement(\"span\",{onSubmit:this.updateNow},",
+     "r": ",\" \",Ae.createElement(jO,{onClick:this.showReleaseNotes}"
+    }
+   ],
+   "total": 1
+  },
+  "\"Successfully merged \"": {
+   "zh": "\"成功合并 \"",
+   "occ": [
+    {
+     "pos": 2399934,
+     "l": "sed:n}){const s=void 0!==t?Ae.createElement(\"span\",null,",
+     "r": ",Ae.createElement(\"strong\",null,t),\" into \",Ae.createEle"
+    }
+   ],
+   "total": 1
+  },
+  "\"Sign in to your GitHub.com account to access your repositories.\"": {
+   "zh": "\"登录您的GitHub.com帐户访问您的存储库。\"",
+   "occ": [
+    {
+     "pos": 2407123,
+     "l": "mSignIn,buttonClassName:uN},Ae.createElement(\"div\",null,",
+     "r": "));case vG.Enterprise:return Ae.createElement(DN,{action"
+    },
+    {
+     "pos": 2533741,
+     "l": "onAction:this.signInDotCom},Ae.createElement(\"div\",null,",
+     "r": "));case ur.Enterprise:return Ae.createElement(DN,{action"
+    },
+    {
+     "pos": 2561783,
+     "l": "onAction:this.signInDotCom},Ae.createElement(\"div\",null,",
+     "r": "));case pj.Enterprise:return Ae.createElement(DN,{action"
+    }
+   ],
+   "total": 3
+  },
+  "\"Help GitHub Desktop improve by submitting\"": {
+   "zh": "\"帮助GitHub Desktop改进，允许提交\"",
+   "occ": [
+    {
+     "pos": 2408443,
+     "l": "DesktopUsageLabel(){return Ae.createElement(\"span\",null,",
+     "r": ",\" \",Ae.createElement(jO,{uri:cO},\"usage stats\"))}render"
+    }
+   ],
+   "total": 1
+  },
+  "\"usage stats\"": {
+   "zh": "\"使用状态\"",
+   "occ": [
+    {
+     "pos": 2408520,
+     "l": "improve by submitting\",\" \",Ae.createElement(jO,{uri:cO},",
+     "r": "))}render(){return Ae.createElement(lN,null,Ae.createEle"
+    }
+   ],
+   "total": 1
+  },
+  "\"Background updates\"": {
+   "zh": "\"后台更新\"",
+   "occ": [
+    {
+     "pos": 2408658,
+     "l": "lassName:\"advanced-section\"},Ae.createElement(\"h2\",null,",
+     "r": "),Ae.createElement(YF,{label:\"Show status icons in the r"
+    }
+   ],
+   "total": 1
+  },
+  "\"Usage\"": {
+   "zh": "\"使用情况\"",
+   "occ": [
+    {
+     "pos": 2409456,
+     "l": "lassName:\"advanced-section\"},Ae.createElement(\"h2\",null,",
+     "r": "),Ae.createElement(YF,{label:this.reportDesktopUsageLabe"
+    }
+   ],
+   "total": 1
+  },
+  "\"Use system OpenSSH (recommended)\"": {
+   "zh": "\"使用系统OpenSSH(推荐)\"",
+   "occ": [
+    {
+     "pos": 2410442,
+     "l": "lassName:\"advanced-section\"},Ae.createElement(YF,{label:",
+     "r": ",value:this.props.useWindowsOpenSSH?jF.On:jF.Off,onChang"
+    }
+   ],
+   "total": 1
+  },
+  "\"Default branch name for new repositories\"": {
+   "zh": "\"新建存储库时默认分支\"",
+   "occ": [
+    {
+     "pos": 2413217,
+     "l": "t\"},Ae.createElement(\"h2\",{id:\"default-branch-heading\"},",
+     "r": "),Ae.createElement(MV,{initialValue:this.props.defaultBr"
+    }
+   ],
+   "total": 1
+  },
+  "\"Loading system theme\"": {
+   "zh": "\"加载系统主题\"",
+   "occ": [
+    {
+     "pos": 2416147,
+     "l": "electedTheme;if(null==e)return Ae.createElement(OO,null,",
+     "r": ");const t=[ty.Light,ty.Dark,...ly()?[ty.System]:[]];retu"
+    }
+   ],
+   "total": 1
+  },
+  "\"Choose…\"": {
+   "zh": "\"选择…\"",
+   "occ": [
+    {
+     "pos": 2418726,
+     "l": "rror`}),Ae.createElement(Hr,{onClick:this.onChoosePath},",
+     "r": ")),this.renderPathErrors(),Ae.createElement(LO,{label:\"A"
+    },
+    {
+     "pos": 2506750,
+     "l": "or\"}),Ae.createElement(Hr,{onClick:this.showFilePicker},",
+     "r": ")),this.renderErrors()),Ae.createElement(gN,null,Ae.crea"
+    },
+    {
+     "pos": 2509986,
+     "l": "eateElement(Hr,{onClick:this.showFilePicker,disabled:e},",
+     "r": ")))}}const Iz=\"None\",Lz={name:\"None\",featured:!1,body:\"\""
+    },
+    {
+     "pos": 2521338,
+     "l": "createElement(Hr,{onClick:this.props.onChooseDirectory},",
+     "r": ")))}onUrlChanged=e=>{this.props.onUrlChanged(e)}}var Hz="
+    },
+    {
+     "pos": 2528515,
+     "l": "createElement(Hr,{onClick:this.props.onChooseDirectory},",
+     "r": ")))}}class Yz extends Ae.Component{checkIsTopMostDialog="
+    }
+   ],
+   "total": 5
+  },
+  "\"Install \"": {
+   "zh": "\"安装 \"",
+   "occ": [
+    {
+     "pos": 2423231,
+     "l": " other editors found.\",\" \",Ae.createElement(jO,{uri:Mb},",
+     "r": ",Db,\"?\"))))}renderCustomExternalEditor(){return Ae.creat"
+    }
+   ],
+   "total": 1
+  },
+  "\"External Editor\"": {
+   "zh": "\"外部编辑器\"",
+   "occ": [
+    {
+     "pos": 2425096,
+     "l": ".createElement(\"legend\",null,Ae.createElement(\"h2\",null,",
+     "r": ")),Ae.createElement(OO,null,this.renderExternalEditor())"
+    }
+   ],
+   "total": 1
+  },
+  "\"Ask me where I want the changes to go\"": {
+   "zh": "\"询问我要更改的位置\"",
+   "occ": [
+    {
+     "pos": 2428160,
+     "l": "ionLabel=e=>{switch(e){case PR.AskForConfirmation:return",
+     "r": ";case PR.MoveToNewBranch:return\"Always bring my changes "
+    }
+   ],
+   "total": 1
+  },
+  "\"Always bring my changes to my new branch\"": {
+   "zh": "\"始终将我的更改带到我的新分支\"",
+   "occ": [
+    {
+     "pos": 2428230,
+     "l": "I want the changes to go\";case PR.MoveToNewBranch:return",
+     "r": ";case PR.StashOnCurrentBranch:return\"Always stash and le"
+    }
+   ],
+   "total": 1
+  },
+  "\"Always stash and leave my changes on the current branch\"": {
+   "zh": "\"始终将更改保存并保留在当前分支上\"",
+   "occ": [
+    {
+     "pos": 2428308,
+     "l": "es to my new branch\";case PR.StashOnCurrentBranch:return",
+     "r": ";default:return ht(0,`Unknown uncommitted changes strate"
+    }
+   ],
+   "total": 1
+  },
+  "\"If I have changes and I switch branches...\"": {
+   "zh": "\"如果我有更改并切换分支...\"",
+   "occ": [
+    {
+     "pos": 2428730,
+     "l": "on\"},Ae.createElement(\"h2\",{id:\"switch-branch-heading\"},",
+     "r": "),Ae.createElement(LN,{ariaLabelledBy:\"switch-branch-hea"
+    }
+   ],
+   "total": 1
+  },
+  "\"Show a confirmation dialog before...\"": {
+   "zh": "\"确认对话框\"",
+   "occ": [
+    {
+     "pos": 2429389,
+     "l": "e.createElement(\"h2\",{id:\"show-confirm-dialog-heading\"},",
+     "r": "),Ae.createElement(\"div\",{role:\"group\",\"aria-labelledby\""
+    }
+   ],
+   "total": 1
+  },
+  "\"Removing repositories\"": {
+   "zh": "\"删除仓库\"",
+   "occ": [
+    {
+     "pos": 2429542,
+     "l": "how-confirm-dialog-heading\"},Ae.createElement(YF,{label:",
+     "r": ",value:this.state.confirmRepositoryRemoval?jF.On:jF.Off,"
+    }
+   ],
+   "total": 1
+  },
+  "\"Discarding changes\"": {
+   "zh": "\"放弃更改\"",
+   "occ": [
+    {
+     "pos": 2429698,
+     "l": "rmRepositoryRemovalChanged}),Ae.createElement(YF,{label:",
+     "r": ",value:this.state.confirmDiscardChanges?jF.On:jF.Off,onC"
+    }
+   ],
+   "total": 1
+  },
+  "\"Discarding changes permanently\"": {
+   "zh": "\"永久放弃更改\"",
+   "occ": [
+    {
+     "pos": 2429845,
+     "l": "nfirmDiscardChangesChanged}),Ae.createElement(YF,{label:",
+     "r": ",value:this.state.confirmDiscardChangesPermanently?jF.On"
+    }
+   ],
+   "total": 1
+  },
+  "\"Discarding stash\"": {
+   "zh": "\"放弃暂存\"",
+   "occ": [
+    {
+     "pos": 2430026,
+     "l": "dChangesPermanentlyChanged}),Ae.createElement(YF,{label:",
+     "r": ",value:this.state.confirmDiscardStash?jF.On:jF.Off,onCha"
+    }
+   ],
+   "total": 1
+  },
+  "\"Force pushing\"": {
+   "zh": "\"强制推送\"",
+   "occ": [
+    {
+     "pos": 2430317,
+     "l": "nfirmCheckoutCommitChanged}),Ae.createElement(YF,{label:",
+     "r": ",value:this.state.confirmForcePush?jF.On:jF.Off,onChange"
+    }
+   ],
+   "total": 1
+  },
+  "\"Enable notifications\"": {
+   "zh": "\"启用通知\"",
+   "occ": [
+    {
+     "pos": 2431718,
+     "l": "t(\"h2\",null,\"Notifications\"),Ae.createElement(YF,{label:",
+     "r": ",value:this.props.notificationsEnabled?jF.On:jF.Off,onCh"
+    }
+   ],
+   "total": 1
+  },
+  "\"Allows the display of notifications when high-signal events take place in the current repository.\"": {
+   "zh": "\"允许在当前仓库中发生高级事件时显示通知。\"",
+   "occ": [
+    {
+     "pos": 2431894,
+     "l": "Ae.createElement(\"p\",{className:\"settings-description\"},",
+     "r": ",this.renderNotificationHint())))}onGrantNotificationPer"
+    }
+   ],
+   "total": 1
+  },
+  "\"You need to\"": {
+   "zh": "\"你需要\"",
+   "occ": [
+    {
+     "pos": 2432573,
+     "l": "state;if(e)return Ae.createElement(Ae.Fragment,null,\" \",",
+     "r": ",\" \",Ae.createElement(jO,{onClick:this.onGrantNotificati"
+    },
+    {
+     "pos": 2724032,
+     "l": "e;if(e)return Te().createElement(Te().Fragment,null,\" \",",
+     "r": ",\" \",Te().createElement(jO,{onClick:this.onGrantNotifica"
+    }
+   ],
+   "total": 2
+  },
+  "\"to display these notifications from GitHub Desktop.\"": {
+   "zh": "\"从GitHub DeskTop显示这些通知\"",
+   "occ": [
+    {
+     "pos": 2432680,
+     "l": ".onGrantNotificationPermission},\"grant permission\"),\" \",",
+     "r": ");const s=(0,IA.ce)();if(null===s)return null;if(t)retur"
+    },
+    {
+     "pos": 2724141,
+     "l": ".onGrantNotificationPermission},\"grant permission\"),\" \",",
+     "r": ");const s=(0,IA.ce)();if(null===s)return null;if(t)retur"
+    }
+   ],
+   "total": 2
+  },
+  "\" GitHub Desktop has no permission to display notifications. Please, enable them in the\"": {
+   "zh": "\" GitHub DeskTop没有显示通知的权限。请在设置中启用它们\"",
+   "occ": [
+    {
+     "pos": 2432906,
+     "l": "e.createElement(\"span\",{className:\"warning-icon\"},\"⚠️\"),",
+     "r": ",\" \",Ae.createElement(jO,{uri:s},\"Notifications Settings"
+    },
+    {
+     "pos": 2724349,
+     "l": ").createElement(\"span\",{className:\"warning-icon\"},\"⚠️\"),",
+     "r": ",\" \",Te().createElement(jO,{uri:s},\"Notifications Settin"
+    }
+   ],
+   "total": 2
+  },
+  "\"Notifications Settings\"": {
+   "zh": "\"通知设置\"",
+   "occ": [
+    {
+     "pos": 2433027,
+     "l": "se, enable them in the\",\" \",Ae.createElement(jO,{uri:s},",
+     "r": "),\".\");const i=n?\"properly configured\":\"enabled\";return "
+    },
+    {
+     "pos": 2433239,
+     "l": " GitHub Desktop in the\",\" \",Ae.createElement(jO,{uri:s},",
+     "r": "),\".\")}}class TG extends Ae.Component{constructor(e){sup"
+    },
+    {
+     "pos": 2724472,
+     "l": ", enable them in the\",\" \",Te().createElement(jO,{uri:s},",
+     "r": "),\".\");const i=n?\"properly configured\":\"enabled\";return "
+    },
+    {
+     "pos": 2724686,
+     "l": "itHub Desktop in the\",\" \",Te().createElement(jO,{uri:s},",
+     "r": "),\".\")}getTypeFriendlyName(e){return new Map([[gY.PullRe"
+    }
+   ],
+   "total": 4
+  },
+  "\"enabled\"": {
+   "zh": "\"允许\"",
+   "occ": [
+    {
+     "pos": 2433090,
+     "l": "cations Settings\"),\".\");const i=n?\"properly configured\":",
+     "r": ";return Ae.createElement(Ae.Fragment,null,\" \",\"Make sure"
+    },
+    {
+     "pos": 2724535,
+     "l": "cations Settings\"),\".\");const i=n?\"properly configured\":",
+     "r": ";return Te().createElement(Te().Fragment,null,\"Make sure"
+    }
+   ],
+   "total": 2
+  },
+  "\"Make sure notifications are \"": {
+   "zh": "\"确认GitHub DeskTop \"",
+   "occ": [
+    {
+     "pos": 2433145,
+     "l": ":\"enabled\";return Ae.createElement(Ae.Fragment,null,\" \",",
+     "r": ",i,\" for GitHub Desktop in the\",\" \",Ae.createElement(jO,"
+    },
+    {
+     "pos": 2724590,
+     "l": ":\"enabled\";return Te().createElement(Te().Fragment,null,",
+     "r": ",i,\" for GitHub Desktop in the\",\" \",Te().createElement(j"
+    }
+   ],
+   "total": 2
+  },
+  "\" for GitHub Desktop in the\"": {
+   "zh": "\" 向你发出通知\"",
+   "occ": [
+    {
+     "pos": 2433178,
+     "l": "t(Ae.Fragment,null,\" \",\"Make sure notifications are \",i,",
+     "r": ",\" \",Ae.createElement(jO,{uri:s},\"Notifications Settings"
+    },
+    {
+     "pos": 2724623,
+     "l": "ent(Te().Fragment,null,\"Make sure notifications are \",i,",
+     "r": ",\" \",Te().createElement(jO,{uri:s},\"Notifications Settin"
+    }
+   ],
+   "total": 2
+  },
+  "\"Accounts\"": {
+   "zh": "\"帐户\"",
+   "occ": [
+    {
+     "pos": 2461902,
+     "l": "nts)},Ae.createElement(Wr,{className:\"icon\",symbol:nc}),",
+     "r": "),Ae.createElement(\"span\",{id:this.getTabId(cr.Integrati"
+    }
+   ],
+   "total": 2
+  },
+  "\"Integrations\"": {
+   "zh": "\"集成\"",
+   "occ": [
+    {
+     "pos": 2462024,
+     "l": "ons)},Ae.createElement(Wr,{className:\"icon\",symbol:Sh}),",
+     "r": "),this.isCopilotSdkEnabled&&Ae.createElement(\"span\",{id:"
+    }
+   ],
+   "total": 2
+  },
+  "\"Appearance\"": {
+   "zh": "\"主题\"",
+   "occ": [
+    {
+     "pos": 2462398,
+     "l": "nce)},Ae.createElement(Wr,{className:\"icon\",symbol:ph}),",
+     "r": "),Ae.createElement(\"span\",{id:this.getTabId(cr.Notificat"
+    }
+   ],
+   "total": 2
+  },
+  "\"Prompts\"": {
+   "zh": "\"提示\"",
+   "occ": [
+    {
+     "pos": 2462645,
+     "l": "pts)},Ae.createElement(Wr,{className:\"icon\",symbol:Fh}),",
+     "r": "),Ae.createElement(\"span\",{id:this.getTabId(cr.Advanced)"
+    }
+   ],
+   "total": 2
+  },
+  "\"Advanced\"": {
+   "zh": "\"高级\"",
+   "occ": [
+    {
+     "pos": 2462762,
+     "l": "ced)},Ae.createElement(Wr,{className:\"icon\",symbol:Il}),",
+     "r": "),Ae.createElement(\"span\",{id:this.getTabId(cr.Accessibi"
+    }
+   ],
+   "total": 2
+  },
+  "\"Add Local Repository\"": {
+   "zh": "\"添加本地存储库\"",
+   "occ": [
+    {
+     "pos": 2506318,
+     "l": "Ae.createElement(mN,{id:\"add-existing-repository\",title:",
+     "r": ",onSubmit:this.addRepository,onDismissed:this.props.onDi"
+    }
+   ],
+   "total": 1
+  },
+  "\"Local Path\"": {
+   "zh": "\"本地路径\"",
+   "occ": [
+    {
+     "pos": 2506568,
+     "l": "LO,{ref:this.pathTextBoxRef,value:this.state.path,label:",
+     "r": ",placeholder:\"repository path\",onValueChanged:this.onPat"
+    },
+    {
+     "pos": 2509771,
+     "l": ",{value:this.state.path??\"\",label:this.props.pathLabel??",
+     "r": ",placeholder:this.props.pathPlaceholder??\"path\",onValueC"
+    },
+    {
+     "pos": 2521194,
+     "l": "O,null,Ae.createElement(LO,{value:this.props.path,label:",
+     "r": ",placeholder:\"repository path\",onValueChanged:this.props"
+    },
+    {
+     "pos": 2528371,
+     "l": "ield\"},Ae.createElement(LO,{value:this.props.path,label:",
+     "r": ",placeholder:\"repository path\",onValueChanged:this.props"
+    }
+   ],
+   "total": 4
+  },
+  "\"repository path\"": {
+   "zh": "\"存储库路径\"",
+   "occ": [
+    {
+     "pos": 2506593,
+     "l": "ef,value:this.state.path,label:\"Local Path\",placeholder:",
+     "r": ",onValueChanged:this.onPathChanged,ariaDescribedBy:\"add-"
+    },
+    {
+     "pos": 2519145,
+     "l": "anged,namePlaceholder:\"repository name\",pathPlaceholder:",
+     "r": ",nameAriaDescribedBy:\"existing-repository-path-error rep"
+    },
+    {
+     "pos": 2521219,
+     "l": "O,{value:this.props.path,label:\"Local Path\",placeholder:",
+     "r": ",onValueChanged:this.props.onPathChanged}),Ae.createElem"
+    },
+    {
+     "pos": 2528396,
+     "l": "O,{value:this.props.path,label:\"Local Path\",placeholder:",
+     "r": ",onValueChanged:this.props.onPathChanged}),Ae.createElem"
+    }
+   ],
+   "total": 4
+  },
+  "\"License\"": {
+   "zh": "\"许可证\"",
+   "occ": [
+    {
+     "pos": 2516090,
+     "l": "urn Ae.createElement(OO,null,Ae.createElement(aN,{label:",
+     "r": ",value:this.state.license,onChange:this.onLicenseChange}"
+    }
+   ],
+   "total": 1
+  },
+  "\"Create a New Repository\"": {
+   "zh": "\"新建存储库\"",
+   "occ": [
+    {
+     "pos": 2518638,
+     "l": "eturn Ae.createElement(mN,{id:\"create-repository\",title:",
+     "r": ",loading:this.state.creating,onSubmit:this.createReposit"
+    }
+   ],
+   "total": 1
+  },
+  "\"repository name\"": {
+   "zh": "\"存储库名称\"",
+   "occ": [
+    {
+     "pos": 2519111,
+     "l": "hanged,onPathChanged:this.onPathChanged,namePlaceholder:",
+     "r": ",pathPlaceholder:\"repository path\",nameAriaDescribedBy:\""
+    }
+   ],
+   "total": 1
+  },
+  "\"Initialize this repository with a README\"": {
+   "zh": "\"添加README文件\"",
+   "occ": [
+    {
+     "pos": 2519597,
+     "l": "e(),Ae.createElement(OO,null,Ae.createElement(YF,{label:",
+     "r": ",value:this.state.createWithReadme?jF.On:jF.Off,onChange"
+    }
+   ],
+   "total": 1
+  },
+  "\"Create Repository\"": {
+   "zh": "\"新建存储库\"",
+   "occ": [
+    {
+     "pos": 2519939,
+     "l": "s.renderPathMessage(),Ae.createElement(yN,{okButtonText:",
+     "r": ",okButtonDisabled:e,okButtonAriaDescribedBy:\"create-repo"
+    }
+   ],
+   "total": 2
+  },
+  "\"URL or username/repository\"": {
+   "zh": "\"URL 或用户名/存储库名\"",
+   "occ": [
+    {
+     "pos": 2520796,
+     "l": ".createElement(OO,null,Ae.createElement(LO,{placeholder:",
+     "r": ",value:this.props.url,onValueChanged:this.onUrlChanged,a"
+    }
+   ],
+   "total": 1
+  },
+  "\"Repository URL or GitHub username and repository\"": {
+   "zh": "\"存储库URL或GitHub用户名和存储库\"",
+   "occ": [
+    {
+     "pos": 2520985,
+     "l": "me:\"clone-url-textbox-label\"},Ae.createElement(\"p\",null,",
+     "r": "),Ae.createElement(\"p\",null,\"(\",Ae.createElement(TN,null"
+    }
+   ],
+   "total": 1
+  },
+  "\"Filter your repositories\"": {
+   "zh": "\"筛选存储库\"",
+   "occ": [
+    {
+     "pos": 2523185,
+     "l": "s.onItemClicked?this.onItemClick:void 0,placeholderText:",
+     "r": ",getGroupAriaLabel:this.getGroupAriaLabelGetter(s)})}onI"
+    }
+   ],
+   "total": 1
+  },
+  "\"Refresh the list of repositories\"": {
+   "zh": "\"刷新存储库列表\"",
+   "occ": [
+    {
+     "pos": 2524183,
+     "l": ":\"archived\"},\"Archived\"));renderPostFilter=()=>{const e=",
+     "r": ";return Ae.createElement(Hr,{disabled:this.props.loading"
+    }
+   ],
+   "total": 1
+  },
+  "\"Sorry, I can't find any repository matching\"": {
+   "zh": "\"没有匹配的存储库\"",
+   "occ": [
+    {
+     "pos": 2524637,
+     "l": "no-items no-results-found\"},Ae.createElement(\"div\",null,",
+     "r": ",\" \",Ae.createElement(TN,null,this.props.filterText))):A"
+    }
+   ],
+   "total": 1
+  },
+  "\"Looks like there are no repositories for\"": {
+   "zh": "\"没有仓库\"",
+   "occ": [
+    {
+     "pos": 2524833,
+     "l": "ems empty-repository-list\"},Ae.createElement(\"div\",null,",
+     "r": ",\" \",Ae.createElement(TN,null,this.props.account.login),"
+    }
+   ],
+   "total": 1
+  },
+  "\" on \"": {
+   "zh": "\" 在 \"",
+   "occ": [
+    {
+     "pos": 2524931,
+     "l": ",\" \",Ae.createElement(TN,null,this.props.account.login),",
+     "r": ",n.friendlyEndpoint,\".\",\" \",Ae.createElement(jO,{onClick"
+    }
+   ],
+   "total": 1
+  },
+  "\"Refresh this list\"": {
+   "zh": "\"刷新此列表\"",
+   "occ": [
+    {
+     "pos": 2525020,
+     "l": ",Ae.createElement(jO,{onClick:this.refreshRepositories},",
+     "r": "),\" \",\"if you've created a repository recently.\")):Ae.cr"
+    }
+   ],
+   "total": 1
+  },
+  "\"if you've created a repository recently.\"": {
+   "zh": "\"如果您最近创建了存储库。\"",
+   "occ": [
+    {
+     "pos": 2525045,
+     "l": "lick:this.refreshRepositories},\"Refresh this list\"),\" \",",
+     "r": ")):Ae.createElement(\"div\",{className:\"no-items loading\"}"
+    }
+   ],
+   "total": 1
+  },
+  "\"Clone a Repository\"": {
+   "zh": "\"克隆仓库\"",
+   "occ": [
+    {
+     "pos": 2529995,
+     "l": "Ae.createElement(mN,{className:\"clone-repository\",title:",
+     "r": ",onSubmit:this.clone,onDismissed:this.props.onDismissed,"
+    }
+   ],
+   "total": 1
+  },
+  "\"Sign In\"": {
+   "zh": "\"登录\"",
+   "occ": [
+    {
+     "pos": 2533608,
+     "l": ":ey(t.enterpriseTabState,e)}))}}renderSignIn(e){const t=",
+     "r": ";switch(e){case ur.DotCom:return Ae.createElement(DN,{ac"
+    },
+    {
+     "pos": 2561650,
+     "l": "d 0)??n.at(0);return s??null}renderSignInTab(e){const t=",
+     "r": ";switch(e){case pj.DotCom:return Ae.createElement(DN,{ac"
+    }
+   ],
+   "total": 3
+  },
+  "\"Clone As:\"": {
+   "zh": "\"克隆到:\"",
+   "occ": [
+    {
+     "pos": 2535295,
+     "l": "State(),t=await fe({buttonLabel:\"Select\",nameFieldLabel:",
+     "r": ",showsTagField:!1,defaultPath:e.path??\"\",properties:[\"cr"
+    }
+   ],
+   "total": 1
+  },
+  "\"Your new branch will be based on the commit '\"": {
+   "zh": "\"您的新分支将基于提交 '\"",
+   "occ": [
+    {
+     "pos": 2540276,
+     "l": "etCommit;if(void 0!==n)return Ae.createElement(\"p\",null,",
+     "r": ",n.summary,\"' (\",n.sha.substring(0,7),\") from your repos"
+    }
+   ],
+   "total": 1
+  },
+  "\") from your repository.\"": {
+   "zh": "\") 从您的存储库。\"",
+   "occ": [
+    {
+     "pos": 2540361,
+     "l": "d on the commit '\",n.summary,\"' (\",n.sha.substring(0,7),",
+     "r": ");if(e.kind===hr.Detached)return Ae.createElement(\"p\",nu"
+    }
+   ],
+   "total": 1
+  },
+  "\"You do not currently have any branch checked out (your HEAD reference is detached). As such your new branch will be based on your currently checked out commit (\"": {
+   "zh": "\"您当前没有签出任何分支（您的头引用已分离). 因此，您的新分支将基于您当前签出的提交 (\"",
+   "occ": [
+    {
+     "pos": 2540445,
+     "l": "f(e.kind===hr.Detached)return Ae.createElement(\"p\",null,",
+     "r": ",e.currentSha.substring(0,7),\").\");if(e.kind===hr.Unborn"
+    }
+   ],
+   "total": 1
+  },
+  "\"Your current branch is unborn (does not contain any commits). Creating a new branch will rename the current branch.\"": {
+   "zh": "\"当前分支未绑定（不包含任何提交）。创建新分支将重命名当前分支。\"",
+   "occ": [
+    {
+     "pos": 2540697,
+     "l": ";if(e.kind===hr.Unborn)return Ae.createElement(\"p\",null,",
+     "r": ");if(e.kind===hr.Valid){if(null!==this.props.upstreamGit"
+    }
+   ],
+   "total": 1
+  },
+  "\"A branch named \"": {
+   "zh": "\"分支名为 \"",
+   "occ": [
+    {
+     "pos": 2542148,
+     "l": "createElement(Wr,{symbol:Gr}),Ae.createElement(\"p\",null,",
+     "r": ",Ae.createElement(TN,null,e),\" already exists on the rem"
+    }
+   ],
+   "total": 1
+  },
+  "\" already exists on the remote.\"": {
+   "zh": "\" 已存在于远程\"",
+   "occ": [
+    {
+     "pos": 2542194,
+     "l": "(\"p\",null,\"A branch named \",Ae.createElement(TN,null,e),",
+     "r": "))}(this.state.branchName,this.props.allBranches),this.r"
+    }
+   ],
+   "total": 1
+  },
+  "\"Create a Branch\"": {
+   "zh": "\"新建分支\"",
+   "occ": [
+    {
+     "pos": 2542482,
+     "l": ")=>void 0!==this.props.headerText?this.props.headerText:",
+     "r": ";getOkButtonText=()=>void 0!==this.props.okButtonText?th"
+    }
+   ],
+   "total": 1
+  },
+  "\"Create Branch\"": {
+   "zh": "\"确定\"",
+   "occ": [
+    {
+     "pos": 2542577,
+     "l": "oid 0!==this.props.okButtonText?this.props.okButtonText:",
+     "r": ";onBranchNameChange=e=>{this.updateBranchName(e)};async "
+    }
+   ],
+   "total": 1
+  },
+  "`A branch named ${e} already exists.`": {
+   "zh": "`分支名为 ${e} already exists.`",
+   "occ": [
+    {
+     "pos": 2542778,
+     "l": "anches.findIndex(t=>t.name===e)>-1,n=t?{error:new Error(",
+     "r": "),isWarning:!1}:null;n||(null!==this.branchRulesDebounce"
+    }
+   ],
+   "total": 1
+  },
+  "\"Your new branch will be based on your currently checked out branch (\"": {
+   "zh": "\"新分支将基于当前签出的分支 (\"",
+   "occ": [
+    {
+     "pos": 2544363,
+     "l": "null===t||t.name===e)return Ae.createElement(\"div\",null,",
+     "r": ",Ae.createElement(TN,null,e),\")\",this.renderForkLinkSuff"
+    }
+   ],
+   "total": 1
+  },
+  "\" is the \"": {
+   "zh": "\" 是仓库的 \"",
+   "occ": [
+    {
+     "pos": 2544577,
+     "l": "ateElement(Ae.Fragment,null,Ae.createElement(TN,null,e),",
+     "r": ",tj,\" for your repository.\"));{const n=[{title:t.name,de"
+    }
+   ],
+   "total": 1
+  },
+  "\"License and Open Source Notices\"": {
+   "zh": "\"许可证和开源声明\"",
+   "occ": [
+    {
+     "pos": 2564532,
+     "l": "return Ae.createElement(mN,{id:\"acknowledgements\",title:",
+     "r": ",onSubmit:this.props.onDismissed,onDismissed:this.props."
+    }
+   ],
+   "total": 2
+  },
+  "\"Untrusted Server\"": {
+   "zh": "\"不受信任的服务器\"",
+   "occ": [
+    {
+     "pos": 2565391,
+     "l": "s.props.url).hostname;return Ae.createElement(mN,{title:",
+     "r": ",onDismissed:this.props.onDismissed,onSubmit:this.onCont"
+    }
+   ],
+   "total": 1
+  },
+  "\"Let's get started!\"": {
+   "zh": "\"让我们一起摇摆！🥳🥳🥳\"",
+   "occ": [
+    {
+     "pos": 2566665,
+     "l": "repositories\"},Ae.createElement(\"section\",{\"aria-label\":",
+     "r": "},Ae.createElement(\"header\",null,Ae.createElement(\"h1\",n"
+    },
+    {
+     "pos": 2566745,
+     "l": ".createElement(\"header\",null,Ae.createElement(\"h1\",null,",
+     "r": "),Ae.createElement(\"p\",null,\"Add a repository to GitHub "
+    }
+   ],
+   "total": 2
+  },
+  "\"Add a repository to GitHub Desktop to start collaborating\"": {
+   "zh": "\"用GitHub Desktop协作开发\"",
+   "occ": [
+    {
+     "pos": 2566793,
+     "l": "1\",null,\"Let's get started!\"),Ae.createElement(\"p\",null,",
+     "r": ")),Ae.createElement(\"div\",{className:\"content\"},this.ren"
+    }
+   ],
+   "total": 1
+  },
+  "\"Clone a Repository from the Internet…\"": {
+   "zh": "\"克隆存储库...\"",
+   "occ": [
+    {
+     "pos": 2569913,
+     "l": "derCloneButton(){return this.renderButtonGroupButton($h,",
+     "r": ",this.onShowClone,void 0,!this.isUserSignedIn())}renderC"
+    }
+   ],
+   "total": 1
+  },
+  "\"ProTip!\"": {
+   "zh": "\"提示：\"",
+   "occ": [
+    {
+     "pos": 2570702,
+     "l": "createElement(\"div\",null,Ae.createElement(\"strong\",null,",
+     "r": "),\" You can drag & drop an existing repository folder he"
+    }
+   ],
+   "total": 1
+  },
+  "\" You can drag & drop an existing repository folder here to add it to Desktop\"": {
+   "zh": "\"您可以将本地的存储库文件夹拖放到此处进行添加\"",
+   "occ": [
+    {
+     "pos": 2570713,
+     "l": "nt(\"div\",null,Ae.createElement(\"strong\",null,\"ProTip!\"),",
+     "r": ")))}}class wj extends Ae.Component{constructor(e){super("
+    }
+   ],
+   "total": 1
+  },
+  "\"Remove Repository\"": {
+   "zh": "\"移除存储库\"",
+   "occ": [
+    {
+     "pos": 2571246,
+     "l": "y:\"remove-repository-confirmation\",type:\"warning\",title:",
+     "r": ",dismissDisabled:e,loading:e,disabled:e,onDismissed:this"
+    }
+   ],
+   "total": 1
+  },
+  "'Are you sure you want to remove the repository \"'": {
+   "zh": "'确定从Github Desktop中移除仓库 \"'",
+   "occ": [
+    {
+     "pos": 2571415,
+     "l": "mit},Ae.createElement(lN,null,Ae.createElement(\"p\",null,",
+     "r": ",this.props.repository.name,'\" from GitHub Desktop?'),Ae"
+    }
+   ],
+   "total": 1
+  },
+  "\"The repository will be removed from GitHub Desktop:\"": {
+   "zh": "\"存储库将从Github Desktop中移除：\"",
+   "occ": [
+    {
+     "pos": 2571594,
+     "l": "iv\",{className:\"description\"},Ae.createElement(\"p\",null,",
+     "r": "),Ae.createElement(\"p\",null,Ae.createElement(TN,null,thi"
+    }
+   ],
+   "total": 1
+  },
+  "\"GitHub Open Source Applications Terms and Conditions\"": {
+   "zh": "\"GitHub 开源应用程序条款和条件\"",
+   "occ": [
+    {
+     "pos": 2572242,
+     "l": "rn Ae.createElement(mN,{id:\"terms-and-conditions\",title:",
+     "r": ",onSubmit:this.props.onDismissed,onDismissed:this.props."
+    }
+   ],
+   "total": 1
+  },
+  "\"GitHub Privacy Statement\"": {
+   "zh": "\"GitHub 隐私声明\"",
+   "occ": [
+    {
+     "pos": 2575954,
+     "l": "://help.github.com/articles/github-privacy-statement/\"},",
+     "r": "),\".\"),Ae.createElement(\"h2\",null,\"Additional Services\")"
+    }
+   ],
+   "total": 1
+  },
+  "\"Command Line Tool Installed\"": {
+   "zh": "\"命令行工具已安装\"",
+   "occ": [
+    {
+     "pos": 2580706,
+     "l": "Ae.Component{render(){return Ae.createElement(mN,{title:",
+     "r": ",onDismissed:this.props.onDismissed,onSubmit:this.props."
+    }
+   ],
+   "total": 1
+  },
+  "\"Ok\"": {
+   "zh": "\"确定\"",
+   "occ": [
+    {
+     "pos": 2580980,
+     "l": "\"strong\",null,z$),\".\")),Ae.createElement(vN,{buttonText:",
+     "r": "}))}}class Ej extends Ae.Component{textBoxRef=Ae.createR"
+    }
+   ],
+   "total": 2
+  },
+  "\"Authentication Failed\"": {
+   "zh": "\"验证失败\"",
+   "occ": [
+    {
+     "pos": 2581895,
+     "l": "return Ae.createElement(mN,{id:\"generic-git-auth\",title:",
+     "r": ",onDismissed:this.props.onDismiss,onSubmit:this.save,rol"
+    }
+   ],
+   "total": 1
+  },
+  "\"Username\"": {
+   "zh": "\"用户名\"",
+   "occ": [
+    {
+     "pos": 2582480,
+     "l": "me&&Ae.createElement(OO,null,Ae.createElement(LO,{label:",
+     "r": ",autoFocus:!0,value:this.state.username,onValueChanged:t"
+    }
+   ],
+   "total": 1
+  },
+  "\"Password\"": {
+   "zh": "\"密码\"",
+   "occ": [
+    {
+     "pos": 2582622,
+     "l": "})),Ae.createElement(OO,null,Ae.createElement(Ej,{label:",
+     "r": ",value:this.state.password,onValueChanged:this.onPasswor"
+    }
+   ],
+   "total": 2
+  },
+  "\"Unable to Open Shell\"": {
+   "zh": "\"无法打开 shell\"",
+   "occ": [
+    {
+     "pos": 2583630,
+     "l": "e.createElement(mN,{id:\"shell-error\",type:\"error\",title:",
+     "r": ",onSubmit:this.props.onDismissed,onDismissed:this.props."
+    }
+   ],
+   "total": 1
+  },
+  "\"Initialize Git LFS\"": {
+   "zh": "\"初始化 Git LFS\"",
+   "occ": [
+    {
+     "pos": 2584082,
+     "l": "){return Ae.createElement(mN,{id:\"initialize-lfs\",title:",
+     "r": ",backdropDismissable:!1,onSubmit:this.onInitialize,onDis"
+    },
+    {
+     "pos": 2584300,
+     "l": "createElement(gN,null,Ae.createElement(yN,{okButtonText:",
+     "r": ",cancelButtonText:\"Not Now\",onCancelButtonClick:this.pro"
+    }
+   ],
+   "total": 2
+  },
+  "\"Not Now\"": {
+   "zh": "\"暂不\"",
+   "occ": [
+    {
+     "pos": 2584338,
+     "l": "(yN,{okButtonText:\"Initialize Git LFS\",cancelButtonText:",
+     "r": ",onCancelButtonClick:this.props.onDismissed})))}onInitia"
+    },
+    {
+     "pos": 2614812,
+     "l": " in your machine and restart the app.\",cancelButtonText:",
+     "r": ",onCancelButtonClick:this.onNotNow}))}onAskToMoveToAppli"
+    }
+   ],
+   "total": 3
+  },
+  "\"Update Existing Git LFS Filters?\"": {
+   "zh": "\"更新现有的 Git LFS 过滤器？\"",
+   "occ": [
+    {
+     "pos": 2585312,
+     "l": " Ae.createElement(mN,{id:\"lfs-attribute-mismatch\",title:",
+     "r": ",onDismissed:this.props.onDismissed,onSubmit:this.onSubm"
+    }
+   ],
+   "total": 1
+  },
+  "\"Upstream Already Exists\"": {
+   "zh": "\"上游已存在\"",
+   "occ": [
+    {
+     "pos": 2586233,
+     "l": "mote.url,r=n.cloneURL;return Ae.createElement(mN,{title:",
+     "r": ",onDismissed:this.props.onDismissed,onSubmit:this.onUpda"
+    }
+   ],
+   "total": 1
+  },
+  "\"Update\"": {
+   "zh": "\"更新\"",
+   "occ": [
+    {
+     "pos": 2586882,
+     "l": "N,null,Ae.createElement(yN,{destructive:!0,okButtonText:",
+     "r": ",cancelButtonText:\"Ignore\",onCancelButtonClick:this.onIg"
+    }
+   ],
+   "total": 1
+  },
+  "\"Confirm committing conflicted files\"": {
+   "zh": "\"确认提交冲突文件\"",
+   "occ": [
+    {
+     "pos": 2591368,
+     "l": ",onDismissed:this.onCancel,onSubmit:this.onSubmit,title:",
+     "r": ",type:\"warning\"},Ae.createElement(lN,null,Ae.createEleme"
+    }
+   ],
+   "total": 1
+  },
+  "\"Files Too Large\"": {
+   "zh": "\"文件过大\"",
+   "occ": [
+    {
+     "pos": 2592701,
+     "l": "{return Ae.createElement(mN,{id:\"oversized-files\",title:",
+     "r": ",onSubmit:this.onSubmit,onDismissed:this.props.onDismiss"
+    }
+   ],
+   "total": 1
+  },
+  "\"Newer Commits on Remote\"": {
+   "zh": "\"远程存在更新的提交\"",
+   "occ": [
+    {
+     "pos": 2593893,
+     "l": "sLoading:!1}}render(){return Ae.createElement(mN,{title:",
+     "r": ",dismissDisabled:this.state.isLoading,disabled:this.stat"
+    }
+   ],
+   "total": 1
+  },
+  "\"GitHub Desktop is unable to push commits to this branch because there are commits on the remote that are not present on your local branch. Fetch these new commits before pushing in order to reconcile them with your local commits.\"": {
+   "zh": "\"GitHub 无法将推送提交到此分支，因为远程上的提交在本地分支上不存在。在推送之前获取这些新提交，以使它们与您的本地提交同步。\"",
+   "occ": [
+    {
+     "pos": 2594139,
+     "l": "ng\"},Ae.createElement(lN,null,Ae.createElement(\"p\",null,",
+     "r": ")),Ae.createElement(gN,null,Ae.createElement(yN,{okButto"
+    }
+   ],
+   "total": 1
+  },
+  "\"Fetch\"": {
+   "zh": "\"获取\"",
+   "occ": [
+    {
+     "pos": 2594432,
+     "l": "createElement(gN,null,Ae.createElement(yN,{okButtonText:",
+     "r": ",okButtonDisabled:this.state.isLoading})))}onFetch=async"
+    }
+   ],
+   "total": 2
+  },
+  "\"Switch Branch\"": {
+   "zh": "\"切换分支\"",
+   "occ": [
+    {
+     "pos": 2595061,
+     "l": "te;return Ae.createElement(mN,{id:\"stash-changes\",title:",
+     "r": ",onSubmit:this.onSubmit,onDismissed:this.props.onDismiss"
+    }
+   ],
+   "total": 2
+  },
+  "\" Your current stash will be overwritten by creating a new stash\"": {
+   "zh": "\" 新暂存将覆盖当前暂存\"",
+   "occ": [
+    {
+     "pos": 2595506,
+     "l": ".createElement(OO,null,Ae.createElement(Wr,{symbol:Gr}),",
+     "r": "):null}renderStashActions(){const{branchToCheckout:e}=th"
+    }
+   ],
+   "total": 1
+  },
+  "`Leave my changes on ${this.state.currentBranchName}`": {
+   "zh": "`保留 ${this.state.currentBranchName} 上的更改`",
+   "occ": [
+    {
+     "pos": 2595646,
+     "l": "ctions(){const{branchToCheckout:e}=this.props,t=[{title:",
+     "r": ",description:\"Your in-progress work will be stashed on t"
+    }
+   ],
+   "total": 1
+  },
+  "`Bring my changes to ${e.name}`": {
+   "zh": "`将更改带到 ${e.name}`",
+   "occ": [
+    {
+     "pos": 2595830,
+     "l": "to return to later\",key:Nj.StashOnCurrentBranch},{title:",
+     "r": ",description:\"Your in-progress work will follow you to t"
+    }
+   ],
+   "total": 1
+  },
+  "\"Your in-progress work will follow you to the new branch\"": {
+   "zh": "\"更改将带到新的分支\"",
+   "occ": [
+    {
+     "pos": 2595874,
+     "l": "nch},{title:`Bring my changes to ${e.name}`,description:",
+     "r": ",key:Nj.MoveToNewBranch}];return Ae.createElement(OO,nul"
+    }
+   ],
+   "total": 1
+  },
+  "\"You have changes on this branch. What would you like to do with them?\"": {
+   "zh": "\"此分支已更改。请选择下一步操作:\"",
+   "occ": [
+    {
+     "pos": 2596016,
+     "l": "urn Ae.createElement(OO,null,Ae.createElement(Qz,{label:",
+     "r": ",items:t,selectedKey:this.state.selectedStashAction,onSe"
+    }
+   ],
+   "total": 1
+  },
+  "\"Overwrite Stash?\"": {
+   "zh": "\"覆盖临时保存的更改？\"",
+   "occ": [
+    {
+     "pos": 2596984,
+     "l": "teElement(mN,{id:\"overwrite-stash\",type:\"warning\",title:",
+     "r": ",loading:this.state.isLoading,disabled:this.state.isLoad"
+    }
+   ],
+   "total": 1
+  },
+  "\"Overwrite\"": {
+   "zh": "\"覆盖\"",
+   "occ": [
+    {
+     "pos": 2597453,
+     "l": "N,null,Ae.createElement(yN,{destructive:!0,okButtonText:",
+     "r": "})))}onSubmit=async()=>{const{dispatcher:e,repository:t,"
+    }
+   ],
+   "total": 1
+  },
+  "\"Discard Stash?\"": {
+   "zh": "\"放弃临时保存的更改？\"",
+   "occ": [
+    {
+     "pos": 2597979,
+     "l": "eateElement(mN,{id:\"discard-stash\",type:\"warning\",title:",
+     "r": ",loading:this.state.isDiscarding,disabled:this.state.isD"
+    }
+   ],
+   "total": 1
+  },
+  "\"Start tutorial\"": {
+   "zh": "\"开始教程\"",
+   "occ": [
+    {
+     "pos": 2600873,
+     "l": "lement(mN,{id:\"create-tutorial-repository-dialog\",title:",
+     "r": ",onDismissed:this.props.onDismissed,onSubmit:this.onSubm"
+    }
+   ],
+   "total": 1
+  },
+  "\"Continue\"": {
+   "zh": "\"确定\"",
+   "occ": [
+    {
+     "pos": 2601409,
+     "l": "createElement(gN,null,Ae.createElement(yN,{okButtonText:",
+     "r": "})))}}class $j extends Ae.Component{constructor(e){super"
+    },
+    {
+     "pos": 2609567,
+     "l": "createElement(gN,null,Ae.createElement(yN,{okButtonText:",
+     "r": "})))}onSelectionChanged=e=>{this.setState({forkContribut"
+    },
+    {
+     "pos": 2687729,
+     "l": "N,null,Ae.createElement(yN,{destructive:!0,okButtonText:",
+     "r": "})))}getWarningDialog(){return this.props.commit.isMerge"
+    },
+    {
+     "pos": 2690063,
+     "l": "N,null,Ae.createElement(yN,{destructive:!0,okButtonText:",
+     "r": "})))}onSubmit=async()=>{const{dispatcher:e,repository:t,"
+    }
+   ],
+   "total": 5
+  },
+  "\"Push Rejected\"": {
+   "zh": "\"推送被拒绝\"",
+   "occ": [
+    {
+     "pos": 2601574,
+     "l": " Ae.createElement(mN,{id:\"workflow-push-rejected\",title:",
+     "r": ",loading:this.state.loading,onDismissed:this.props.onDis"
+    }
+   ],
+   "total": 1
+  },
+  "\"Re-authorization Required\"": {
+   "zh": "\"需要重新授权\"",
+   "occ": [
+    {
+     "pos": 2602557,
+     "l": "{loading:!1}}render(){return Ae.createElement(mN,{title:",
+     "r": ",loading:this.state.loading,onDismissed:this.props.onDis"
+    }
+   ],
+   "total": 1
+  },
+  "\"Do you want to fork this repository?\"": {
+   "zh": "\"是否要 fork 此存储库？\"",
+   "occ": [
+    {
+     "pos": 2604126,
+     "l": "ading:!1})}};render(){return Ae.createElement(mN,{title:",
+     "r": ",onDismissed:this.props.onDismissed,onSubmit:this.state."
+    }
+   ],
+   "total": 1
+  },
+  "\"Create a Tag\"": {
+   "zh": "\"创建标签\"",
+   "occ": [
+    {
+     "pos": 2606001,
+     "l": "ength;return Ae.createElement(mN,{id:\"create-tag\",title:",
+     "r": ",onSubmit:this.createTag,onDismissed:this.props.onDismis"
+    }
+   ],
+   "total": 1
+  },
+  "\"Delete Tag\"": {
+   "zh": "\"删除标签\"",
+   "occ": [
+    {
+     "pos": 2607752,
+     "l": "der(){return Ae.createElement(mN,{id:\"delete-tag\",title:",
+     "r": ",type:\"warning\",onSubmit:this.DeleteTag,onDismissed:this"
+    }
+   ],
+   "total": 1
+  },
+  "\"To contribute to the parent project\"": {
+   "zh": "\"为了为父项目做贡献\"",
+   "occ": [
+    {
+     "pos": 2608509,
+     "l": "butionTarget:vr(e.repository)}}render(){const e=[{title:",
+     "r": ",description:Ae.createElement(Ae.Fragment,null,\"We will "
+    }
+   ],
+   "total": 1
+  },
+  "\"For my own purposes\"": {
+   "zh": "\"出于自己的目的\"",
+   "occ": [
+    {
+     "pos": 2608761,
+     "l": "arent.fullName),\" \",\"repository\"),key:lr.Parent},{title:",
+     "r": ",description:Ae.createElement(Ae.Fragment,null,\"We will "
+    }
+   ],
+   "total": 2
+  },
+  "\"How are you planning to use this fork?\"": {
+   "zh": "\"你打算如何使用此 fork？\"",
+   "occ": [
+    {
+     "pos": 2609035,
+     "l": "}];return Ae.createElement(mN,{id:\"fork-settings\",title:",
+     "r": ",onSubmit:this.onSubmit,onDismissed:this.props.onDismiss"
+    }
+   ],
+   "total": 1
+  },
+  "\"Confirm Discard changes\"": {
+   "zh": "\"确认放弃更改\"",
+   "occ": [
+    {
+     "pos": 2610100,
+     "l": ";return Ae.createElement(mN,{id:\"discard-changes\",title:",
+     "r": ",onDismissed:this.props.onDismissed,onSubmit:this.discar"
+    }
+   ],
+   "total": 1
+  },
+  "\"Are you sure you want to discard the selected changes to:\"": {
+   "zh": "\"确定要放弃选中的更改吗？\"",
+   "occ": [
+    {
+     "pos": 2610289,
+     "l": "ng\"},Ae.createElement(lN,null,Ae.createElement(\"p\",null,",
+     "r": "),Ae.createElement(\"ul\",null,Ae.createElement(\"li\",null,"
+    }
+   ],
+   "total": 1
+  },
+  "\"Error\"": {
+   "zh": "\"错误\"",
+   "occ": [
+    {
+     "pos": 2611396,
+     "l": "be overwritten:\":null;return Ae.createElement(mN,{title:",
+     "r": ",id:\"local-changes-overwritten\",loading:this.state.stash"
+    }
+   ],
+   "total": 13
+  },
+  "\"Move GitHub Desktop to the Applications folder?\"": {
+   "zh": "\"将 GitHub 桌面版移动到应用程序文件夹中？\"",
+   "occ": [
+    {
+     "pos": 2613812,
+     "l": "nsFolder:!0}}render(){return Ae.createElement(mN,{title:",
+     "r": ",id:\"move-to-applications-folder\",backdropDismissable:!1"
+    }
+   ],
+   "total": 1
+  },
+  "\"Move and Restart\"": {
+   "zh": "\"移动并重启\"",
+   "occ": [
+    {
+     "pos": 2614666,
+     "l": "createElement(gN,null,Ae.createElement(yN,{okButtonText:",
+     "r": ",okButtonTitle:\"This will move GitHub Desktop to the App"
+    }
+   ],
+   "total": 1
+  },
+  "'Choose a new alias for the repository \"'": {
+   "zh": "'请输入别名，此别名对应的存储库是 \"'",
+   "occ": [
+    {
+     "pos": 2615758,
+     "l": "eElement(\"p\",{id:\"change-repository-alias-description\"},",
+     "r": ",fr(e),'\".',\" \"),Ae.createElement(\"p\",null,Ae.createElem"
+    }
+   ],
+   "total": 1
+  },
+  "`Open in ${e.resolvedExternalEditor||\"editor\"}`": {
+   "zh": "`打开于 ${e.resolvedExternalEditor||\"editor\"}`",
+   "occ": [
+    {
+     "pos": 2624864,
+     "l": "k:e.onOpenEditorClick,disabled:i,tooltip:r,className:l},",
+     "r": "),Ae.createElement(Hr,{onClick:o,onKeyDown:a,className:\""
+    }
+   ],
+   "total": 1
+  },
+  "\"Open in command line,\"": {
+   "zh": "\"打开于 command line,\"",
+   "occ": [
+    {
+     "pos": 2628077,
+     "l": "reateElement(\"div\",null,Ae.createElement(jO,{onClick:n},",
+     "r": "),\" \",\"your tool of choice, or close to resolve manually"
+    }
+   ],
+   "total": 1
+  },
+  "`Open in ${i}`": {
+   "zh": "`打开于 ${i}`",
+   "occ": [
+    {
+     "pos": 2651528,
+     "l": "ops,r=(0,t.join)(n.path,e),o=[];null!==i&&o.push({label:",
+     "r": ",action:()=>this.props.openFileInExternalEditor(r)}),o.p"
+    }
+   ],
+   "total": 1
+  },
+  "\"Squash and \"": {
+   "zh": "\"压缩并\"",
+   "occ": [
+    {
+     "pos": 2670580,
+     "l": "urrentBranch.name,40),t=\"Squash\"===this.props.operation?",
+     "r": ":null;return Te().createElement(Te().Fragment,null,t,\"Me"
+    }
+   ],
+   "total": 1
+  },
+  "\"Merge into \"": {
+   "zh": "\"合并到 \"",
+   "occ": [
+    {
+     "pos": 2670646,
+     "l": "d \":null;return Te().createElement(Te().Fragment,null,t,",
+     "r": ",Te().createElement(\"strong\",null,e))};updateStatus=asyn"
+    }
+   ],
+   "total": 1
+  },
+  "\"Checking for ability to merge automatically...\"": {
+   "zh": "\"正在检查允许自动合并...\"",
+   "occ": [
+    {
+     "pos": 2671579,
+     "l": "eMessage(){return Te().createElement(Te().Fragment,null,",
+     "r": ")}renderCleanMergeMessage(e,t,n){if(0===n)return Te().cr"
+    }
+   ],
+   "total": 1
+  },
+  "\"Rebase \"": {
+   "zh": "\"变基 \"",
+   "occ": [
+    {
+     "pos": 2681813,
+     "l": "h.name,40);return Te().createElement(Te().Fragment,null,",
+     "r": ",Te().createElement(\"strong\",null,e))};updateStatus=asyn"
+    }
+   ],
+   "total": 1
+  },
+  "\"Undo Commit\"": {
+   "zh": "\"撤消提交\"",
+   "occ": [
+    {
+     "pos": 2687441,
+     "l": "d:\"warn-local-changes-before-undo\",type:\"warning\",title:",
+     "r": ",loading:this.state.isLoading,disabled:this.state.isLoad"
+    }
+   ],
+   "total": 1
+  },
+  "\"Reset to Commit\"": {
+   "zh": "\"重置到提交\"",
+   "occ": [
+    {
+     "pos": 2689573,
+     "l": "ment(mN,{id:\"warning-before-reset\",type:\"warning\",title:",
+     "r": ",loading:this.state.isLoading,disabled:this.state.isLoad"
+    }
+   ],
+   "total": 1
+  },
+  "\"No\"": {
+   "zh": "\"否\"",
+   "occ": [
+    {
+     "pos": 2690774,
+     "l": "e.createElement(yN,{okButtonText:\"Yes\",cancelButtonText:",
+     "r": "})))}onSubmit=()=>{const{dispatcher:e,onDismissed:t,acco"
+    }
+   ],
+   "total": 5
+  },
+  "\"SSH Host\"": {
+   "zh": "\"SSH 主机\"",
+   "occ": [
+    {
+     "pos": 2691057,
+     "l": "createElement(mN,{id:\"add-ssh-host\",type:\"normal\",title:",
+     "r": ",backdropDismissable:!1,onSubmit:this.onSubmit,onDismiss"
+    }
+   ],
+   "total": 1
+  },
+  "\"SSH Key Passphrase\"": {
+   "zh": "\"SSH 密钥密码\"",
+   "occ": [
+    {
+     "pos": 2691866,
+     "l": "Element(mN,{id:\"ssh-key-passphrase\",type:\"normal\",title:",
+     "r": ",backdropDismissable:!1,onSubmit:this.onSubmit,onDismiss"
+    }
+   ],
+   "total": 1
+  },
+  "\"Remember passphrase\"": {
+   "zh": "\"记住密语\"",
+   "occ": [
+    {
+     "pos": 2692207,
+     "l": "})),Ae.createElement(OO,null,Ae.createElement(YF,{label:",
+     "r": ",value:this.state.rememberPassphrase?jF.On:jF.Off,onChan"
+    }
+   ],
+   "total": 1
+  },
+  "\"Are you sure you want to force push?\"": {
+   "zh": "\"确认要强制推送吗？\"",
+   "occ": [
+    {
+     "pos": 2692970,
+     "l": "OnForcePush}}render(){return Ae.createElement(mN,{title:",
+     "r": ",dismissDisabled:this.state.isLoading,onDismissed:this.p"
+    }
+   ],
+   "total": 1
+  },
+  "\"I'm sure\"": {
+   "zh": "\"确定\"",
+   "occ": [
+    {
+     "pos": 2693672,
+     "l": "N,null,Ae.createElement(yN,{destructive:!0,okButtonText:",
+     "r": "})))}onAskForConfirmationOnForcePushChanged=e=>{const t="
+    }
+   ],
+   "total": 1
+  },
+  "\"Dismiss\"": {
+   "zh": "\"忽略\"",
+   "occ": [
+    {
+     "pos": 2695717,
+     "l": "ncelButtonClick:this.props.onDismissed,cancelButtonText:",
+     "r": ",okButtonText:e,okButtonDisabled:this.state.switchingToP"
+    },
+    {
+     "pos": 2708547,
+     "l": "ncelButtonClick:this.props.onDismissed,cancelButtonText:",
+     "r": ",cancelButtonVisible:void 0!==s,okButtonText:s,okButtonD"
+    },
+    {
+     "pos": 2733858,
+     "l": "ncelButtonClick:this.props.onDismissed,cancelButtonText:",
+     "r": ",cancelButtonVisible:void 0!==s,okButtonText:s,okButtonD"
+    }
+   ],
+   "total": 3
+  },
+  "\"SSH User Password\"": {
+   "zh": "\"SSH 用户密码\"",
+   "occ": [
+    {
+     "pos": 2709426,
+     "l": "eElement(mN,{id:\"ssh-user-password\",type:\"normal\",title:",
+     "r": ",backdropDismissable:!1,onSubmit:this.onSubmit,onDismiss"
+    }
+   ],
+   "total": 1
+  },
+  "\"Remember password\"": {
+   "zh": "\"记住密码\"",
+   "occ": [
+    {
+     "pos": 2709759,
+     "l": "})),Ae.createElement(OO,null,Ae.createElement(YF,{label:",
+     "r": ",value:this.state.rememberPassword?jF.On:jF.Off,onChange"
+    }
+   ],
+   "total": 1
+  },
+  "\"Open a Pull Request\"": {
+   "zh": "\"开启拉取请求\"",
+   "occ": [
+    {
+     "pos": 2711820,
+     "l": " commit${o>1?\"s\":\"\"}`;return Ae.createElement(cN,{title:",
+     "r": ",titleId:cY,onCloseButtonClick:l},Ae.createElement(\"div\""
+    }
+   ],
+   "total": 1
+  },
+  "\" Unable to merge unrelated histories in this repository\"": {
+   "zh": "\" 无法在此仓库中合并不相关的历史记录\"",
+   "occ": [
+    {
+     "pos": 2716953,
+     "l": "teElement(\"strong\",null,\"Error checking merge status.\"),",
+     "r": ");case MR.Clean:return Ae.createElement(\"span\",{classNam"
+    }
+   ],
+   "total": 1
+  },
+  "\"Installing Update…\"": {
+   "zh": "\"安装更新...\"",
+   "occ": [
+    {
+     "pos": 2721681,
+     "l": "eturn Ae.createElement(mN,{id:\"installing-update\",title:",
+     "r": ",loading:!0,onSubmit:this.props.onDismissed,backdropDism"
+    }
+   ],
+   "total": 1
+  },
+  "`Open in browser: ${t.body}`": {
+   "zh": "`打开于 browser: ${t.body}`",
+   "occ": [
+    {
+     "pos": 2730655,
+     "l": "ps.dispatcher,html_url:t.html_url,linkButtonDescription:",
+     "r": ",leftAccessory:this.renderReviewStateIcon(\"COMMENTED\")},"
+    },
+    {
+     "pos": 2730996,
+     "l": "ps.dispatcher,html_url:t.html_url,linkButtonDescription:",
+     "r": ",leftAccessory:this.renderReviewStateIcon(t.state)},t.bo"
+    }
+   ],
+   "total": 2
+  },
+  "\"Test Notifications\"": {
+   "zh": "\"测试通知\"",
+   "occ": [
+    {
+     "pos": 2732127,
+     "l": "rn Te().createElement(mN,{id:\"test-notifications\",title:",
+     "r": ",onSubmit:this.props.onDismissed,onDismissed:this.props."
+    }
+   ],
+   "total": 1
+  },
+  "\"Back\"": {
+   "zh": "\"返回\"",
+   "occ": [
+    {
+     "pos": 2732511,
+     "l": "Visible:null!==this.state.selectedFlow,cancelButtonText:",
+     "r": ",onCancelButtonClick:this.onBack})))}onBack=e=>{this.bac"
+    }
+   ],
+   "total": 1
+  },
+  "\"Current Repository\"": {
+   "zh": "\"当前存储库\"",
+   "occ": [
+    {
+     "pos": 2823930,
+     "l": ";return Ae.createElement(eW,{icon:n,title:s,description:",
+     "r": ",tooltip:o,foldoutStyle:l,onContextMenu:this.onRepositor"
+    }
+   ],
+   "total": 1
+  },
+  "\"Pull Request checks failed\"": {
+   "zh": "\"拉取请求检查失败\"",
+   "occ": [
+    {
+     "pos": 2938647,
+     "l": ",this.onChecksFailedCallback?.(n,s,l)};t?p():(OA({title:",
+     "r": ",body:d,userInfo:e,onClick:p}),this.statsStore.increment"
+    },
+    {
+     "pos": 2943179,
+     "l": "gth,l=1===a?\"check was\":\"checks were\",c=nC(s);OA({title:",
+     "r": ",body:`${t.title} #${t.pullRequestNumber} (${c})\\n${a} $"
+    }
+   ],
+   "total": 2
+  },
+  "\"Refreshing Repository\"": {
+   "zh": "\"刷新存储库\"",
+   "occ": [
+    {
+     "pos": 3001990,
+     "l": "rn this.updateCheckoutProgress(e,{kind:\"checkout\",title:",
+     "r": ",description:\"Checking out\",value:1,target:t}),await thi"
+    },
+    {
+     "pos": 3009524,
+     "l": "PullFetchProgress(e,{...t,value:o+t.value*a})});const i=",
+     "r": ",l=o+a;this.updatePushPullFetchProgress(e,{kind:\"generic"
+    },
+    {
+     "pos": 3013438,
+     "l": "g.error(\"Failed updating remote HEAD\",e));const d=s+o,p=",
+     "r": ";this.updatePushPullFetchProgress(e,{kind:\"generic\",titl"
+    },
+    {
+     "pos": 3018396,
+     "l": "?await s.fetch(o,a):await s.fetchRemotes(n,o,a);const l=",
+     "r": ";this.updatePushPullFetchProgress(e,{kind:\"generic\",titl"
+    }
+   ],
+   "total": 4
+  },
+  "`Pushing to ${i}`": {
+   "zh": "`正在推送到 ${i}`",
+   "occ": [
+    {
+     "pos": 3008064,
+     "l": "oid 0===n)return;const i=n.upstreamRemoteName||s.name,r=",
+     "r": ";this.updatePushPullFetchProgress(e,{kind:\"push\",title:r"
+    }
+   ],
+   "total": 1
+  },
+  "`Pushing to ${t.name}`": {
+   "zh": "`正在推送到 ${t.name}`",
+   "occ": [
+    {
+     "pos": 3008889,
+     "l": "inalOutputAvailable};if(o){a.push(\"--progress\");const e=",
+     "r": ",s=\"push\";l=await KE({...l,trackLFSProgress:!0},new BE,i"
+    }
+   ],
+   "total": 1
+  },
+  "\"Fast-forwarding branches\"": {
+   "zh": "\"快进式合并分支\"",
+   "occ": [
+    {
+     "pos": 3009625,
+     "l": "PullFetchProgress(e,{kind:\"generic\",title:i,description:",
+     "r": ",value:l}),await this.fastForwardBranches(e),this.update"
+    },
+    {
+     "pos": 3013533,
+     "l": "PullFetchProgress(e,{kind:\"generic\",title:p,description:",
+     "r": ",value:d}),await this.fastForwardBranches(e),this.update"
+    },
+    {
+     "pos": 3018491,
+     "l": "PullFetchProgress(e,{kind:\"generic\",title:l,description:",
+     "r": ",value:i}),await this.fastForwardBranches(e),this.update"
+    }
+   ],
+   "total": 3
+  }
+ }
+}
