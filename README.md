@@ -1,55 +1,80 @@
 # ghd-zh — GitHub Desktop 一键自动汉化
 
-**不用等汉化包更新。** 官方 GitHub Desktop 任何新版本发布当天即可汉化：脚本检测本地版本，基于译文映射表直接对新版 bundle 做指纹精准替换。
+**不用等汉化包更新，不依赖任何第三方汉化项目。** 官方 GitHub Desktop 任何版本发布当天即可汉化：脚本自动探测安装路径，用自主维护的翻译词典对新版 bundle 做指纹精准替换。
+
+## 一键命令
+
+```bash
+zsh /Volumes/XYH/.openclaw/workspace/tools/ghd-zh/ghd-zh.zsh
+```
+
+自动完成：探测安装路径 → 读版本 → 备份原版 → 词典应用 → 语法校验（失败自动还原保底）→ 完成后 Cmd+Q 重开 GitHub Desktop 生效。
+
+## 全部命令
+
+| 命令 | 作用 |
+|---|---|
+| `ghd-zh.zsh` | 一键汉化（自动探测路径） |
+| `ghd-zh.zsh --app "/路径/GitHub Desktop.app"` | 指定自定义安装路径 |
+| `ghd-zh.zsh --restore` | 还原英文原版 |
+| `ghd-zh.zsh --status` | 查看版本/备份/词典状态 |
+
+## 路径探测顺序
+
+1. `/Applications/GitHub Desktop.app`
+2. `~/Applications/GitHub Desktop.app`
+3. `/Volumes/XYH/Applications/GitHub Desktop.app`
+4. `~/Downloads/GitHub Desktop.app`、`/Volumes/XYH/下载/GitHub Desktop.app`
+5. Spotlight（`mdfind` 按 Bundle ID `com.github.GitHubClient` 全盘搜索）
+
+都找不到时用 `--app` 显式指定。
 
 ## 原理
 
-GitHub Desktop 的 UI 文案全部内联在编译产物 \`Contents/Resources/app/main.js\`（主进程/菜单）与 \`renderer.js\`（渲染进程）中。本工具：
+GitHub Desktop 的 UI 文案全部内联在编译产物 `Contents/Resources/app/main.js`（主进程/菜单）与 `renderer.js`（渲染进程 React UI）中。
 
-1. **extract_dict.py** — 逆向提取器：diff 官方安装包与社区汉化包（robotze/GithubDesktopZhTool），用双指针同步点算法提取「英文字面量 → 中文字面量」映射，每条带上下文指纹（出现位置 ±56 字节）
-2. **apply.py** — 应用器：把映射表应用到本地任意版本的 main.js/renderer.js。指纹优先匹配，短词必须指纹命中（防止误伤 keytar 等库代码），长句唯一出现兜底；替换后 node --check 语法校验，失败自动中止不落盘
-3. **ghd-zh.zsh** — 主入口：备份原版 → 汉化 → 支持一键还原
+- **apply.py** — 应用器：把词典应用到任意版本的 main.js/renderer.js。每条翻译带「上下文指纹」（出现位置 ±56 字节），指纹优先匹配，短词必须指纹命中（防止误伤 keytar 等库代码），长句唯一出现兜底；替换后 `node --check` 语法校验，失败自动中止不落盘
+- **extract_ui.py / extract_dict.py** — 提取器：扫描官方 bundle 提取 UI 文案候选（上下文标记 + 自然语言识别），人工甄别翻译后入词典；也可 diff 任意两份产物自动扩充
+- **ghd-zh.zsh** — 主入口（见上）
 
 ## 为什么跨版本安全
 
-- bundle 每版重排，直接替换旧版汉化包会结构错配（原项目 README 也警告「版本不对应可能打不开」）
-- 本工具按**字面量+上下文指纹**定位，版本重排不影响；实测 3.6.6 提取的映射在 3.6.9 上 98% 命中，语法校验通过
-- 3.6.6 复刻度回验：main.js 100%、renderer.js 91% 与社区汉化成品一致
+- bundle 每版重排，直接替换旧版汉化包会结构错配（可能打不开）
+- 本工具按**字面量+上下文指纹**定位，版本重排不影响；实测 3.6.6 提取的映射在 3.6.9 上 98% 命中
+- 幂等设计：每次从备份的原版重新汉化，重复执行结果一致
 
-## 使用
+## 官方更新后的流程
 
-\`\`\`zsh
-# 一键汉化(自动备份, 优先官方汉化包, 无则映射表直译)
-./ghd-zh.zsh
+```
+GitHub Desktop 更新 → 跑一键命令 → (可选) 把新版未覆盖的英文文案丢给 AI 翻译入库 → 再跑一次
+```
 
-# 还原英文原版
-./ghd-zh.zsh --restore
+新版本可能有少量新增文案词典还没覆盖（显示英文，不影响使用），提取器可列出待翻译清单，翻译后合并进 dict.json 即可。
 
-# 查看状态
-./ghd-zh.zsh --status
-\`\`\`
+## 词典
 
-首次运行会引导生成映射表（见下）。
+`dict.json` 为全自主翻译词典（794 条，2026-10-26 起）：
+- 初始 546 条从官方 3.6.9 bundle 提取候选、逐条人工甄别翻译
+- 审查补翻 248 条，并修正参考样本中的错译（Fetch≠同步、fork≠分支、switch≠交换、stash=贮藏 等）
+- Git 术语对齐 GitHub 官方中文文档口径
+- 持续演进：新版本新文案随时增量入库
 
-## 映射表生成（版权设计）
+## 数据目录
 
-仓库**不分发译文数据**（社区汉化译文版权归原项目）。首次使用时脚本自动完成：
-
-1. 从 desktop/desktop GitHub Releases 下载与你本地版本最接近的官方包
-2. 下载 robotze/GithubDesktopZhTool 对应版本汉化包
-3. 本地运行 extract_dict.py 生成 ~/.ghd-zh/dict.json（553+ 条映射）
-
-译文仅在本地生成，仓库本身只含原创脚本。
+- `~/.ghd-zh/dict.json` — 词典（工作副本）
+- `~/.ghd-zh/backup/<版本>/` — 各版本英文原版备份（还原用）
 
 ## 依赖
 
-- macOS + zsh、python3、node（语法校验）、可选 7zip（用作者成品包时）
+macOS + zsh、python3、node（语法校验）。
+
+首次对 app 目录写入时 macOS 会弹「App 管理」权限，允许即可。
 
 ## 致谢
 
-- [robotze/GithubDesktopZhTool](https://github.com/robotze/GithubDesktopZhTool) — 社区汉化成果
 - [desktop/desktop](https://github.com/desktop/desktop) — GitHub Desktop
+- 项目初期的对照样本来自社区汉化成品（仅本地用于算法验证与遗漏对照，译文未采用）
 
 ## License
 
-MIT（脚本部分）
+MIT（脚本与词典）
