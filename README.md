@@ -5,7 +5,7 @@
 ## 一键命令
 
 ```bash
-zsh /Volumes/XYH/.openclaw/workspace/tools/ghd-zh/ghd-zh.zsh
+zsh /Volumes/XYH/GitHub/GithubDesktop-Chinese-Language-Tool/ghd-zh.zsh
 ```
 
 自动完成：探测安装路径 → 读版本 → 备份原版 → 词典应用 → 语法校验（失败自动还原保底）→ 完成后 Cmd+Q 重开 GitHub Desktop 生效。

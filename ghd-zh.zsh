@@ -10,7 +10,7 @@ set -euo pipefail
 HOME_DIR="$HOME/.ghd-zh"
 DICT="$HOME_DIR/dict.json"
 BACKUP="$HOME_DIR/backup"
-TOOL_DIR="/Volumes/XYH/.openclaw/workspace/tools/ghd-zh"
+TOOL_DIR="/Volumes/XYH/GitHub/GithubDesktop-Chinese-Language-Tool"
 APP=""
 
 say() { printf '\033[36m[ghd-zh]\033[0m %s\n' "$1"; }
