@@ -5,7 +5,8 @@
 ## 一键命令
 
 ```bash
-zsh /Volumes/XYH/GitHub/GithubDesktop-Chinese-Language-Tool/ghd-zh.zsh
+./ghd-zh.zsh            # 在仓库目录内
+# 或任意位置用绝对路径调用
 ```
 
 自动完成：探测安装路径 → 读版本 → 备份原版 → 词典应用 → 语法校验（失败自动还原保底）→ 完成后 Cmd+Q 重开 GitHub Desktop 生效。
@@ -24,11 +25,10 @@ zsh /Volumes/XYH/GitHub/GithubDesktop-Chinese-Language-Tool/ghd-zh.zsh
 
 1. `/Applications/GitHub Desktop.app`
 2. `~/Applications/GitHub Desktop.app`
-3. `/Volumes/XYH/Applications/GitHub Desktop.app`
-4. `~/Downloads/GitHub Desktop.app`、`/Volumes/XYH/下载/GitHub Desktop.app`
-5. Spotlight（`mdfind` 按 Bundle ID `com.github.GitHubClient` 全盘搜索）
+3. `~/Downloads/GitHub Desktop.app`
+4. Spotlight（`mdfind` 按 Bundle ID `com.github.GitHubClient` 全盘搜索，自定义安装位置靠它兜底）
 
-都找不到时用 `--app` 显式指定。
+都找不到时用 `--app` 显式指定。脚本内无任何机器专属路径，clone 到任何 Mac 可直接用。
 
 ## 原理
 

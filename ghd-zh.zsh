@@ -10,7 +10,7 @@ set -euo pipefail
 HOME_DIR="$HOME/.ghd-zh"
 DICT="$HOME_DIR/dict.json"
 BACKUP="$HOME_DIR/backup"
-TOOL_DIR="/Volumes/XYH/GitHub/GithubDesktop-Chinese-Language-Tool"
+TOOL_DIR="${0:A:h}"   # 工具自身所在目录(脚本位置推导, 仓库可随意搬家)
 APP=""
 
 say() { printf '\033[36m[ghd-zh]\033[0m %s\n' "$1"; }
@@ -21,9 +21,7 @@ find_app() {
   local candidates=(
     "/Applications/GitHub Desktop.app"
     "$HOME/Applications/GitHub Desktop.app"
-    "/Volumes/XYH/Applications/GitHub Desktop.app"
     "$HOME/Downloads/GitHub Desktop.app"
-    "/Volumes/XYH/下载/GitHub Desktop.app"
   )
   local spot
   spot=$(mdfind 'kMDItemCFBundleIdentifier == "com.github.GitHubClient"' 2>/dev/null | head -3)
