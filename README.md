@@ -1,4 +1,4 @@
-# ghd-zh — GitHub Desktop 一键自动汉化
+# GithubDesktop-Chinese-Language-Tool — GitHub Desktop 一键汉化
 
 **不用等汉化包更新，不依赖任何第三方汉化项目。** 官方 GitHub Desktop 任何版本发布当天即可汉化：脚本自动探测安装路径，用自主维护的翻译词典对新版 bundle 做指纹精准替换。
 
