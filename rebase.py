@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
-# rebase.py: 以新版官方 bundle 为基线重整词典
+# rebase.py: 以新版官方 bundle 为基线增量重整词典(多版本指纹并存)
 # 用法: rebase.py <app资源目录> <dict.json> <新版本号> [--force]
-# 输出: 刷新occ/归档死条目/待翻清单 ~/.ghd-zh/pending-<版本>.txt / 更新_meta.baseline
+# 输出: 追加新版occ指纹(旧版保留)/归档死条目/待翻清单 ~/.ghd-zh/pending-<版本>.txt / 更新_meta.versions
 import json, sys, os, re
 
 REG_PRECEDERS = set("=([,:!&|?{;<>+-*%^~")
@@ -100,13 +100,22 @@ def main():
         src = open(os.path.join(res_dir, fname), encoding="utf-8").read()
         keep = {}
         for en, v in d[fname].items():
-            if not v.get("occ") and v.get("stale_since"):
+            # 多版本制: 连续未命中以 stale_since 是否已存在判定(occ 保留不清)
+            if v.get("stale_since"):
                 streak = v.get("stale_streak", 1) + 1
             else:
                 streak = 1
             hits, loose = match_occ(src, en, v.get("occ", []))
             if hits:
-                v["occ"] = [{"pos": p, "l": src[max(0,p-56):p], "r": src[p+len(en):p+len(en)+56]} for p in sorted(set(hits))]
+                # 多版本指纹追加: 新版指纹带版本标记加入, 旧版指纹原样保留, (l,r)去重, 上限16条超限丢最旧
+                new_fps = [{"l": src[max(0,p-56):p], "r": src[p+len(en):p+len(en)+56], "v": ver} for p in sorted(set(hits))]
+                old_fps = [fp for fp in v.get("occ", []) if (fp.get("l") or fp.get("r"))]
+                seen = set(); merged = []
+                for fp in old_fps + new_fps:
+                    key = (fp.get("l",""), fp.get("r",""))
+                    if key in seen: continue
+                    seen.add(key); merged.append(fp)
+                v["occ"] = merged[-16:] if len(merged) > 16 else merged
                 v["since"] = v.get("since", baseline)
                 v.pop("stale_since", None); v.pop("stale_streak", None)
                 v["review"] = bool(loose)
@@ -119,7 +128,7 @@ def main():
                     archived.setdefault(fname, {})[en] = v
                     stats["archived"] += 1
                 else:
-                    v["occ"] = []
+                    # 多版本制: occ 保留(旧版本仍需), 仅标记 stale
                     keep[en] = v
                     stats["stale"] += 1
         d[fname] = keep
@@ -149,9 +158,13 @@ def main():
         for f, m in archived.items():
             old.setdefault(f, {}).update(m)
         json.dump(old, open(ap, "w"), ensure_ascii=False, indent=1)
-    d["_meta"] = {"baseline": ver, "date": meta.get("date"), "rebased": __import__("datetime").date.today().isoformat(),
+    # 多版本支持列表: 从旧 baseline 迁移, 增量登记 rebase 过的版本
+    versions = list(meta.get("versions", []))
+    if baseline and baseline not in versions: versions.append(baseline)
+    if ver not in versions: versions.append(ver)
+    d["_meta"] = {"baseline": ver, "versions": versions, "date": meta.get("date"), "rebased": __import__("datetime").date.today().isoformat(),
                   "entries": sum(len(v) for k, v in d.items() if k != "_meta"),
-                  "compat": "基线滚动制: 每次官方升级后 rebase 到新版本"}
+                  "compat": "多版本指纹并存: rebase 增量登记新版本指纹, 旧版本继续支持"}
     json.dump(d, open(dict_path, "w"), ensure_ascii=False, indent=1)
     print(f"结果: 存活 {stats['alive']} | 指纹失配保留待审 {stats['loose']} | 失踪保留 {stats['stale']} | 归档 {stats['archived']}")
     print(f"待翻清单: {pend_path} ({len(pending_lines)} 条)")

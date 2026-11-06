@@ -16,17 +16,14 @@ APP=""
 say() { printf '\033[36m[ghd-zh]\033[0m %s\n' "$1"; }
 die() { printf '\033[31m[ghd-zh 错误]\033[0m %s\n' "$1" >&2; exit 1; }
 
-# ---------- 路径探测 ----------
+# ---------- 路径探测(定稿两项: 默认~/Applications + 自定义/Volumes/XYH/Applications, 无兜底) ----------
 find_app() {
   local candidates=(
-    "/Applications/GitHub Desktop.app"
     "$HOME/Applications/GitHub Desktop.app"
-    "$HOME/Downloads/GitHub Desktop.app"
+    "/Volumes/XYH/Applications/GitHub Desktop.app"
   )
-  local spot
-  spot=$(mdfind 'kMDItemCFBundleIdentifier == "com.github.GitHubClient"' 2>/dev/null | head -3)
   local c
-  for c in "${candidates[@]}" ${(f)spot}; do
+  for c in "${candidates[@]}"; do
     if [[ -d "$c/Contents/Resources/app" ]]; then
       APP="$c"; return 0
     fi
